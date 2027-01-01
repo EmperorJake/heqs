@@ -1,0 +1,788 @@
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_general_purpose_trailer_by_year_1_to_3, current_year) {
+    0..1954: return crawler_10t_trailer;
+    1955..1968: return crawler_12t_trailer;
+    1969..1979: return crawler_14t_trailer;
+    1980..1992: return crawler_16t_trailer;
+    1993..2008: return crawler_19t_trailer;
+    return crawler_22t_trailer;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_general_purpose_trailer_selection, extra_callback_info1 & 0xFF) {
+    1..3: no_6_crawler_general_purpose_trailer_by_year_1_to_3;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_general_purpose_additional_text_current_year, current_year) {
+    0..1954: return string(STR_INFO_CRAWLER_6_SUPPLY_1937);
+    1955..1968: return string(STR_INFO_CRAWLER_6_SUPPLY_1955);
+    1969..1979: return string(STR_INFO_CRAWLER_6_SUPPLY_1969);
+    1980..1992: return string(STR_INFO_CRAWLER_6_SUPPLY_1980);
+    1993..2008: return string(STR_INFO_CRAWLER_6_SUPPLY_1993);
+    return string(STR_INFO_CRAWLER_6_SUPPLY_2009);
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_general_purpose_power_build_year, build_year) {
+    0..1954: return 16;
+    1955..1968: return 18;
+    1969..1979: return 20;
+    1980..1992: return 21;
+    1993..2008: return 22;
+    return 24;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_general_purpose_weight_build_year, build_year) {
+    0..1968: return 66;
+    return 76;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_general_purpose_speed_build_year, build_year) {
+    0..1968: return 9;
+    return 11;
+}
+
+spriteset(sprites_bulldozers_x370_y130, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px(370, 130, 0)
+}
+
+spriteset(sprites_bulldozers_x370_y290, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px(370, 290, ANIM)
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_general_purpose_purchase_build_year, build_year) {
+    0..1992: sprites_bulldozers_x370_y130;
+    sprites_bulldozers_x370_y290;
+}
+
+spriteset(sprites_bulldozers_x34_y50, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_20(34, 50, ANIM)
+}
+
+spriteset(sprites_bulldozers_x34_y210, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_20(34, 210, 0)
+}
+
+spriteset(sprites_bulldozers_x34_y290, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_20(34, 290, ANIM)
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_general_purpose_standard_cab_by_build_year, build_year) {
+    0..1968: sprites_bulldozers_x34_y50;
+    1969..1992: sprites_bulldozers_x34_y210;
+    sprites_bulldozers_x34_y290;
+}
+
+spriteset(sprites_bulldozers_x34_y130, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_20(34, 130, 0)
+}
+
+spriteset(sprites_bulldozers_x34_y370, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_20(34, 370, ANIM)
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_general_purpose_alternate_cab_by_build_year, build_year) {
+    1969..1992: sprites_bulldozers_x34_y130;
+    sprites_bulldozers_x34_y370;
+}
+
+random_switch(FEAT_ROADVEHS, SELF, no_6_crawler_general_purpose_random_livery) {
+    1: no_6_crawler_general_purpose_standard_cab_by_build_year;
+    1: no_6_crawler_general_purpose_alternate_cab_by_build_year;
+}
+
+item(FEAT_ROADVEHS, no_6_crawler_general_purpose, 156) {
+    property {
+        name: string(STR_NO_6_CRAWLER_GENERAL_PURPOSE);
+        climates_available: extra_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1937, 1, 15);
+        reliability_decay: 32;
+        vehicle_life: 40;
+        model_life: 150;
+        cost_factor: 35;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 42;
+        speed: 52 nfo;
+        power: 200 hp;
+        weight: 21.0 ton;
+        tractive_effort_coefficient: 1.0;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x27;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: IORE;
+        refit_cost: 0;
+        length: 7;
+    }
+    graphics {
+        articulated_part: no_6_crawler_general_purpose_trailer_selection;
+        additional_text: no_6_crawler_general_purpose_additional_text_current_year;
+        power: no_6_crawler_general_purpose_power_build_year;
+        weight: no_6_crawler_general_purpose_weight_build_year;
+        speed: no_6_crawler_general_purpose_speed_build_year;
+        purchase: no_6_crawler_general_purpose_purchase_build_year;
+        default: no_6_crawler_general_purpose_random_livery;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_logging_mining_trailer_by_year_1, current_year) {
+    0..1954: return crawler_30t_logging_trailer;
+    1955..1968: return crawler_36t_logging_trailer;
+    1969..1992: return crawler_42t_logging_trailer;
+    return crawler_56t_logging_trailer;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_logging_mining_trailer_selection, extra_callback_info1 & 0xFF) {
+    1: no_6_crawler_logging_mining_trailer_by_year_1;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_logging_mining_additional_text_current_year, current_year) {
+    0..1954: return string(STR_INFO_CRAWLER_6_LOGS_1937);
+    1955..1968: return string(STR_INFO_CRAWLER_6_LOGS_1955);
+    1969..1979: return string(STR_INFO_CRAWLER_6_LOGS_1969);
+    1980..1992: return string(STR_INFO_CRAWLER_6_LOGS_1980);
+    1993..2008: return string(STR_INFO_CRAWLER_6_LOGS_1993);
+    return string(STR_INFO_CRAWLER_6_LOGS_2009);
+}
+
+spriteset(sprites_bulldozers_x370_y92, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_2(370, 92, 0)
+}
+
+spriteset(sprites_bulldozers_x370_y252, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_2(370, 252, ANIM)
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_logging_mining_purchase_build_year, build_year) {
+    0..1992: sprites_bulldozers_x370_y92;
+    sprites_bulldozers_x370_y252;
+}
+
+spriteset(sprites_bulldozers_x34_y10, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_21(34, 10, ANIM)
+}
+
+spriteset(sprites_bulldozers_x34_y170, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_21(34, 170, 0)
+}
+
+spriteset(sprites_bulldozers_x34_y250, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_21(34, 250, ANIM)
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_logging_mining_standard_cab_by_build_year, build_year) {
+    0..1968: sprites_bulldozers_x34_y10;
+    1969..1992: sprites_bulldozers_x34_y170;
+    sprites_bulldozers_x34_y250;
+}
+
+spriteset(sprites_bulldozers_x34_y90, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_21(34, 90, 0)
+}
+
+spriteset(sprites_bulldozers_x34_y330, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_21(34, 330, ANIM)
+}
+
+switch(FEAT_ROADVEHS, SELF, no_6_crawler_logging_mining_alternate_cab_by_build_year, build_year) {
+    1969..1992: sprites_bulldozers_x34_y90;
+    sprites_bulldozers_x34_y330;
+}
+
+random_switch(FEAT_ROADVEHS, SELF, no_6_crawler_logging_mining_random_livery) {
+    1: no_6_crawler_logging_mining_standard_cab_by_build_year;
+    1: no_6_crawler_logging_mining_alternate_cab_by_build_year;
+}
+
+item(FEAT_ROADVEHS, no_6_crawler_logging_mining, 157) {
+    property {
+        name: string(STR_NO_6_CRAWLER_LOGGING_MINING);
+        climates_available: extra_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1937, 1, 15);
+        reliability_decay: 32;
+        vehicle_life: 40;
+        model_life: 150;
+        cost_factor: 35;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 42;
+        speed: 48 nfo;
+        power: 200 hp;
+        weight: 21.0 ton;
+        tractive_effort_coefficient: 1.0;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x27;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: MIXED_BULK_CLASSES;
+        non_refittable_cargo_classes: MIXED_BULK_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD, GRAI, FRUT, MAIZ, WHEA];
+        default_cargo_type: IORE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: no_6_crawler_logging_mining_trailer_selection;
+        additional_text: no_6_crawler_logging_mining_additional_text_current_year;
+        power: no_6_crawler_general_purpose_power_build_year;
+        weight: no_6_crawler_general_purpose_weight_build_year;
+        speed: no_6_crawler_general_purpose_speed_build_year;
+        purchase: no_6_crawler_logging_mining_purchase_build_year;
+        default: no_6_crawler_logging_mining_random_livery;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, no_8_crawler_supply_train_trailer_by_year_1_to_4, current_year) {
+    0..1954: return crawler_12t_trailer;
+    1955..1968: return crawler_12t_low_pressure_trailer;
+    1969..1979: return crawler_14t_low_pressure_trailer;
+    1980..1990: return crawler_19t_low_pressure_trailer;
+    1991..2004: return crawler_24t_low_pressure_trailer;
+    return crawler_29t_low_pressure_trailer;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_8_crawler_supply_train_trailer_selection, extra_callback_info1 & 0xFF) {
+    1..4: no_8_crawler_supply_train_trailer_by_year_1_to_4;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_8_crawler_supply_train_additional_text_current_year, current_year) {
+    0..1954: return string(STR_INFO_CRAWLER_8_SUPPLY_1940);
+    1955..1968: return string(STR_INFO_CRAWLER_8_SUPPLY_1955);
+    1969..1979: return string(STR_INFO_CRAWLER_8_SUPPLY_1969);
+    1980..1990: return string(STR_INFO_CRAWLER_8_SUPPLY_1980);
+    1991..2004: return string(STR_INFO_CRAWLER_8_SUPPLY_1991);
+    return string(STR_INFO_CRAWLER_8_SUPPLY_2005);
+}
+
+switch(FEAT_ROADVEHS, SELF, no_8_crawler_supply_train_power_build_year, build_year) {
+    0..1954: return 32;
+    1955..1968: return 36;
+    1969..1979: return 40;
+    1980..1990: return 44;
+    1991..2004: return 48;
+    return 52;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_8_crawler_supply_train_weight_build_year, build_year) {
+    0..1954: return 112;
+    1955..1968: return 128;
+    1969..1979: return 144;
+    return 168;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_8_crawler_supply_train_speed_build_year, build_year) {
+    0..1968: return 8;
+    return 10;
+}
+
+spriteset(sprites_bulldozers_x370_y610, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_3(370, 610, 0)
+}
+
+spriteset(sprites_bulldozers_x370_y853, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_4(370, 853, ANIM)
+}
+
+spriteset(sprites_bulldozers_x370_y933, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_4(370, 933, ANIM)
+}
+
+switch(FEAT_ROADVEHS, SELF, no_8_crawler_supply_train_purchase_livery_by_year, current_year) {
+    0..1979: sprites_bulldozers_x370_y610;
+    1980..2004: sprites_bulldozers_x370_y853;
+    sprites_bulldozers_x370_y933;
+}
+
+spriteset(sprites_bulldozers_x34_y490, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_22(34, 490, 0)
+}
+
+spriteset(sprites_bulldozers_x34_y530, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_22(34, 530, 0)
+}
+
+spriteset(sprites_bulldozers_x34_y570, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_22(34, 570, 0)
+}
+
+spriteset(sprites_bulldozers_x34_y610, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_22(34, 610, 0)
+}
+
+random_switch(FEAT_ROADVEHS, SELF, no_8_crawler_supply_train_random_livery_0_to_1964) {
+    1: sprites_bulldozers_x34_y490;
+    1: sprites_bulldozers_x34_y530;
+    1: sprites_bulldozers_x34_y570;
+    1: sprites_bulldozers_x34_y610;
+}
+
+spriteset(sprites_bulldozers_x34_y650, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_22(34, 650, 0)
+}
+
+spriteset(sprites_bulldozers_x34_y690, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_22(34, 690, 0)
+}
+
+random_switch(FEAT_ROADVEHS, SELF, no_8_crawler_supply_train_random_livery_1965_to_1979) {
+    1: sprites_bulldozers_x34_y570;
+    1: sprites_bulldozers_x34_y610;
+    1: sprites_bulldozers_x34_y650;
+    1: sprites_bulldozers_x34_y690;
+}
+
+spriteset(sprites_bulldozers_x34_y810, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_22(34, 810, ANIM)
+}
+
+spriteset(sprites_bulldozers_x34_y850, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_23(34, 850, ANIM)
+}
+
+random_switch(FEAT_ROADVEHS, SELF, no_8_crawler_supply_train_random_livery_1980_to_2004) {
+    1: sprites_bulldozers_x34_y810;
+    1: sprites_bulldozers_x34_y850;
+}
+
+spriteset(sprites_bulldozers_x34_y890, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_22(34, 890, ANIM)
+}
+
+spriteset(sprites_bulldozers_x34_y930, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_23(34, 930, ANIM)
+}
+
+random_switch(FEAT_ROADVEHS, SELF, no_8_crawler_supply_train_random_livery_standard) {
+    1: sprites_bulldozers_x34_y890;
+    1: sprites_bulldozers_x34_y930;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_8_crawler_supply_train_appearance_build_year_standard, build_year) {
+    0..1964: return no_8_crawler_supply_train_random_livery_0_to_1964;
+    1965..1979: return no_8_crawler_supply_train_random_livery_1965_to_1979;
+    1980..2004: return no_8_crawler_supply_train_random_livery_1980_to_2004;
+    return no_8_crawler_supply_train_random_livery_standard;
+}
+
+switch(FEAT_ROADVEHS, PARENT, no_8_crawler_supply_train_consist_graphics, num_vehs_in_consist - 1) {
+    0: return no_8_crawler_supply_train_purchase_livery_by_year;
+    return no_8_crawler_supply_train_appearance_build_year_standard;
+}
+
+item(FEAT_ROADVEHS, no_8_crawler_supply_train, 158) {
+    property {
+        name: string(STR_NO_8_CRAWLER_SUPPLY_TRAIN);
+        climates_available: extra_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1939, 4, 6);
+        reliability_decay: 32;
+        vehicle_life: 40;
+        model_life: 100;
+        cost_factor: 72;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 65;
+        speed: 44 nfo;
+        power: 350 hp;
+        weight: 42.0 ton;
+        tractive_effort_coefficient: 1.0;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x28;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 8;
+    }
+    graphics {
+        articulated_part: no_8_crawler_supply_train_trailer_selection;
+        additional_text: no_8_crawler_supply_train_additional_text_current_year;
+        power: no_8_crawler_supply_train_power_build_year;
+        weight: no_8_crawler_supply_train_weight_build_year;
+        speed: no_8_crawler_supply_train_speed_build_year;
+        default: no_8_crawler_supply_train_consist_graphics;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, no_8_crawler_logging_mining_trailer_by_year_2, current_year) {
+    0..1954: return crawler_30t_logging_trailer;
+    1955..1968: return crawler_36t_logging_trailer;
+    1969..1979: return crawler_42t_logging_trailer;
+    1980..1990: return crawler_56t_logging_trailer;
+    1991..2004: return crawler_70t_logging_trailer;
+    return crawler_84t_logging_trailer;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_8_crawler_logging_mining_trailer_selection, extra_callback_info1 & 0xFF) {
+    1: return trailer_drawbar;
+    2: no_8_crawler_logging_mining_trailer_by_year_2;
+    3: return trailer_drawbar;
+    4: no_8_crawler_logging_mining_trailer_by_year_2;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_8_crawler_logging_mining_additional_text_current_year, current_year) {
+    0..1954: return string(STR_INFO_CRAWLER_8_LOGS_1940);
+    1955..1968: return string(STR_INFO_CRAWLER_8_LOGS_1955);
+    1969..1979: return string(STR_INFO_CRAWLER_8_LOGS_1969);
+    1980..1990: return string(STR_INFO_CRAWLER_8_LOGS_1980);
+    1991..2004: return string(STR_INFO_CRAWLER_8_LOGS_1991);
+    return string(STR_INFO_CRAWLER_8_LOGS_2005);
+}
+
+spriteset(sprites_bulldozers_x370_y570, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_3(370, 570, 0)
+}
+
+spriteset(sprites_bulldozers_x370_y813, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_5(370, 813, ANIM)
+}
+
+spriteset(sprites_bulldozers_x370_y893, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_5(370, 893, ANIM)
+}
+
+switch(FEAT_ROADVEHS, SELF, no_8_crawler_logging_mining_purchase_livery_by_year, current_year) {
+    0..1979: sprites_bulldozers_x370_y570;
+    1980..2004: sprites_bulldozers_x370_y813;
+    sprites_bulldozers_x370_y893;
+}
+
+switch(FEAT_ROADVEHS, PARENT, no_8_crawler_logging_mining_consist_graphics, num_vehs_in_consist - 1) {
+    0: return no_8_crawler_logging_mining_purchase_livery_by_year;
+    return no_8_crawler_supply_train_appearance_build_year_standard;
+}
+
+item(FEAT_ROADVEHS, no_8_crawler_logging_mining, 159) {
+    property {
+        name: string(STR_NO_8_CRAWLER_LOGGING_MINING);
+        climates_available: extra_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1939, 4, 6);
+        reliability_decay: 32;
+        vehicle_life: 40;
+        model_life: 100;
+        cost_factor: 72;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 65;
+        speed: 44 nfo;
+        power: 350 hp;
+        weight: 42.0 ton;
+        tractive_effort_coefficient: 1.0;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x28;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: MIXED_BULK_CLASSES;
+        non_refittable_cargo_classes: MIXED_BULK_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD, GRAI, FRUT, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 7;
+    }
+    graphics {
+        articulated_part: no_8_crawler_logging_mining_trailer_selection;
+        additional_text: no_8_crawler_logging_mining_additional_text_current_year;
+        power: no_8_crawler_supply_train_power_build_year;
+        weight: no_8_crawler_supply_train_weight_build_year;
+        speed: no_8_crawler_supply_train_speed_build_year;
+        default: no_8_crawler_logging_mining_consist_graphics;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, no_9_crawler_supply_train_trailer_by_year_1_to_7, current_year) {
+    1955..1968: return crawler_12t_low_pressure_trailer;
+    1969..1979: return crawler_14t_low_pressure_trailer;
+    1980..1990: return crawler_19t_low_pressure_trailer;
+    1991..2004: return crawler_24t_low_pressure_trailer;
+    return crawler_29t_low_pressure_trailer;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_9_crawler_supply_train_trailer_selection, extra_callback_info1 & 0xFF) {
+    1..7: no_9_crawler_supply_train_trailer_by_year_1_to_7;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_9_crawler_supply_train_additional_text_current_year, current_year) {
+    0..1979: return string(STR_INFO_CRAWLER_9_SUPPLY_1970);
+    1980..1990: return string(STR_INFO_CRAWLER_9_SUPPLY_1980);
+    1991..2004: return string(STR_INFO_CRAWLER_9_SUPPLY_1991);
+    return string(STR_INFO_CRAWLER_9_SUPPLY_2005);
+}
+
+switch(FEAT_ROADVEHS, SELF, no_9_crawler_supply_train_power_build_year, build_year) {
+    1969..1979: return 62;
+    1980..1990: return 70;
+    1991..2004: return 77;
+    return 82;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_9_crawler_supply_train_weight_build_year, build_year) {
+    1969..1979: return 240;
+    1980..1990: return 248;
+    return 255;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_9_crawler_supply_train_speed_build_year, build_year) {
+    0..1979: return 8;
+    return 10;
+}
+
+spriteset(sprites_bulldozers_x370_y1174, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_6(370, 1174, 0)
+}
+
+spriteset(sprites_bulldozers_x370_y1334, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_6(370, 1334, 0)
+}
+
+spriteset(sprites_bulldozers_x370_y1414, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_6(370, 1414, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, no_9_crawler_supply_train_purchase_livery_by_year, current_year) {
+    0..1979: sprites_bulldozers_x370_y1174;
+    1980..2004: sprites_bulldozers_x370_y1334;
+    sprites_bulldozers_x370_y1414;
+}
+
+spriteset(sprites_bulldozers_x34_y1130, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_24(34, 1130, 0)
+}
+
+spriteset(sprites_bulldozers_x34_y1170, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_25(34, 1170, 0)
+}
+
+spriteset(sprites_bulldozers_x34_y1210, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_24(34, 1210, 0)
+}
+
+spriteset(sprites_bulldozers_x34_y1250, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_25(34, 1250, 0)
+}
+
+random_switch(FEAT_ROADVEHS, SELF, no_9_crawler_supply_train_random_livery_0_to_1979) {
+    1: sprites_bulldozers_x34_y1130;
+    1: sprites_bulldozers_x34_y1170;
+    1: sprites_bulldozers_x34_y1210;
+    1: sprites_bulldozers_x34_y1250;
+}
+
+spriteset(sprites_bulldozers_x34_y1290, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_24(34, 1290, ANIM)
+}
+
+spriteset(sprites_bulldozers_x34_y1330, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_25(34, 1330, ANIM)
+}
+
+random_switch(FEAT_ROADVEHS, SELF, no_9_crawler_supply_train_random_livery_1980_to_2004) {
+    1: sprites_bulldozers_x34_y1290;
+    1: sprites_bulldozers_x34_y1330;
+}
+
+spriteset(sprites_bulldozers_x34_y1370, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_24(34, 1370, ANIM)
+}
+
+spriteset(sprites_bulldozers_x34_y1410, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_25(34, 1410, ANIM)
+}
+
+random_switch(FEAT_ROADVEHS, SELF, no_9_crawler_supply_train_random_livery_standard) {
+    1: sprites_bulldozers_x34_y1370;
+    1: sprites_bulldozers_x34_y1410;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_9_crawler_supply_train_appearance_build_year_standard, build_year) {
+    0..1979: return no_9_crawler_supply_train_random_livery_0_to_1979;
+    1980..2004: return no_9_crawler_supply_train_random_livery_1980_to_2004;
+    return no_9_crawler_supply_train_random_livery_standard;
+}
+
+switch(FEAT_ROADVEHS, PARENT, no_9_crawler_supply_train_consist_graphics, num_vehs_in_consist - 1) {
+    0: return no_9_crawler_supply_train_purchase_livery_by_year;
+    return no_9_crawler_supply_train_appearance_build_year_standard;
+}
+
+item(FEAT_ROADVEHS, no_9_crawler_supply_train, 160) {
+    property {
+        name: string(STR_NO_9_CRAWLER_SUPPLY_TRAIN);
+        climates_available: extra_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1969, 1, 3);
+        reliability_decay: 32;
+        vehicle_life: 35;
+        model_life: 20;
+        cost_factor: 127;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 97;
+        speed: 44 nfo;
+        power: 770 hp;
+        weight: 56.0 ton;
+        tractive_effort_coefficient: 1.0;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x28;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: no_9_crawler_supply_train_trailer_selection;
+        additional_text: no_9_crawler_supply_train_additional_text_current_year;
+        power: no_9_crawler_supply_train_power_build_year;
+        weight: no_9_crawler_supply_train_weight_build_year;
+        speed: no_9_crawler_supply_train_speed_build_year;
+        default: no_9_crawler_supply_train_consist_graphics;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, no_9_crawler_logging_mining_trailer_by_year_2, current_year) {
+    1955..1968: return crawler_36t_logging_trailer;
+    1969..1979: return crawler_42t_logging_trailer;
+    1980..1990: return crawler_56t_logging_trailer;
+    1991..2004: return crawler_70t_logging_trailer;
+    return crawler_84t_logging_trailer;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_9_crawler_logging_mining_trailer_selection, extra_callback_info1 & 0xFF) {
+    1: return trailer_drawbar;
+    2: no_9_crawler_logging_mining_trailer_by_year_2;
+    3: return trailer_drawbar;
+    4: no_9_crawler_logging_mining_trailer_by_year_2;
+    5: return trailer_drawbar;
+    6: no_9_crawler_logging_mining_trailer_by_year_2;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+switch(FEAT_ROADVEHS, SELF, no_9_crawler_logging_mining_additional_text_current_year, current_year) {
+    0..1979: return string(STR_INFO_CRAWLER_9_LOGS_1970);
+    1980..1990: return string(STR_INFO_CRAWLER_9_LOGS_1980);
+    1991..2004: return string(STR_INFO_CRAWLER_9_LOGS_1991);
+    return string(STR_INFO_CRAWLER_9_LOGS_2005);
+}
+
+spriteset(sprites_bulldozers_x370_y1134, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_7(370, 1134, 0)
+}
+
+spriteset(sprites_bulldozers_x370_y1294, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_7(370, 1294, 0)
+}
+
+spriteset(sprites_bulldozers_x370_y1374, "sprites/graphics/bulldozers.png") {
+    layout_4_views_36px_7(370, 1374, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, no_9_crawler_logging_mining_purchase_livery_by_year, current_year) {
+    0..1979: sprites_bulldozers_x370_y1134;
+    1980..2004: sprites_bulldozers_x370_y1294;
+    sprites_bulldozers_x370_y1374;
+}
+
+switch(FEAT_ROADVEHS, PARENT, no_9_crawler_logging_mining_consist_graphics, num_vehs_in_consist - 1) {
+    0: return no_9_crawler_logging_mining_purchase_livery_by_year;
+    return no_9_crawler_supply_train_appearance_build_year_standard;
+}
+
+item(FEAT_ROADVEHS, no_9_crawler_logging_mining, 161) {
+    property {
+        name: string(STR_NO_9_CRAWLER_LOGGING_MINING);
+        climates_available: extra_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1969, 1, 3);
+        reliability_decay: 32;
+        vehicle_life: 35;
+        model_life: 20;
+        cost_factor: 127;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 97;
+        speed: 44 nfo;
+        power: 770 hp;
+        weight: 56.0 ton;
+        tractive_effort_coefficient: 1.0;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x28;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: MIXED_BULK_CLASSES;
+        non_refittable_cargo_classes: MIXED_BULK_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD, GRAI, FRUT, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: no_9_crawler_logging_mining_trailer_selection;
+        additional_text: no_9_crawler_logging_mining_additional_text_current_year;
+        power: no_9_crawler_supply_train_power_build_year;
+        weight: no_9_crawler_supply_train_weight_build_year;
+        speed: no_9_crawler_supply_train_speed_build_year;
+        default: no_9_crawler_logging_mining_consist_graphics;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, red_peak_articulated_crawler_trailer_selection, extra_callback_info1 & 0xFF) {
+    1: return red_peak_rear_unit;
+    2..4: return crawler_22t_trailer;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+spriteset(sprites_bulldozers_x370_y1614, "sprites/graphics/bulldozers.png") {
+    layout_1_views_36px(370, 1614, ANIM)
+}
+
+spriteset(sprites_bulldozers_x34_y1610, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_26(34, 1610, ANIM)
+}
+
+switch(FEAT_ROADVEHS, PARENT, red_peak_articulated_crawler_consist_graphics, num_vehs_in_consist - 1) {
+    0: sprites_bulldozers_x370_y1614;
+    sprites_bulldozers_x34_y1610;
+}
+
+item(FEAT_ROADVEHS, red_peak_articulated_crawler, 151) {
+    property {
+        name: string(STR_RED_PEAK_ARTICULATED_CRAWLER);
+        climates_available: extra_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1998, 1, 16);
+        reliability_decay: 32;
+        vehicle_life: 15;
+        model_life: 60;
+        cost_factor: 57;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 55;
+        speed: 72 nfo;
+        power: 450 hp;
+        weight: 26.0 ton;
+        tractive_effort_coefficient: 0.741176;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x28;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 3;
+    }
+    graphics {
+        articulated_part: red_peak_articulated_crawler_trailer_selection;
+        additional_text: string(STR_INFO_CRAWLER_9_SUPPLY_1998);
+        default: red_peak_articulated_crawler_consist_graphics;
+    }
+}

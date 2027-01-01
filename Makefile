@@ -47,8 +47,6 @@ SCRIPT_DIR          ?= scripts
 # Define the filenames of the grf and nml file. They must be in the main directoy
 GRF_FILE            ?= $(BASE_FILENAME).grf
 NML_FILE            ?= $(BASE_FILENAME).nml
-# uncomment MAIN_SRC_FILE if you do not want any preprocessing to happen to your source file
-MAIN_SRC_FILE       ?= $(BASE_FILENAME).pnml
 
 # List of all files which will get shipped
 # documentation files: readme, changelog and license, usually $(DOC_FILES)
@@ -64,9 +62,9 @@ REPLACE_TITLE       := {{GRF_TITLE}}
 REPLACE_GRFID       := {{GRF_ID}}
 REPLACE_REVISION    := {{REPO_REVISION}}
 REPLACE_FILENAME    := {{FILENAME}}
+REPLACE_TAR         := {{TAR_FILENAME}}
 
 GENERATE_GRF  ?= grf
-GENERATE_PNML ?= pnml
 GENERATE_NML  ?= nml
 GENERATE_GFX  ?= gfx
 GENERATE_DOC  ?= doc
@@ -74,8 +72,6 @@ GENERATE_LNG  ?= lng
 
 # target 'all' must be first target
 all: $(GENERATE_GRF) $(GENERATE_DOC) bundle_tar
-
--include Makefile.in
 
 # general definitions (no rules!)
 -include Makefile.dist
@@ -103,10 +99,6 @@ ifdef MIN_NML_REVISION
 	NML_REVISION = $(shell $(NML) --version | head -n1 | cut -dr -f2 | cut -d: -f1)
 endif
 
-ifdef MAIN_SRC_FILE
-	CC             ?= "$(shell which cc 2>/dev/null)"
-	CC_FLAGS       ?= -C -E -nostdinc -x c-header
-endif
 
 AWK            ?= awk
 
@@ -118,7 +110,7 @@ GIT            ?= "$(shell which git 2>/dev/null)"
 PYTHON         ?= "$(shell which python 2>/dev/null)"
 
 UNIX2DOS       ?= "$(shell which unix2dos 2>/dev/null)"
-UNIX2DOS_FLAGS ?= $(shell [ -n $(UNIX2DOS) ] && $(UNIX2DOS) -q --version 2>/dev/null && echo "-q" || echo "")
+UNIX2DOS_FLAGS ?= -q
 
 ################################################################
 # Get the Repository revision, tags and the modified status
@@ -157,24 +149,18 @@ _E ?= @echo
 distclean:: clean
 maintainer-clean:: distclean
 
-# target nml
-################################################################
-# Pre-processing and generation of $(NML_FILE)
-################################################################
+# Combine the NML modules in dependency order. Vehicle graphics reference
+# shared templates and articulated parts declared in earlier modules.
+nml: $(NML_FILE)
 
-# ifdef $(MAIN_SRC_FILE)
-pnml:
-
-nml: $(GENERATE_PNML)
-	$(_E) "[CPP] $(NML_FILE)"
-	$(_V) $(CC) -D REPO_REVISION=$(NEWGRF_VERSION) -D NEWGRF_VERSION=$(NEWGRF_VERSION) $(CC_USER_FLAGS) $(CC_FLAGS) -o $(NML_FILE) $(MAIN_SRC_FILE)
+$(NML_FILE): $(NML_SOURCES) Makefile.config Makefile
+	@echo "[NML] $@"
+	@cat $(NML_SOURCES) > $@.tmp
+	@mv $@.tmp $@
 
 clean::
-	$(_E) "[CLEAN NML]"
-	$(_V)-rm -rf $(NML_FILE)
-# else
-# nml:
-# endif
+	@rm -f $(NML_FILE) $(NML_FILE).tmp
+	@rm -rf .nmlcache
 
 # target 'gfx' which builds all needed sprites
 # Only a special gfx target for gimp exists so far
@@ -300,13 +286,14 @@ maintainer-clean::
 # target 'doc' which builds the docs
 ################################################################
 
-%.txt: %.ptxt
+%.txt: %.ptxt Makefile.config Makefile
 	$(_E) "[DOC] $@"
 	$(_V) cat $< \
 		| sed -e "s/$(REPLACE_TITLE)/$(REPO_TITLE)/" \
 		| sed -e "s/$(REPLACE_GRFID)/$(GRF_ID)/" \
 		| sed -e "s/$(REPLACE_REVISION)/$(NEWGRF_VERSION)/" \
-		| sed -e "s/$(REPLACE_FILENAME)/$(OUTPUT_FILENAME)/" \
+		| sed -e "s/$(REPLACE_FILENAME)/$(GRF_FILE)/" \
+		| sed -e "s/$(REPLACE_TAR)/$(TAR_FILENAME)/" \
 		> $@
 	$(_V) [ -z "$(UNIX2DOS)" ] || $(UNIX2DOS) $(UNIX2DOS_FLAGS) $@
 
@@ -346,21 +333,13 @@ CP_FLAGS       ?= $(shell [ "$(OSTYPE)" = "Darwin" ] && echo "-rfX" || echo "-rf
 GRFID          ?= "$(shell which grfid 2>/dev/null)"
 GRFID_FLAGS    ?= -m
 
-# Rules on how to generate filenames. Usually no need to change
-
-# Define how the displayed name and the filename of the bundled grf shall look like:
-# The result will either be
-# nightly build:                   mynewgrf-nightly-r51
-# a release build (tagged version): mynewgrf-0.1
-# followed by an M, if the source repository is not a clean version.
-
-# Common to all filenames
-FILE_VERSION_STRING ?= $(shell [ -n "$(REPO_TAGS)" ] && echo "$(REPO_TAGS)$(REPO_MODIFIED)" || echo "$(REPO_BRANCH_STRING)$(NEWGRF_VERSION)$(REPO_MODIFIED)")
-DIR_NAME           := $(shell [ -n "$(REPO_TAGS)" ] && echo $(BASE_FILENAME)-$(FILE_VERSION_STRING) || echo $(BASE_FILENAME))
+# Use the release version in the bundle name, including untagged builds.
+FILE_VERSION_STRING ?= $(REPO_VERSION_STRING)
 VERSIONED_FILENAME := $(BASE_FILENAME)-$(FILE_VERSION_STRING)
+DIR_NAME           := $(VERSIONED_FILENAME)
 DIR_NAME_SRC       := $(VERSIONED_FILENAME)-source
 
-TAR_FILENAME       := $(shell if [[ ! -z "$(USE_VERSION)" ]]; then echo $(BASE_FILENAME)-$(FILE_VERSION_STRING); else echo $(DIR_NAME).tar; fi)
+TAR_FILENAME       := $(DIR_NAME).tar
 BZIP_FILENAME      := $(TAR_FILENAME).bz2
 GZIP_FILENAME      := $(TAR_FILENAME).gz
 XZ_FILENAME        := $(TAR_FILENAME).xz
@@ -550,9 +529,7 @@ ifdef GFX_SCRIPT_LIST_FILES
 	$(_E) "$(GENERATE_GFX):         Build the graphics dependencies"
 endif
 	$(_E) "$(GENERATE_GRF):         Build the grf file only ($(GRF_FILE))"
-ifdef MAIN_SRC_FILE
 	$(_E) "$(GENERATE_NML):         Generate the combined nml file only ($(NML_FILE))"
-endif
 	$(_E) "$(GENERATE_LNG):         Generate the language file(s) and custom_tags.txt"
 	$(_E)
 	$(_E) "clean:       Clean all built files"
@@ -576,9 +553,6 @@ endif
 	$(_E) "Valid command line variables are:"
 	$(_E) "Helper programmes:"
 	$(_E) "MAKE MAKE_FLAGS         defaults: $(MAKE) $(MAKE_FLAGS)"
-ifdef MAIN_SRC_FILE
-	$(_E) "CC CC_FLAGS             defaults: $(CC) $(CC_FLAGS)"
-endif
 	$(_E) "AWK                     defaults: $(AWK)"
 	$(_E) "GREP                    defaults: $(GREP)"
 	$(_E) "GRFID GRFID_FLAGS       defaults: $(GRFID) $(GRFID_FLAGS)"

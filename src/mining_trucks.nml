@@ -1,0 +1,897 @@
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y10, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 10, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y50, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 50, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y90, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 90, 0)
+}
+
+spritegroup group_mt_mckinley_dump_truck_coal_load {
+    loaded: [sprites_1960s_dump_truck_2_axle_x34_y10, sprites_1960s_dump_truck_2_axle_x34_y50, sprites_1960s_dump_truck_2_axle_x34_y90];
+    loading: [sprites_1960s_dump_truck_2_axle_x34_y10, sprites_1960s_dump_truck_2_axle_x34_y50, sprites_1960s_dump_truck_2_axle_x34_y90];
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y130, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 130, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y170, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 170, 0)
+}
+
+spritegroup group_mt_mckinley_dump_truck_iore_load {
+    loaded: [sprites_1960s_dump_truck_2_axle_x34_y10, sprites_1960s_dump_truck_2_axle_x34_y130, sprites_1960s_dump_truck_2_axle_x34_y170];
+    loading: [sprites_1960s_dump_truck_2_axle_x34_y10, sprites_1960s_dump_truck_2_axle_x34_y130, sprites_1960s_dump_truck_2_axle_x34_y170];
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y450, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 450, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y490, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 490, 0)
+}
+
+spritegroup group_mt_mckinley_dump_truck_core_load {
+    loaded: [sprites_1960s_dump_truck_2_axle_x34_y10, sprites_1960s_dump_truck_2_axle_x34_y450, sprites_1960s_dump_truck_2_axle_x34_y490];
+    loading: [sprites_1960s_dump_truck_2_axle_x34_y10, sprites_1960s_dump_truck_2_axle_x34_y450, sprites_1960s_dump_truck_2_axle_x34_y490];
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y290, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 290, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y330, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 330, 0)
+}
+
+spritegroup group_mt_mckinley_dump_truck_clay_load {
+    loaded: [sprites_1960s_dump_truck_2_axle_x34_y10, sprites_1960s_dump_truck_2_axle_x34_y290, sprites_1960s_dump_truck_2_axle_x34_y330];
+    loading: [sprites_1960s_dump_truck_2_axle_x34_y10, sprites_1960s_dump_truck_2_axle_x34_y290, sprites_1960s_dump_truck_2_axle_x34_y330];
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y530, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 530, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y570, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 570, 0)
+}
+
+spritegroup group_mt_mckinley_dump_truck_sand_load {
+    loaded: [sprites_1960s_dump_truck_2_axle_x34_y10, sprites_1960s_dump_truck_2_axle_x34_y530, sprites_1960s_dump_truck_2_axle_x34_y570];
+    loading: [sprites_1960s_dump_truck_2_axle_x34_y10, sprites_1960s_dump_truck_2_axle_x34_y530, sprites_1960s_dump_truck_2_axle_x34_y570];
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y370, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 370, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x34_y410, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_8_views_36px_28(34, 410, 0)
+}
+
+spritegroup group_mt_mckinley_dump_truck_grvl_load {
+    loaded: [sprites_1960s_dump_truck_2_axle_x34_y10, sprites_1960s_dump_truck_2_axle_x34_y370, sprites_1960s_dump_truck_2_axle_x34_y410];
+    loading: [sprites_1960s_dump_truck_2_axle_x34_y10, sprites_1960s_dump_truck_2_axle_x34_y370, sprites_1960s_dump_truck_2_axle_x34_y410];
+}
+
+spriteset(sprites_1960s_dump_truck_2_axle_x370_y14, "sprites/graphics/1960s_dump_truck_2_axle.png") {
+    layout_4_views_36px_2(370, 14, 0)
+}
+
+item(FEAT_ROADVEHS, mt_mckinley_dump_truck, 186) {
+    property {
+        name: string(STR_MT_MCKINLEY_DUMP_TRUCK);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1954, 7, 11);
+        reliability_decay: 32;
+        vehicle_life: 25;
+        model_life: 25;
+        cost_factor: 48;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 46;
+        speed: 112 nfo;
+        power: 400 hp;
+        weight: 20.0 ton;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x26;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 30;
+        refittable_cargo_classes: TIPPER_CLASSES;
+        non_refittable_cargo_classes: TIPPER_EXCLUDED;
+        cargo_allow_refit: [GRAI, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        COAL: group_mt_mckinley_dump_truck_coal_load;
+        IORE: group_mt_mckinley_dump_truck_iore_load;
+        CORE: group_mt_mckinley_dump_truck_core_load;
+        CLAY: group_mt_mckinley_dump_truck_clay_load;
+        AORE: group_mt_mckinley_dump_truck_core_load;
+        SAND: group_mt_mckinley_dump_truck_sand_load;
+        GRVL: group_mt_mckinley_dump_truck_grvl_load;
+        purchase: sprites_1960s_dump_truck_2_axle_x370_y14;
+        default: group_mt_mckinley_dump_truck_grvl_load;
+    }
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y10, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 10, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y50, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 50, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y90, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 90, 0)
+}
+
+spritegroup group_mt_rainier_dump_truck_coal_load {
+    loaded: [sprites_1960s_dump_truck_3_axle_x34_y10, sprites_1960s_dump_truck_3_axle_x34_y50, sprites_1960s_dump_truck_3_axle_x34_y90];
+    loading: [sprites_1960s_dump_truck_3_axle_x34_y10, sprites_1960s_dump_truck_3_axle_x34_y50, sprites_1960s_dump_truck_3_axle_x34_y90];
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y130, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 130, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y170, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 170, 0)
+}
+
+spritegroup group_mt_rainier_dump_truck_iore_load {
+    loaded: [sprites_1960s_dump_truck_3_axle_x34_y10, sprites_1960s_dump_truck_3_axle_x34_y130, sprites_1960s_dump_truck_3_axle_x34_y170];
+    loading: [sprites_1960s_dump_truck_3_axle_x34_y10, sprites_1960s_dump_truck_3_axle_x34_y130, sprites_1960s_dump_truck_3_axle_x34_y170];
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y450, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 450, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y490, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 490, 0)
+}
+
+spritegroup group_mt_rainier_dump_truck_core_load {
+    loaded: [sprites_1960s_dump_truck_3_axle_x34_y10, sprites_1960s_dump_truck_3_axle_x34_y450, sprites_1960s_dump_truck_3_axle_x34_y490];
+    loading: [sprites_1960s_dump_truck_3_axle_x34_y10, sprites_1960s_dump_truck_3_axle_x34_y450, sprites_1960s_dump_truck_3_axle_x34_y490];
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y290, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 290, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y330, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 330, 0)
+}
+
+spritegroup group_mt_rainier_dump_truck_clay_load {
+    loaded: [sprites_1960s_dump_truck_3_axle_x34_y10, sprites_1960s_dump_truck_3_axle_x34_y290, sprites_1960s_dump_truck_3_axle_x34_y330];
+    loading: [sprites_1960s_dump_truck_3_axle_x34_y10, sprites_1960s_dump_truck_3_axle_x34_y290, sprites_1960s_dump_truck_3_axle_x34_y330];
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y530, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 530, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y570, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 570, 0)
+}
+
+spritegroup group_mt_rainier_dump_truck_sand_load {
+    loaded: [sprites_1960s_dump_truck_3_axle_x34_y10, sprites_1960s_dump_truck_3_axle_x34_y530, sprites_1960s_dump_truck_3_axle_x34_y570];
+    loading: [sprites_1960s_dump_truck_3_axle_x34_y10, sprites_1960s_dump_truck_3_axle_x34_y530, sprites_1960s_dump_truck_3_axle_x34_y570];
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y370, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 370, 0)
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x34_y410, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_8_views_36px_29(34, 410, 0)
+}
+
+spritegroup group_mt_rainier_dump_truck_grvl_load {
+    loaded: [sprites_1960s_dump_truck_3_axle_x34_y10, sprites_1960s_dump_truck_3_axle_x34_y370, sprites_1960s_dump_truck_3_axle_x34_y410];
+    loading: [sprites_1960s_dump_truck_3_axle_x34_y10, sprites_1960s_dump_truck_3_axle_x34_y370, sprites_1960s_dump_truck_3_axle_x34_y410];
+}
+
+spriteset(sprites_1960s_dump_truck_3_axle_x370_y14, "sprites/graphics/1960s_dump_truck_3_axle.png") {
+    layout_4_views_36px_2(370, 14, 0)
+}
+
+item(FEAT_ROADVEHS, mt_rainier_dump_truck, 187) {
+    property {
+        name: string(STR_MT_RAINIER_DUMP_TRUCK);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1960, 1, 16);
+        reliability_decay: 32;
+        vehicle_life: 25;
+        model_life: 25;
+        cost_factor: 77;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 59;
+        speed: 112 nfo;
+        power: 600 hp;
+        weight: 35.0 ton;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x26;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 50;
+        refittable_cargo_classes: TIPPER_CLASSES;
+        non_refittable_cargo_classes: TIPPER_EXCLUDED;
+        cargo_allow_refit: [GRAI, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        COAL: group_mt_rainier_dump_truck_coal_load;
+        IORE: group_mt_rainier_dump_truck_iore_load;
+        CORE: group_mt_rainier_dump_truck_core_load;
+        CLAY: group_mt_rainier_dump_truck_clay_load;
+        AORE: group_mt_rainier_dump_truck_core_load;
+        SAND: group_mt_rainier_dump_truck_sand_load;
+        GRVL: group_mt_rainier_dump_truck_grvl_load;
+        purchase: sprites_1960s_dump_truck_3_axle_x370_y14;
+        default: group_mt_rainier_dump_truck_grvl_load;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, thunder_mountain_mining_truck_trailer_selection, extra_callback_info1 & 0xFF) {
+    1: return medium_belly_dump;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+spriteset(sprites_heavy_trucks_x370_y250, "sprites/graphics/heavy_trucks.png") {
+    layout_4_views_36px_3(370, 250, ANIM)
+}
+
+spriteset(sprites_heavy_trucks_x34_y250, "sprites/graphics/heavy_trucks.png") {
+    layout_8_views_36px_30(34, 250, ANIM)
+}
+
+switch(FEAT_ROADVEHS, PARENT, thunder_mountain_mining_truck_consist_graphics, num_vehs_in_consist - 1) {
+    0: sprites_heavy_trucks_x370_y250;
+    sprites_heavy_trucks_x34_y250;
+}
+
+item(FEAT_ROADVEHS, thunder_mountain_mining_truck, 188) {
+    property {
+        name: string(STR_THUNDER_MOUNTAIN_MINING_TRUCK);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1960, 1, 16);
+        reliability_decay: 32;
+        vehicle_life: 25;
+        model_life: 25;
+        cost_factor: 91;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 84;
+        speed: 96 nfo;
+        power: 600 hp;
+        weight: 40.0 ton;
+        tractive_effort_coefficient: 0.733333;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x28;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: TIPPER_CLASSES;
+        non_refittable_cargo_classes: TIPPER_EXCLUDED;
+        cargo_allow_refit: [GRAI, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 5;
+    }
+    graphics {
+        articulated_part: thunder_mountain_mining_truck_trailer_selection;
+        additional_text: string(STR_INFO_MINING_HAULS_ONE_90T_BELLY_DUMP_TRAILER);
+        default: thunder_mountain_mining_truck_consist_graphics;
+    }
+}
+
+spriteset(sprites_60t_mining_truck_x34_y10, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 10, 0)
+}
+
+spriteset(sprites_60t_mining_truck_x34_y50, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 50, 0)
+}
+
+spriteset(sprites_60t_mining_truck_x34_y90, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 90, 0)
+}
+
+spritegroup group_harney_peak_mining_truck_coal_load {
+    loaded: [sprites_60t_mining_truck_x34_y10, sprites_60t_mining_truck_x34_y50, sprites_60t_mining_truck_x34_y90];
+    loading: [sprites_60t_mining_truck_x34_y10, sprites_60t_mining_truck_x34_y50, sprites_60t_mining_truck_x34_y90];
+}
+
+spriteset(sprites_60t_mining_truck_x34_y130, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 130, 0)
+}
+
+spriteset(sprites_60t_mining_truck_x34_y170, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 170, 0)
+}
+
+spritegroup group_harney_peak_mining_truck_iore_load {
+    loaded: [sprites_60t_mining_truck_x34_y10, sprites_60t_mining_truck_x34_y130, sprites_60t_mining_truck_x34_y170];
+    loading: [sprites_60t_mining_truck_x34_y10, sprites_60t_mining_truck_x34_y130, sprites_60t_mining_truck_x34_y170];
+}
+
+spriteset(sprites_60t_mining_truck_x34_y450, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 450, 0)
+}
+
+spriteset(sprites_60t_mining_truck_x34_y490, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 490, 0)
+}
+
+spritegroup group_harney_peak_mining_truck_core_load {
+    loaded: [sprites_60t_mining_truck_x34_y10, sprites_60t_mining_truck_x34_y450, sprites_60t_mining_truck_x34_y490];
+    loading: [sprites_60t_mining_truck_x34_y10, sprites_60t_mining_truck_x34_y450, sprites_60t_mining_truck_x34_y490];
+}
+
+spriteset(sprites_60t_mining_truck_x34_y290, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 290, 0)
+}
+
+spriteset(sprites_60t_mining_truck_x34_y330, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 330, 0)
+}
+
+spritegroup group_harney_peak_mining_truck_clay_load {
+    loaded: [sprites_60t_mining_truck_x34_y10, sprites_60t_mining_truck_x34_y290, sprites_60t_mining_truck_x34_y330];
+    loading: [sprites_60t_mining_truck_x34_y10, sprites_60t_mining_truck_x34_y290, sprites_60t_mining_truck_x34_y330];
+}
+
+spriteset(sprites_60t_mining_truck_x34_y530, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 530, 0)
+}
+
+spriteset(sprites_60t_mining_truck_x34_y570, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 570, 0)
+}
+
+spritegroup group_harney_peak_mining_truck_sand_load {
+    loaded: [sprites_60t_mining_truck_x34_y10, sprites_60t_mining_truck_x34_y530, sprites_60t_mining_truck_x34_y570];
+    loading: [sprites_60t_mining_truck_x34_y10, sprites_60t_mining_truck_x34_y530, sprites_60t_mining_truck_x34_y570];
+}
+
+spriteset(sprites_60t_mining_truck_x34_y370, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 370, 0)
+}
+
+spriteset(sprites_60t_mining_truck_x34_y410, "sprites/graphics/60t_mining_truck.png") {
+    layout_8_views_36px_31(34, 410, 0)
+}
+
+spritegroup group_harney_peak_mining_truck_grvl_load {
+    loaded: [sprites_60t_mining_truck_x34_y10, sprites_60t_mining_truck_x34_y370, sprites_60t_mining_truck_x34_y410];
+    loading: [sprites_60t_mining_truck_x34_y10, sprites_60t_mining_truck_x34_y370, sprites_60t_mining_truck_x34_y410];
+}
+
+spriteset(sprites_60t_mining_truck_x370_y14, "sprites/graphics/60t_mining_truck.png") {
+    layout_4_views_36px_2(370, 14, 0)
+}
+
+item(FEAT_ROADVEHS, harney_peak_mining_truck, 189) {
+    property {
+        name: string(STR_HARNEY_PEAK_MINING_TRUCK);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1979, 1, 11);
+        reliability_decay: 32;
+        vehicle_life: 25;
+        model_life: 25;
+        cost_factor: 88;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 71;
+        speed: 128 nfo;
+        power: 770 hp;
+        weight: 43.0 ton;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x2D;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 60;
+        refittable_cargo_classes: TIPPER_CLASSES;
+        non_refittable_cargo_classes: TIPPER_EXCLUDED;
+        cargo_allow_refit: [GRAI, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        COAL: group_harney_peak_mining_truck_coal_load;
+        IORE: group_harney_peak_mining_truck_iore_load;
+        CORE: group_harney_peak_mining_truck_core_load;
+        CLAY: group_harney_peak_mining_truck_clay_load;
+        AORE: group_harney_peak_mining_truck_core_load;
+        SAND: group_harney_peak_mining_truck_sand_load;
+        GRVL: group_harney_peak_mining_truck_grvl_load;
+        purchase: sprites_60t_mining_truck_x370_y14;
+        default: group_harney_peak_mining_truck_grvl_load;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, bear_mountain_mining_truck_trailer_selection, extra_callback_info1 & 0xFF) {
+    1: return large_belly_dump;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+spriteset(sprites_heavy_trucks_x370_y334, "sprites/graphics/heavy_trucks.png") {
+    layout_4_views_36px_2(370, 334, 0)
+}
+
+spriteset(sprites_heavy_trucks_x34_y330, "sprites/graphics/heavy_trucks.png") {
+    layout_8_views_36px_32(34, 330, ANIM)
+}
+
+switch(FEAT_ROADVEHS, PARENT, bear_mountain_mining_truck_consist_graphics, num_vehs_in_consist - 1) {
+    0: sprites_heavy_trucks_x370_y334;
+    sprites_heavy_trucks_x34_y330;
+}
+
+item(FEAT_ROADVEHS, bear_mountain_mining_truck, 190) {
+    property {
+        name: string(STR_BEAR_MOUNTAIN_MINING_TRUCK);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1979, 10, 13);
+        reliability_decay: 32;
+        vehicle_life: 25;
+        model_life: 25;
+        cost_factor: 103;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 103;
+        speed: 112 nfo;
+        power: 770 hp;
+        weight: 49.0 ton;
+        tractive_effort_coefficient: 0.733333;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x28;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: TIPPER_CLASSES;
+        non_refittable_cargo_classes: TIPPER_EXCLUDED;
+        cargo_allow_refit: [GRAI, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        articulated_part: bear_mountain_mining_truck_trailer_selection;
+        additional_text: string(STR_INFO_MINING_HAULS_ONE_120T_BELLY_DUMP_TRAILER);
+        default: bear_mountain_mining_truck_consist_graphics;
+    }
+}
+
+spriteset(sprites_95t_mining_truck_x34_y10, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 10, 0)
+}
+
+spriteset(sprites_95t_mining_truck_x34_y50, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 50, 0)
+}
+
+spriteset(sprites_95t_mining_truck_x34_y90, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 90, 0)
+}
+
+spritegroup group_rockchuck_peak_mining_truck_coal_load {
+    loaded: [sprites_95t_mining_truck_x34_y10, sprites_95t_mining_truck_x34_y50, sprites_95t_mining_truck_x34_y90];
+    loading: [sprites_95t_mining_truck_x34_y10, sprites_95t_mining_truck_x34_y50, sprites_95t_mining_truck_x34_y90];
+}
+
+spriteset(sprites_95t_mining_truck_x34_y130, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 130, 0)
+}
+
+spriteset(sprites_95t_mining_truck_x34_y170, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 170, 0)
+}
+
+spritegroup group_rockchuck_peak_mining_truck_iore_load {
+    loaded: [sprites_95t_mining_truck_x34_y10, sprites_95t_mining_truck_x34_y130, sprites_95t_mining_truck_x34_y170];
+    loading: [sprites_95t_mining_truck_x34_y10, sprites_95t_mining_truck_x34_y130, sprites_95t_mining_truck_x34_y170];
+}
+
+spriteset(sprites_95t_mining_truck_x34_y450, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 450, 0)
+}
+
+spriteset(sprites_95t_mining_truck_x34_y490, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 490, 0)
+}
+
+spritegroup group_rockchuck_peak_mining_truck_core_load {
+    loaded: [sprites_95t_mining_truck_x34_y10, sprites_95t_mining_truck_x34_y450, sprites_95t_mining_truck_x34_y490];
+    loading: [sprites_95t_mining_truck_x34_y10, sprites_95t_mining_truck_x34_y450, sprites_95t_mining_truck_x34_y490];
+}
+
+spriteset(sprites_95t_mining_truck_x34_y290, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 290, 0)
+}
+
+spriteset(sprites_95t_mining_truck_x34_y330, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 330, 0)
+}
+
+spritegroup group_rockchuck_peak_mining_truck_clay_load {
+    loaded: [sprites_95t_mining_truck_x34_y10, sprites_95t_mining_truck_x34_y290, sprites_95t_mining_truck_x34_y330];
+    loading: [sprites_95t_mining_truck_x34_y10, sprites_95t_mining_truck_x34_y290, sprites_95t_mining_truck_x34_y330];
+}
+
+spriteset(sprites_95t_mining_truck_x34_y530, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 530, 0)
+}
+
+spriteset(sprites_95t_mining_truck_x34_y570, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 570, 0)
+}
+
+spritegroup group_rockchuck_peak_mining_truck_sand_load {
+    loaded: [sprites_95t_mining_truck_x34_y10, sprites_95t_mining_truck_x34_y530, sprites_95t_mining_truck_x34_y570];
+    loading: [sprites_95t_mining_truck_x34_y10, sprites_95t_mining_truck_x34_y530, sprites_95t_mining_truck_x34_y570];
+}
+
+spriteset(sprites_95t_mining_truck_x34_y370, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 370, 0)
+}
+
+spriteset(sprites_95t_mining_truck_x34_y410, "sprites/graphics/95t_mining_truck.png") {
+    layout_8_views_36px_31(34, 410, 0)
+}
+
+spritegroup group_rockchuck_peak_mining_truck_grvl_load {
+    loaded: [sprites_95t_mining_truck_x34_y10, sprites_95t_mining_truck_x34_y370, sprites_95t_mining_truck_x34_y410];
+    loading: [sprites_95t_mining_truck_x34_y10, sprites_95t_mining_truck_x34_y370, sprites_95t_mining_truck_x34_y410];
+}
+
+spriteset(sprites_95t_mining_truck_x370_y14, "sprites/graphics/95t_mining_truck.png") {
+    layout_4_views_36px_2(370, 14, 0)
+}
+
+item(FEAT_ROADVEHS, rockchuck_peak_mining_truck, 191) {
+    property {
+        name: string(STR_ROCKCHUCK_PEAK_MINING_TRUCK);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(2000, 1, 16);
+        reliability_decay: 32;
+        vehicle_life: 25;
+        model_life: 25;
+        cost_factor: 102;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 88;
+        speed: 148 nfo;
+        power: 930 hp;
+        weight: 58.0 ton;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x2D;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 95;
+        refittable_cargo_classes: TIPPER_CLASSES;
+        non_refittable_cargo_classes: TIPPER_EXCLUDED;
+        cargo_allow_refit: [GRAI, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        COAL: group_rockchuck_peak_mining_truck_coal_load;
+        IORE: group_rockchuck_peak_mining_truck_iore_load;
+        CORE: group_rockchuck_peak_mining_truck_core_load;
+        CLAY: group_rockchuck_peak_mining_truck_clay_load;
+        AORE: group_rockchuck_peak_mining_truck_core_load;
+        SAND: group_rockchuck_peak_mining_truck_sand_load;
+        GRVL: group_rockchuck_peak_mining_truck_grvl_load;
+        purchase: sprites_95t_mining_truck_x370_y14;
+        default: group_rockchuck_peak_mining_truck_grvl_load;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, camelback_mountain_mining_truck_trailer_selection, extra_callback_info1 & 0xFF) {
+    1: return large_belly_dump;
+    2: return trailer_drawbar;
+    3: return large_belly_dump;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+item(FEAT_ROADVEHS, camelback_mountain_mining_truck, 192) {
+    property {
+        name: string(STR_CAMELBACK_MOUNTAIN_MINING_TRUCK);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(2000, 10, 7);
+        reliability_decay: 32;
+        vehicle_life: 25;
+        model_life: 25;
+        cost_factor: 125;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 150;
+        speed: 120 nfo;
+        power: 930 hp;
+        weight: 63.75 ton;
+        tractive_effort_coefficient: 0.866667;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x28;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: TIPPER_CLASSES;
+        non_refittable_cargo_classes: TIPPER_EXCLUDED;
+        cargo_allow_refit: [GRAI, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        articulated_part: camelback_mountain_mining_truck_trailer_selection;
+        additional_text: string(STR_INFO_MINING_HAULS_TWO_120T_BELLY_DUMP_TRAILERS);
+        default: bear_mountain_mining_truck_consist_graphics;
+    }
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y10, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 10, 0)
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y50, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 50, 0)
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y90, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 90, 0)
+}
+
+spritegroup group_kilimanjaro_unitised_mining_truck_coal_load {
+    loaded: [sprites_unitised_mining_truck_x34_y10, sprites_unitised_mining_truck_x34_y50, sprites_unitised_mining_truck_x34_y90];
+    loading: [sprites_unitised_mining_truck_x34_y10, sprites_unitised_mining_truck_x34_y50, sprites_unitised_mining_truck_x34_y90];
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y130, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 130, 0)
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y170, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 170, 0)
+}
+
+spritegroup group_kilimanjaro_unitised_mining_truck_iore_load {
+    loaded: [sprites_unitised_mining_truck_x34_y10, sprites_unitised_mining_truck_x34_y130, sprites_unitised_mining_truck_x34_y170];
+    loading: [sprites_unitised_mining_truck_x34_y10, sprites_unitised_mining_truck_x34_y130, sprites_unitised_mining_truck_x34_y170];
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y450, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 450, 0)
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y490, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 490, 0)
+}
+
+spritegroup group_kilimanjaro_unitised_mining_truck_core_load {
+    loaded: [sprites_unitised_mining_truck_x34_y10, sprites_unitised_mining_truck_x34_y450, sprites_unitised_mining_truck_x34_y490];
+    loading: [sprites_unitised_mining_truck_x34_y10, sprites_unitised_mining_truck_x34_y450, sprites_unitised_mining_truck_x34_y490];
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y290, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 290, 0)
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y330, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 330, 0)
+}
+
+spritegroup group_kilimanjaro_unitised_mining_truck_clay_load {
+    loaded: [sprites_unitised_mining_truck_x34_y10, sprites_unitised_mining_truck_x34_y290, sprites_unitised_mining_truck_x34_y330];
+    loading: [sprites_unitised_mining_truck_x34_y10, sprites_unitised_mining_truck_x34_y290, sprites_unitised_mining_truck_x34_y330];
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y530, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 530, 0)
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y570, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 570, 0)
+}
+
+spritegroup group_kilimanjaro_unitised_mining_truck_sand_load {
+    loaded: [sprites_unitised_mining_truck_x34_y10, sprites_unitised_mining_truck_x34_y530, sprites_unitised_mining_truck_x34_y570];
+    loading: [sprites_unitised_mining_truck_x34_y10, sprites_unitised_mining_truck_x34_y530, sprites_unitised_mining_truck_x34_y570];
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y370, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 370, 0)
+}
+
+spriteset(sprites_unitised_mining_truck_x34_y410, "sprites/graphics/unitised_mining_truck.png") {
+    layout_8_views_36px_33(34, 410, 0)
+}
+
+spritegroup group_kilimanjaro_unitised_mining_truck_grvl_load {
+    loaded: [sprites_unitised_mining_truck_x34_y10, sprites_unitised_mining_truck_x34_y370, sprites_unitised_mining_truck_x34_y410];
+    loading: [sprites_unitised_mining_truck_x34_y10, sprites_unitised_mining_truck_x34_y370, sprites_unitised_mining_truck_x34_y410];
+}
+
+spriteset(sprites_unitised_mining_truck_x370_y14, "sprites/graphics/unitised_mining_truck.png") {
+    layout_4_views_36px_2(370, 14, 0)
+}
+
+item(FEAT_ROADVEHS, kilimanjaro_unitised_mining_truck, 193) {
+    property {
+        name: string(STR_KILIMANJARO_UNITISED_MINING_TRUCK);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1990, 1, 8);
+        reliability_decay: 32;
+        vehicle_life: 25;
+        model_life: 25;
+        cost_factor: 169;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 168;
+        speed: 184 nfo;
+        power: 1600 hp;
+        weight: 63.0 ton;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x2E;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 160;
+        refittable_cargo_classes: TIPPER_CLASSES;
+        non_refittable_cargo_classes: TIPPER_EXCLUDED;
+        cargo_allow_refit: [GRAI, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        COAL: group_kilimanjaro_unitised_mining_truck_coal_load;
+        IORE: group_kilimanjaro_unitised_mining_truck_iore_load;
+        CORE: group_kilimanjaro_unitised_mining_truck_core_load;
+        CLAY: group_kilimanjaro_unitised_mining_truck_clay_load;
+        AORE: group_kilimanjaro_unitised_mining_truck_core_load;
+        SAND: group_kilimanjaro_unitised_mining_truck_sand_load;
+        GRVL: group_kilimanjaro_unitised_mining_truck_grvl_load;
+        purchase: sprites_unitised_mining_truck_x370_y14;
+        default: group_kilimanjaro_unitised_mining_truck_grvl_load;
+    }
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y10, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 10, 0)
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y50, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 50, 0)
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y90, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 90, 0)
+}
+
+spritegroup group_wolfpen_ridge_dump_truck_coal_load {
+    loaded: [sprites_20xx_dump_truck_x34_y10, sprites_20xx_dump_truck_x34_y50, sprites_20xx_dump_truck_x34_y90];
+    loading: [sprites_20xx_dump_truck_x34_y10, sprites_20xx_dump_truck_x34_y50, sprites_20xx_dump_truck_x34_y90];
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y130, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 130, 0)
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y170, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 170, 0)
+}
+
+spritegroup group_wolfpen_ridge_dump_truck_iore_load {
+    loaded: [sprites_20xx_dump_truck_x34_y10, sprites_20xx_dump_truck_x34_y130, sprites_20xx_dump_truck_x34_y170];
+    loading: [sprites_20xx_dump_truck_x34_y10, sprites_20xx_dump_truck_x34_y130, sprites_20xx_dump_truck_x34_y170];
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y450, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 450, 0)
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y490, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 490, 0)
+}
+
+spritegroup group_wolfpen_ridge_dump_truck_core_load {
+    loaded: [sprites_20xx_dump_truck_x34_y10, sprites_20xx_dump_truck_x34_y450, sprites_20xx_dump_truck_x34_y490];
+    loading: [sprites_20xx_dump_truck_x34_y10, sprites_20xx_dump_truck_x34_y450, sprites_20xx_dump_truck_x34_y490];
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y290, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 290, 0)
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y330, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 330, 0)
+}
+
+spritegroup group_wolfpen_ridge_dump_truck_clay_load {
+    loaded: [sprites_20xx_dump_truck_x34_y10, sprites_20xx_dump_truck_x34_y290, sprites_20xx_dump_truck_x34_y330];
+    loading: [sprites_20xx_dump_truck_x34_y10, sprites_20xx_dump_truck_x34_y290, sprites_20xx_dump_truck_x34_y330];
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y530, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 530, 0)
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y570, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 570, 0)
+}
+
+spritegroup group_wolfpen_ridge_dump_truck_sand_load {
+    loaded: [sprites_20xx_dump_truck_x34_y10, sprites_20xx_dump_truck_x34_y530, sprites_20xx_dump_truck_x34_y570];
+    loading: [sprites_20xx_dump_truck_x34_y10, sprites_20xx_dump_truck_x34_y530, sprites_20xx_dump_truck_x34_y570];
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y370, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 370, 0)
+}
+
+spriteset(sprites_20xx_dump_truck_x34_y410, "sprites/graphics/20xx_dump_truck.png") {
+    layout_8_views_36px_28(34, 410, 0)
+}
+
+spritegroup group_wolfpen_ridge_dump_truck_grvl_load {
+    loaded: [sprites_20xx_dump_truck_x34_y10, sprites_20xx_dump_truck_x34_y370, sprites_20xx_dump_truck_x34_y410];
+    loading: [sprites_20xx_dump_truck_x34_y10, sprites_20xx_dump_truck_x34_y370, sprites_20xx_dump_truck_x34_y410];
+}
+
+spriteset(sprites_20xx_dump_truck_x370_y14, "sprites/graphics/20xx_dump_truck.png") {
+    layout_4_views_36px_2(370, 14, 0)
+}
+
+item(FEAT_ROADVEHS, wolfpen_ridge_dump_truck, 194) {
+    property {
+        name: string(STR_WOLFPEN_RIDGE_DUMP_TRUCK);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(2005, 4, 14);
+        reliability_decay: 32;
+        vehicle_life: 25;
+        model_life: 25;
+        cost_factor: 83;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 59;
+        speed: 160 nfo;
+        power: 700 hp;
+        weight: 35.0 ton;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x26;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 50;
+        refittable_cargo_classes: TIPPER_CLASSES;
+        non_refittable_cargo_classes: TIPPER_EXCLUDED;
+        cargo_allow_refit: [GRAI, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        COAL: group_wolfpen_ridge_dump_truck_coal_load;
+        IORE: group_wolfpen_ridge_dump_truck_iore_load;
+        CORE: group_wolfpen_ridge_dump_truck_core_load;
+        CLAY: group_wolfpen_ridge_dump_truck_clay_load;
+        AORE: group_wolfpen_ridge_dump_truck_core_load;
+        SAND: group_wolfpen_ridge_dump_truck_sand_load;
+        GRVL: group_wolfpen_ridge_dump_truck_grvl_load;
+        purchase: sprites_20xx_dump_truck_x370_y14;
+        default: group_wolfpen_ridge_dump_truck_grvl_load;
+    }
+}

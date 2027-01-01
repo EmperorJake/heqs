@@ -1,0 +1,502 @@
+switch(FEAT_ROADVEHS, SELF, gmund_mog_additional_text_current_year, current_year) {
+    0..1962: return string(STR_INFO_MOG_1947);
+    1963..1975: return string(STR_INFO_MOG_1963);
+    1976..1991: return string(STR_INFO_MOG_1976);
+    1992..2008: return string(STR_INFO_MOG_1992);
+    2009..2029: return string(STR_INFO_MOG_2009);
+    return string(STR_INFO_MOG_2030);
+}
+
+switch(FEAT_ROADVEHS, SELF, gmund_mog_power_build_year, build_year) {
+    0..1962: return 3;
+    1963..1975: return 7;
+    1976..1991: return 12;
+    1992..2008: return 16;
+    2009..2029: return 21;
+    return 28;
+}
+
+switch(FEAT_ROADVEHS, SELF, gmund_mog_weight_build_year, build_year) {
+    0..1962: return 8;
+    return 12;
+}
+
+switch(FEAT_ROADVEHS, SELF, gmund_mog_speed_build_year, build_year) {
+    0..1962: return 26;
+    1963..1975: return 38;
+    1976..1991: return 44;
+    return 50;
+}
+
+spriteset(sprites_gmund_mog_x176_y25, "sprites/graphics/gmund_mog.png") {
+    layout_1_views_28px(176, 25, 0)
+}
+
+spriteset(sprites_gmund_mog_x0_y25, "sprites/graphics/gmund_mog.png") {
+    layout_8_views_28px_3(0, 25, 0)
+}
+
+spriteset(sprites_gmund_mog_x0_y50, "sprites/graphics/gmund_mog.png") {
+    layout_8_views_28px_3(0, 50, 0)
+}
+
+spritegroup group_gmund_mog_body_load {
+    loaded: [sprites_gmund_mog_x0_y25, sprites_gmund_mog_x0_y50];
+    loading: [sprites_gmund_mog_x0_y25, sprites_gmund_mog_x0_y50];
+}
+
+item(FEAT_ROADVEHS, gmund_mog, 203) {
+    property {
+        name: string(STR_GMUND_MOG);
+        climates_available: rail_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1947, 10, 21);
+        reliability_decay: 32;
+        vehicle_life: 35;
+        model_life: VEHICLE_NEVER_EXPIRES;
+        cost_factor: 23;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 18;
+        speed: 104 nfo;
+        power: 30 hp;
+        weight: 2.0 ton;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x27;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 4;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GOOD;
+        refit_cost: 0;
+        length: 4;
+    }
+    graphics {
+        additional_text: gmund_mog_additional_text_current_year;
+        power: gmund_mog_power_build_year;
+        weight: gmund_mog_weight_build_year;
+        speed: gmund_mog_speed_build_year;
+        purchase: sprites_gmund_mog_x176_y25;
+        default: group_gmund_mog_body_load;
+    }
+}
+
+switch(FEAT_TRAINS, SELF, gmund_mog_hi_rail_truck_additional_text_current_year, current_year) {
+    0..1962: return string(STR_INFO_MOG_1958);
+    1963..1975: return string(STR_INFO_MOG_1963);
+    1976..1991: return string(STR_INFO_MOG_1976);
+    1992..2008: return string(STR_INFO_MOG_1992);
+    2009..2029: return string(STR_INFO_MOG_2009);
+    return string(STR_INFO_MOG_2030);
+}
+
+switch(FEAT_TRAINS, SELF, gmund_mog_hi_rail_truck_power_build_year, build_year) {
+    0..1962: return 30;
+    1963..1975: return 70;
+    1976..1991: return 120;
+    1992..2008: return 160;
+    2009..2029: return 210;
+    return 255;
+}
+
+switch(FEAT_TRAINS, SELF, gmund_mog_hi_rail_truck_weight_build_year, build_year) {
+    0..1962: return 7;
+    return 11;
+}
+
+switch(FEAT_TRAINS, SELF, gmund_mog_hi_rail_truck_speed_build_year, build_year) {
+    0..1975: return 42;
+    return 52;
+}
+
+spriteset(sprites_gmund_mog_x0_y0, "sprites/graphics/gmund_mog.png") {
+    layout_8_views_28px_4(0, 0, ANIM)
+}
+
+item(FEAT_TRAINS, gmund_mog_hi_rail_truck, 203) {
+    property {
+        name: string(STR_GMUND_MOG_HI_RAIL_TRUCK);
+        climates_available: rail_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1958, 1, 16);
+        reliability_decay: 32;
+        vehicle_life: 35;
+        model_life: VEHICLE_NEVER_EXPIRES;
+        cost_factor: 4;
+        running_cost_base: RUNNING_COST_DIESEL;
+        running_cost_factor: 34;
+        speed: 52 nfo;
+        power: 30 hp;
+        weight: 11 ton;
+        sprite_id: SPRITE_ID_NEW_TRAIN;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        tractive_effort_coefficient: 0.94902;
+        track_type: RAIL;
+        engine_class: ENGINE_CLASS_DIESEL;
+        length: 4;
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GOOD;
+        refit_cost: 0;
+    }
+    graphics {
+        additional_text: gmund_mog_hi_rail_truck_additional_text_current_year;
+        power: gmund_mog_hi_rail_truck_power_build_year;
+        weight: gmund_mog_hi_rail_truck_weight_build_year;
+        speed: gmund_mog_hi_rail_truck_speed_build_year;
+        default: sprites_gmund_mog_x0_y0;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, willamette_forklift_additional_text_current_year, current_year) {
+    0..1949: return string(STR_INFO_FORKLIFT_1936);
+    1950..1967: return string(STR_INFO_FORKLIFT_1950);
+    1968..1983: return string(STR_INFO_FORKLIFT_1968);
+    1984..2005: return string(STR_INFO_FORKLIFT_1984);
+    return string(STR_INFO_FORKLIFT_2006);
+}
+
+switch(FEAT_ROADVEHS, SELF, willamette_forklift_power_build_year, build_year) {
+    0..1949: return 3;
+    1950..1967: return 5;
+    1968..1983: return 7;
+    1984..2005: return 8;
+    return 9;
+}
+
+switch(FEAT_ROADVEHS, SELF, willamette_forklift_speed_build_year, build_year) {
+    0..1983: return 12;
+    1984..2005: return 15;
+    return 17;
+}
+
+spriteset(sprites_forklift_1_x176_y0, "sprites/graphics/forklift_1.png") {
+    layout_1_views_28px(176, 0, 0)
+}
+
+spriteset(sprites_forklift_1_x0_y0, "sprites/graphics/forklift_1.png") {
+    layout_8_views_28px_5(0, 0, 0)
+}
+
+spriteset(sprites_forklift_1_x0_y25, "sprites/graphics/forklift_1.png") {
+    layout_8_views_28px_5(0, 25, 0)
+}
+
+spritegroup group_willamette_forklift_body_load {
+    loaded: [sprites_forklift_1_x0_y0, sprites_forklift_1_x0_y25];
+    loading: [sprites_forklift_1_x0_y0, sprites_forklift_1_x0_y25];
+}
+
+item(FEAT_ROADVEHS, willamette_forklift, 204) {
+    property {
+        name: string(STR_WILLAMETTE_FORKLIFT);
+        climates_available: extra_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1936, 3, 1);
+        reliability_decay: 32;
+        vehicle_life: 35;
+        model_life: VEHICLE_NEVER_EXPIRES;
+        cost_factor: 16;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 10;
+        speed: 104 nfo;
+        power: 30 hp;
+        weight: 3.0 ton;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x27;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 2;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GOOD;
+        refit_cost: 0;
+        length: 3;
+    }
+    graphics {
+        additional_text: willamette_forklift_additional_text_current_year;
+        power: willamette_forklift_power_build_year;
+        speed: willamette_forklift_speed_build_year;
+        purchase: sprites_forklift_1_x176_y0;
+        default: group_willamette_forklift_body_load;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, fourtrac_trailer_selection, extra_callback_info1 & 0xFF) {
+    1: return tractor_trailer;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+spriteset(sprites_tractors_x336_y250, "sprites/graphics/tractors.png") {
+    layout_1_views_36px_2(336, 250, ANIM)
+}
+
+spriteset(sprites_tractors_x0_y210, "sprites/graphics/tractors.png") {
+    layout_8_views_36px_34(0, 210, ANIM)
+}
+
+spriteset(sprites_tractors_x0_y290, "sprites/graphics/tractors.png") {
+    layout_8_views_36px_34(0, 290, ANIM)
+}
+
+spriteset(sprites_tractors_x0_y250, "sprites/graphics/tractors.png") {
+    layout_8_views_36px_34(0, 250, ANIM)
+}
+
+switch(FEAT_ROADVEHS, SELF, fourtrac_appearance_cargo_standard, most_common_cargo_type) {
+    MAIL: sprites_tractors_x0_y210;
+    GOOD: sprites_tractors_x0_y210;
+    WOOD: sprites_tractors_x0_y290;
+    sprites_tractors_x0_y250;
+}
+
+switch(FEAT_ROADVEHS, PARENT, fourtrac_consist_graphics, num_vehs_in_consist - 1) {
+    0: sprites_tractors_x336_y250;
+    fourtrac_appearance_cargo_standard;
+}
+
+item(FEAT_ROADVEHS, fourtrac, 144) {
+    property {
+        name: string(STR_FOURTRAC);
+        climates_available: extra_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1971, 4, 18);
+        reliability_decay: 32;
+        vehicle_life: 30;
+        model_life: 30;
+        cost_factor: 22;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 17;
+        speed: 80 nfo;
+        power: 100 hp;
+        weight: 5.0 ton;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x27;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: fourtrac_trailer_selection;
+        additional_text: string(STR_INFO_TRACTOR_1972);
+        default: fourtrac_consist_graphics;
+    }
+}
+
+spriteset(sprites_tractors_x336_y450, "sprites/graphics/tractors.png") {
+    layout_1_views_36px_2(336, 450, ANIM)
+}
+
+spriteset(sprites_tractors_x0_y450, "sprites/graphics/tractors.png") {
+    layout_8_views_36px_35(0, 450, ANIM)
+}
+
+switch(FEAT_ROADVEHS, PARENT, super_speedytrac_consist_graphics, num_vehs_in_consist - 1) {
+    0: sprites_tractors_x336_y450;
+    sprites_tractors_x0_y450;
+}
+
+item(FEAT_ROADVEHS, super_speedytrac, 146) {
+    property {
+        name: string(STR_SUPER_SPEEDYTRAC);
+        climates_available: extra_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(2004, 12, 29);
+        reliability_decay: 32;
+        vehicle_life: 15;
+        model_life: 45;
+        cost_factor: 35;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 28;
+        speed: 160 nfo;
+        power: 210 hp;
+        weight: 10.0 ton;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x27;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: fourtrac_trailer_selection;
+        additional_text: string(STR_INFO_TRACTOR_2005);
+        default: super_speedytrac_consist_graphics;
+    }
+}
+
+spriteset(sprites_tractors_x336_y370, "sprites/graphics/tractors.png") {
+    layout_4_views_36px(336, 370, ANIM)
+}
+
+spriteset(sprites_tractors_x0_y370, "sprites/graphics/tractors.png") {
+    layout_8_views_36px_34(0, 370, ANIM)
+}
+
+switch(FEAT_ROADVEHS, PARENT, speedytrac_consist_graphics, num_vehs_in_consist - 1) {
+    0: sprites_tractors_x336_y370;
+    sprites_tractors_x0_y370;
+}
+
+item(FEAT_ROADVEHS, speedytrac, 145) {
+    property {
+        name: string(STR_SPEEDYTRAC);
+        climates_available: extra_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1990, 1, 2);
+        reliability_decay: 32;
+        vehicle_life: 15;
+        model_life: 30;
+        cost_factor: 24;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 24;
+        speed: 128 nfo;
+        power: 140 hp;
+        weight: 7.0 ton;
+        sound_effect: 23;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x27;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: fourtrac_trailer_selection;
+        additional_text: string(STR_INFO_TRACTOR_1990);
+        default: speedytrac_consist_graphics;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, kander_foundry_transporter_trailer_selection, extra_callback_info1 & 0xFF) {
+    1: return kander_steel_trailer;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+spriteset(sprites_foundry_transporters_x370_y10, "sprites/graphics/foundry_transporters.png") {
+    layout_4_views_36px_3(370, 10, ANIM)
+}
+
+spriteset(sprites_foundry_transporters_x34_y10, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_36(34, 10, ANIM)
+}
+
+switch(FEAT_ROADVEHS, PARENT, kander_foundry_transporter_consist_graphics, num_vehs_in_consist - 1) {
+    0: sprites_foundry_transporters_x370_y10;
+    sprites_foundry_transporters_x34_y10;
+}
+
+item(FEAT_ROADVEHS, kander_foundry_transporter, 181) {
+    property {
+        name: string(STR_KANDER_FOUNDRY_TRANSPORTER);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1966, 10, 20);
+        reliability_decay: 32;
+        vehicle_life: 40;
+        model_life: 25;
+        cost_factor: 86;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 87;
+        speed: 64 nfo;
+        power: 550 hp;
+        weight: 24.0 ton;
+        tractive_effort_coefficient: 0.662745;
+        sound_effect: 25;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x28;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 48;
+        cargo_capacity: 0;
+        refittable_cargo_classes: STEEL_CLASSES;
+        non_refittable_cargo_classes: STEEL_EXCLUDED;
+        cargo_allow_refit: [STEL, ALUM, SCRP];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        articulated_part: kander_foundry_transporter_trailer_selection;
+        default: kander_foundry_transporter_consist_graphics;
+    }
+}
+
+spriteset(sprites_foundry_transporters_x34_y930, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 930, ANIM)
+}
+
+spriteset(sprites_foundry_transporters_x34_y970, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 970, ANIM)
+}
+
+spriteset(sprites_foundry_transporters_x34_y1010, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 1010, ANIM)
+}
+
+spritegroup group_grindelwald_foundry_transporter_scrp_load {
+    loaded: [sprites_foundry_transporters_x34_y930, sprites_foundry_transporters_x34_y970, sprites_foundry_transporters_x34_y1010];
+    loading: [sprites_foundry_transporters_x34_y930, sprites_foundry_transporters_x34_y970, sprites_foundry_transporters_x34_y1010];
+}
+
+spriteset(sprites_foundry_transporters_x34_y770, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_19(34, 770, ANIM)
+}
+
+spriteset(sprites_foundry_transporters_x34_y810, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 810, ANIM)
+}
+
+spriteset(sprites_foundry_transporters_x34_y850, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 850, ANIM)
+}
+
+spriteset(sprites_foundry_transporters_x34_y890, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 890, ANIM)
+}
+
+spritegroup group_grindelwald_foundry_transporter_body_load {
+    loaded: [sprites_foundry_transporters_x34_y770, sprites_foundry_transporters_x34_y810, sprites_foundry_transporters_x34_y850, sprites_foundry_transporters_x34_y890];
+    loading: [sprites_foundry_transporters_x34_y770, sprites_foundry_transporters_x34_y810, sprites_foundry_transporters_x34_y850, sprites_foundry_transporters_x34_y890];
+}
+
+item(FEAT_ROADVEHS, grindelwald_foundry_transporter, 180) {
+    property {
+        name: string(STR_GRINDELWALD_FOUNDRY_TRANSPORTER);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1971, 9, 25);
+        reliability_decay: 32;
+        vehicle_life: 30;
+        model_life: 99;
+        cost_factor: 53;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 63;
+        speed: 72 nfo;
+        power: 240 hp;
+        weight: 20.0 ton;
+        tractive_effort_coefficient: 0.482353;
+        sound_effect: 25;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x26;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 48;
+        cargo_capacity: 55;
+        refittable_cargo_classes: STEEL_CLASSES;
+        non_refittable_cargo_classes: STEEL_EXCLUDED;
+        cargo_allow_refit: [STEL, ALUM, SCRP];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        SCRP: group_grindelwald_foundry_transporter_scrp_load;
+        default: group_grindelwald_foundry_transporter_body_load;
+    }
+}

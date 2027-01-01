@@ -1,0 +1,13 @@
+##grflangid 0x04
+STR_PARAM_RUNNING_COST                                   :Ajustar costes de operación
+STR_PARAM_RUNNING_COST_DESC                              :Permite ajustar los costes de operación de los vehículos de este conjunto (por ejemplo, para equilibrarlos con otros conjuntos de vehículos)
+STR_PARAM_PURCHASE_COST                                  :Ajustar costes de compra
+STR_PARAM_PURCHASE_COST_DESC                             :Permite ajustar los costes de compra de los vehículos de este conjunto (por ejemplo, para equilibrarlos con otros conjuntos de vehículos)
+STR_PARAM_TRAMS                                          :Tranvías
+STR_PARAM_TRAMS_DESC                                     :Controla la disponibilidad de los tranvías HEQS en el menú de compra (y para reemplazo automático).{}Los vehículos ya construidos y otros conjuntos de vehículos distintos de HEQS no son afectados.{}Afecta a: todos los tranvías industriales.
+STR_PARAM_CORE_VEHICLES                                  :Vehículos de Carretera Principales
+STR_PARAM_CORE_VEHICLES_DESC                             :Controla la disponibilidad de los vehículos principales de HEQS en el menú de compra (y para reemplazo automático).{}Los vehículos ya construidos y otros conjuntos de vehículos distintos de HEQS no son afectados.{}Afecta a: vehículos como camiones de minería, transportes de forja y camiones de madera.
+STR_PARAM_EXTRA_VEHICLES                                 :Vehículos de Carretera Extra
+STR_PARAM_EXTRA_VEHICLES_DESC                            :Controla la disponibilidad de los vehículos extra de HEQS en el menú de compra (y para reemplazo automático).{}Los vehículos ya construidos y otros conjuntos de vehículos distintos de HEQS no son afectados.{}Afecta a: vehículos de carretera tales como bulldózers y tractores.
+STR_PARAM_RAIL_VEHICLES                                  :Vehículos de raíl
+STR_PARAM_RAIL_VEHICLES_DESC                             :Controla la disponibilidad de los vehículos de raíl de HEQS en el menú de compra (y para reemplazo automático).{}Los vehículos ya construidos y otros conjuntos de vehículos distintos de HEQS no son afectados.{}Afecta a: vehículos de raíl tales como el Gmund Mog Hi-Rail Truck.

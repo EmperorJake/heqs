@@ -1,0 +1,144 @@
+##grflangid 0x01
+STR_NAME                                                :{TITLE}
+STR_DESC                                                :Heavy Equipment Set by andythenorth and contributors. Industrial trams, mining and logging trucks, crawlers, tractors and specialist vehicles.
+STR_WHEELS                                              : (wheeled trailer)
+STR_SLED                                                : (sled)
+STR_FLOAT                                               : (flotation trailer)
+STR_INFO_CRAWLER_6_SUPPLY_1937                          :Hauls: Three 10t trailers or sleds{}Model: 1937{}{}Variations (random): Cab
+STR_INFO_CRAWLER_6_SUPPLY_1955                          :Hauls: Three 12t trailers or sleds{}Model: 1955{}{}Variations (random): Cab
+STR_INFO_CRAWLER_6_SUPPLY_1969                          :Hauls: Three 14t trailers or sleds{}Model: 1969{}{}Variations (random): Cab
+STR_INFO_CRAWLER_6_SUPPLY_1980                          :Hauls: Three 16t trailers or sleds{}Model: 1980{}{}Variations (random): Cab
+STR_INFO_CRAWLER_6_SUPPLY_1993                          :Hauls: Three 19t trailers or sleds{}Model: 1993{}{}Variations (random): Cab
+STR_INFO_CRAWLER_6_SUPPLY_2009                          :Hauls: Three 22t trailers or sleds{}Model: 2009 (Electric Drive){}{}Variations (random): Cab
+STR_INFO_CRAWLER_6_LOGS_1937                            :Hauls: 30t of logs or one 30t belly-dump trailer{}Model: 1937{}{}Variations (random): Cab
+STR_INFO_CRAWLER_6_LOGS_1955                            :Hauls: 36t of logs or one 36t belly-dump trailer{}Model: 1955{}{}Variations (random): Cab
+STR_INFO_CRAWLER_6_LOGS_1969                            :Hauls: 42t of logs or one 42t belly-dump trailer{}Model: 1969{}{}Variations (random): Cab style
+STR_INFO_CRAWLER_6_LOGS_1980                            :Hauls: 42t of logs or one 42t belly-dump trailer{}Model: 1980{}{}Variations (random): Cab style
+STR_INFO_CRAWLER_6_LOGS_1993                            :Hauls: 56t of logs or one 56t belly-dump trailer{}Model: 1993{}{}Variations (random): Cab style
+STR_INFO_CRAWLER_6_LOGS_2009                            :Hauls: 56t of logs or one 56t belly-dump trailer{}Model: 2009 (Electric Drive){}{}Variations (random): Cab style
+STR_INFO_CRAWLER_8_SUPPLY_1940                          :Hauls: Four 12t trailers or sleds{}Model: 1940{}{}Variations (random): Bulldozer blade, cab
+STR_INFO_CRAWLER_8_SUPPLY_1955                          :Hauls: Four 12t low-ground-pressure trailers or sleds{}Model: 1955{}{}Variations (random): Bulldozer blade, cab style
+STR_INFO_CRAWLER_8_SUPPLY_1969                          :Hauls: Four 14t low-ground-pressure trailers or sleds{}Model: 1969{}{}Variations (random): Bulldozer blade, cab style
+STR_INFO_CRAWLER_8_SUPPLY_1980                          :Hauls: Four 19t low-ground-pressure trailers or sleds{}Model: 1980 (Elevated drive){}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_8_SUPPLY_1991                          :Hauls: Four 24t low-ground-pressure trailers or sleds{}Model: 1991 (Elevated drive){}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_8_SUPPLY_2005                          :Hauls: Four 29t low-ground-pressure trailers or sleds{}Model: 2005 (Elevated drive){}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_8_LOGS_1940                            :auls: Two 30t log trailers or belly-dump trailers{}Model: 1940{}{}Variations (random): Bulldozer blade, cab
+STR_INFO_CRAWLER_8_LOGS_1955                            :Hauls: Two 36t log trailers or belly-dump trailers{}Model: 1955{}{}Variations (random): Bulldozer blade, cab style
+STR_INFO_CRAWLER_8_LOGS_1969                            :Hauls: Two 42t log trailers or belly-dump trailers{}Model: 1969{}{}Variations (random): Bulldozer blade, cab style
+STR_INFO_CRAWLER_8_LOGS_1980                            :Hauls: Two 56t log trailers or belly-dump trailers{}Model: 1980 (Elevated drive){}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_8_LOGS_1991                            :Hauls: Two 70t log trailers or belly-dump trailers{}Model: 1991 (Elevated drive){}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_8_LOGS_2005                            :Hauls: Two 84t log trailers or belly-dump trailers{}Model: 2005 (Elevated drive){}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_9_SUPPLY_1970                          :Hauls: Seven 14t low-ground-pressure trailers or sleds{}Model: 1970{}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_9_SUPPLY_1980                          :Hauls: Seven 19t low-ground-pressure trailers or sleds{}Model: 1980 (Elevated drive){}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_9_SUPPLY_1991                          :Hauls: Seven 24t low-ground-pressure trailers or sleds{}Model: 1991 (Elevated drive){}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_9_SUPPLY_2005                          :Hauls: Seven 29t low-ground-pressure trailers or sleds{}Model: 2005 (Elevated drive){}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_9_LOGS_1970                            :Hauls: Three 42t log trailers or belly-dump trailers{}Model: 1970{}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_9_LOGS_1980                            :Hauls: Three 56t log trailers or belly-dump trailers{}Model: 1980 (Elevated drive){}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_9_LOGS_1991                            :Hauls: Three 70t log trailers or belly-dump trailers{}Model: 1991 (Elevated drive){}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_9_LOGS_2005                            :Hauls: Three 84t log trailers or belly-dump trailers{}Model: 2005 (Elevated drive){}{}Variations (random): Bulldozer blade
+STR_INFO_CRAWLER_9_SUPPLY_1998                          :Hauls: Three 22t trailers{}Model: 1998
+STR_INFO_SINGLE_LOG_TRAILER                             :Hauls: One logging trailer
+STR_INFO_DOUBLE_LOG_TRAILER                             :Hauls: Two logging trailers
+STR_INFO_MINING_HAULS_ONE_90T_BELLY_DUMP_TRAILER        :Hauls: One 90t belly-dump trailer
+STR_INFO_MINING_HAULS_ONE_120T_BELLY_DUMP_TRAILER       :Hauls: One 120t belly-dump trailer
+STR_INFO_MINING_HAULS_TWO_120T_BELLY_DUMP_TRAILERS      :Hauls: Two 120t belly-dump trailers
+STR_INFO_MOG_1947                                       :Model: 1947
+STR_INFO_MOG_1958                                       :Model: 1958
+STR_INFO_MOG_1963                                       :Model: 1963
+STR_INFO_MOG_1976                                       :Model: 1976
+STR_INFO_MOG_1992                                       :Model: 1992
+STR_INFO_MOG_2009                                       :Model: 2009
+STR_INFO_MOG_2030                                       :Model: 2030
+STR_INFO_FORKLIFT_1936                                  :Model: 1936
+STR_INFO_FORKLIFT_1950                                  :Model: 1950
+STR_INFO_FORKLIFT_1968                                  :Model: 1968
+STR_INFO_FORKLIFT_1984                                  :Model: 1984
+STR_INFO_FORKLIFT_2006                                  :Model: 2006
+STR_INFO_TRACTOR_1972                                   :Hauls: One 19t trailer{}Model: 1972{}{}Variations: Livery depends on cargo refit
+STR_INFO_TRACTOR_2005                                   :Hauls: One 19t trailer{}Model: 2005
+STR_INFO_TRACTOR_1990                                   :Hauls: One 19t trailer{}Model: 1990
+STR_PARAM_RUNNING_COST                                  :Running costs
+STR_COST_0                                              :1 / 512
+STR_COST_1                                              :1 / 256
+STR_COST_2                                              :1 / 128
+STR_COST_3                                              :1 / 64
+STR_COST_4                                              :1 / 32
+STR_COST_5                                              :1 / 16
+STR_COST_6                                              :1 / 8
+STR_COST_7                                              :1 / 4
+STR_COST_8                                              :1 / 2
+STR_COST_9                                              :Default
+STR_COST_10                                             :2x
+STR_COST_11                                             :4x
+STR_COST_12                                             :8x
+STR_COST_13                                             :16x
+STR_COST_14                                             :32x
+STR_COST_15                                             :64x
+STR_COST_16                                             :128x
+STR_COST_17                                             :256x
+STR_COST_18                                             :512x
+STR_PARAM_PURCHASE_COST                                 :Purchase costs
+STR_PARAM_TRAMS                                         :Industrial trams
+STR_PARAM_CORE_VEHICLES                                 :Core road vehicles
+STR_PARAM_EXTRA_VEHICLES                                :Extra road vehicles
+STR_PARAM_RAIL_VEHICLES                                 :Rail vehicles
+STR_NO_6_CRAWLER_GENERAL_PURPOSE                        :No. 6 Crawler (General Purpose)
+STR_NO_6_CRAWLER_LOGGING_MINING                         :No. 6 Crawler (Logging / Mining)
+STR_NO_8_CRAWLER_SUPPLY_TRAIN                           :No. 8 Crawler (Supply Train)
+STR_NO_8_CRAWLER_LOGGING_MINING                         :No. 8 Crawler (Logging / Mining)
+STR_NO_9_CRAWLER_SUPPLY_TRAIN                           :No. 9 Crawler (Supply Train)
+STR_NO_9_CRAWLER_LOGGING_MINING                         :No. 9 Crawler (Logging / Mining)
+STR_RED_PEAK_ARTICULATED_CRAWLER                        :Red Peak Articulated Crawler
+STR_CASCADE_C10_LOGGING_TRUCK                           :Cascade C10 Logging Truck
+STR_CASCADE_C16_LOGGING_TRUCK                           :Cascade C16 Logging Truck
+STR_MACKENZIE_LOGGING_TRUCK                             :Mackenzie Logging Truck
+STR_MT_MCKINLEY_DUMP_TRUCK                              :Mt. McKinley Dump Truck
+STR_MT_RAINIER_DUMP_TRUCK                               :Mt. Rainier Dump Truck
+STR_THUNDER_MOUNTAIN_MINING_TRUCK                       :Thunder Mountain Mining Truck
+STR_HARNEY_PEAK_MINING_TRUCK                            :Harney Peak Mining Truck
+STR_BEAR_MOUNTAIN_MINING_TRUCK                          :Bear Mountain Mining Truck
+STR_ROCKCHUCK_PEAK_MINING_TRUCK                         :Rockchuck Peak Mining Truck
+STR_CAMELBACK_MOUNTAIN_MINING_TRUCK                     :Camelback Mountain Mining Truck
+STR_KILIMANJARO_UNITISED_MINING_TRUCK                   :Kilimanjaro Unitised Mining Truck
+STR_WOLFPEN_RIDGE_DUMP_TRUCK                            :Wolfpen Ridge Dump Truck
+STR_GMUND_MOG                                           :Gmund Mog
+STR_GMUND_MOG_HI_RAIL_TRUCK                             :Gmund Mog Hi-Rail Truck
+STR_WILLAMETTE_FORKLIFT                                 :Willamette Forklift
+STR_FOURTRAC                                            :Fourtrac
+STR_SUPER_SPEEDYTRAC                                    :Super Speedytrac
+STR_SPEEDYTRAC                                          :Speedytrac
+STR_KANDER_FOUNDRY_TRANSPORTER                          :Kander Foundry Transporter
+STR_GRINDELWALD_FOUNDRY_TRANSPORTER                     :Grindelwald Foundry Transporter
+STR_DORSTFELD_INDUSTRIAL_TRAM_STEAM                     :0-4-0 Dorstfeld Industrial Tram (Steam) (Short)
+STR_DORSTFELD_INDUSTRIAL_TRAM_STEAM_MEDIUM              :0-4-0 Dorstfeld Industrial Tram (Steam) (Medium)
+STR_DORSTFELD_INDUSTRIAL_TRAM_STEAM_LONG                :0-4-0 Dorstfeld Industrial Tram (Steam) (Long)
+STR_CHEMNITZ_INDUSTRIAL_TRAM_STEAM                      :0-6-0 Chemnitz Industrial Tram (Steam) (Short)
+STR_CHEMNITZ_INDUSTRIAL_TRAM_STEAM_MEDIUM               :0-6-0 Chemnitz Industrial Tram (Steam) (Medium)
+STR_CHEMNITZ_INDUSTRIAL_TRAM_STEAM_LONG                 :0-6-0 Chemnitz Industrial Tram (Steam) (Long)
+STR_KASSEL_INDUSTRIAL_TRAM_STEAM                        :0-8-0 Kassel Industrial Tram (Steam) (Short)
+STR_KASSEL_INDUSTRIAL_TRAM_STEAM_MEDIUM                 :0-8-0 Kassel Industrial Tram (Steam) (Medium)
+STR_KASSEL_INDUSTRIAL_TRAM_STEAM_LONG                   :0-8-0 Kassel Industrial Tram (Steam) (Long)
+STR_AFONSIDE_INDUSTRIAL_TRAM_STEAM                      :0-6-6-0 Afonside Industrial Tram (Steam) (Short)
+STR_AFONSIDE_INDUSTRIAL_TRAM_STEAM_MEDIUM               :0-6-6-0 Afonside Industrial Tram (Steam) (Medium)
+STR_AFONSIDE_INDUSTRIAL_TRAM_STEAM_LONG                 :0-6-6-0 Afonside Industrial Tram (Steam) (Long)
+STR_KREUZBERG_INDUSTRIAL_TRAM_ELECTRIC                  :Kreuzberg Industrial Tram (Electric) (Short)
+STR_KREUZBERG_INDUSTRIAL_TRAM_ELECTRIC_MEDIUM           :Kreuzberg Industrial Tram (Electric) (Medium)
+STR_KREUZBERG_INDUSTRIAL_TRAM_ELECTRIC_LONG             :Kreuzberg Industrial Tram (Electric) (Long)
+STR_HENNIGSDORF_INDUSTRIAL_TRAM_ELECTRIC                :Hennigsdorf Industrial Tram (Electric) (Short)
+STR_HENNIGSDORF_INDUSTRIAL_TRAM_ELECTRIC_MEDIUM         :Hennigsdorf Industrial Tram (Electric) (Medium)
+STR_HENNIGSDORF_INDUSTRIAL_TRAM_ELECTRIC_LONG           :Hennigsdorf Industrial Tram (Electric) (Long)
+STR_ISHIZUCHI_INDUSTRIAL_TRAM_ELECTRIC                  :Ishizuchi Industrial Tram (Electric) (Short)
+STR_ISHIZUCHI_INDUSTRIAL_TRAM_ELECTRIC_MEDIUM           :Ishizuchi Industrial Tram (Electric) (Medium)
+STR_ISHIZUCHI_INDUSTRIAL_TRAM_ELECTRIC_LONG             :Ishizuchi Industrial Tram (Electric) (Long)
+STR_DYNAMO_EXPRESS_TRAM_ELECTRIC                        :Dynamo Express Tram (Electric) (Short)
+STR_DYNAMO_EXPRESS_TRAM_ELECTRIC_MEDIUM                 :Dynamo Express Tram (Electric) (Medium)
+STR_DYNAMO_EXPRESS_TRAM_ELECTRIC_LONG                   :Dynamo Express Tram (Electric) (Long)
+STR_YONKERS_RAILMOTOR_STEAM                             :Yonkers Railmotor (Steam)
+STR_WINTERTHUR_RAILMOTOR_ELECTRIC                       :Winterthur Railmotor (Electric)
+STR_PORT_JACK_RAILMOTOR_ELECTRIC                        :Port Jack Railmotor (Electric)
+STR_PARAM_RUNNING_COST_DESC                             :Adjust the running costs of the vehicles within this set (e.g, to balance it against other sets)
+STR_PARAM_PURCHASE_COST_DESC                            :Adjust the purchase costs of the vehicles within this set (e.g, to balance it against other sets)
+STR_PARAM_TRAMS_DESC                                    :Control availability of HEQS trams in buy menu (and for auto-replace).{}Vehicles that are already built are unaffected. Sets other than HEQS are unaffected.{}Affects: all industrial trams.
+STR_PARAM_CORE_VEHICLES_DESC                            :Control availability of HEQS core road vehicles in buy menu (and for auto-replace).{}Vehicles that are already built are unaffected. Sets other than HEQS are unaffected.{}Affects:  vehicles such as mining trucks, foundry transporters and log trucks.
+STR_PARAM_EXTRA_VEHICLES_DESC                           :Control availability of HEQS extra road vehicles in buy menu (and for auto-replace).{}Vehicles that are already built are unaffected. Sets other than HEQS are unaffected.{}Affects: road vehicles such as forklift, crawlers and wheeled tractors.
+STR_PARAM_RAIL_VEHICLES_DESC                            :Control availability of HEQS rail vehicles in buy menu (and for auto-replace).{}Vehicles that are already built are unaffected. Sets other than HEQS are unaffected.{}Affects: rail vehicles such as Gmund Mog Hi-Rail Truck.

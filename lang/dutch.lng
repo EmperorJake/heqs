@@ -1,0 +1,13 @@
+##grflangid 0x1F
+STR_PARAM_RUNNING_COST                                   :Onderhoudskosten aanpassen
+STR_PARAM_RUNNING_COST_DESC                              :Wijzig de onderhoudskosten voor voertuigen in deze set (bijvoorbeeld om ze in lijn te stellen met andere voertuigsets)
+STR_PARAM_PURCHASE_COST                                  :Aanschafkosten aanpassen
+STR_PARAM_PURCHASE_COST_DESC                             :Wijzig de aanschafkosten voor voertuigen in deze set (bijvoorbeeld om ze in lijn te stellen met andere voertuigsets)
+STR_PARAM_TRAMS                                          :Trams
+STR_PARAM_CORE_VEHICLES                                  :Basiswegvoertuigen
+STR_PARAM_EXTRA_VEHICLES                                 :Extra wegvoertuigen
+STR_PARAM_RAIL_VEHICLES                                  :Spoorwegvoertuigen
+STR_PARAM_TRAMS_DESC                                     :Beschikbaarheid van HEQS trams in aankoopmenu (en automatisch vervangen) beheren.{}Voertuigen die al gekocht zijn en voertuigen buiten HEQS worden niet beïnvloed.{}Beïnvloedt: alle industrieële trams.
+STR_PARAM_CORE_VEHICLES_DESC                             :Beschikbaarheid van HEQS basiswegvoertuigen in aankoopmenu (en automatisch vervangen) beheren.{}Voertuigen die al gekocht zijn en voertuigen buiten HEQS worden niet beïnvloed.{}Beïnvloedt: voertuigen zoals mijnbouw-, hoge aslast- en bosbouwtrucks.
+STR_PARAM_EXTRA_VEHICLES_DESC                            :Beschikbaarheid van HEQS extra wegvoertuigen in aankoopmenu (en automatisch vervangen) beheren.{}Voertuigen die al gekocht zijn en voertuigen buiten HEQS worden niet beïnvloed.{}Beïnvloedt: voertuigen zoals rupsvoertuigen en tractoren.
+STR_PARAM_RAIL_VEHICLES_DESC                             :Beschikbaarheid van HEQS spoorwegvoertuigen in aankoopmenu (en automatisch vervangen) beheren.{}Voertuigen die al gekocht zijn en voertuigen buiten HEQS worden niet beïnvloed.{}Beïnvloedt: spoorwegvoertuigen zoals Gmund Mog Hi-Rail Truck.

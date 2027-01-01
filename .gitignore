@@ -1,0 +1,9 @@
+/Makefile.local
+/.nmlcache/
+/heqs_in_nml.nml
+/heqs_in_nml.nml.tmp
+/heqs_in_nml.grf
+/heqs_in_nml-*.tar
+/heqs_in_nml-*/
+/docs/readme.txt
+/custom_tags.txt

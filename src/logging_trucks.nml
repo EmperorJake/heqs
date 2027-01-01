@@ -1,0 +1,138 @@
+switch(FEAT_ROADVEHS, SELF, cascade_c10_logging_truck_trailer_selection, extra_callback_info1 & 0xFF) {
+    1: return logging_trailer_80t_large;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+spriteset(sprites_heavy_trucks_x370_y890, "sprites/graphics/heavy_trucks.png") {
+    layout_4_views_36px_3(370, 890, 0)
+}
+
+spriteset(sprites_heavy_trucks_x34_y890, "sprites/graphics/heavy_trucks.png") {
+    layout_8_views_36px_27(34, 890, 0)
+}
+
+spriteset(sprites_heavy_trucks_x34_y850, "sprites/graphics/heavy_trucks.png") {
+    layout_8_views_36px_27(34, 850, 0)
+}
+
+spritegroup group_cascade_c10_logging_truck_standard_load {
+    loaded: [sprites_heavy_trucks_x34_y890, sprites_heavy_trucks_x34_y850];
+    loading: [sprites_heavy_trucks_x34_y850];
+}
+
+switch(FEAT_ROADVEHS, PARENT, cascade_c10_logging_truck_consist_graphics, num_vehs_in_consist - 1) {
+    0: sprites_heavy_trucks_x370_y890;
+    group_cascade_c10_logging_truck_standard_load;
+}
+
+item(FEAT_ROADVEHS, cascade_c10_logging_truck, 170) {
+    property {
+        name: string(STR_CASCADE_C10_LOGGING_TRUCK);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1971, 1, 1);
+        reliability_decay: 32;
+        vehicle_life: 40;
+        model_life: VEHICLE_NEVER_EXPIRES;
+        cost_factor: 76;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 78;
+        speed: 128 nfo;
+        power: 520 hp;
+        weight: 23.0 ton;
+        tractive_effort_coefficient: 0.8;
+        sound_effect: 25;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x27;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 1;
+        refittable_cargo_classes: LOGS_CLASSES;
+        non_refittable_cargo_classes: LOGS_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        articulated_part: cascade_c10_logging_truck_trailer_selection;
+        additional_text: string(STR_INFO_SINGLE_LOG_TRAILER);
+        default: cascade_c10_logging_truck_consist_graphics;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, cascade_c16_logging_truck_trailer_selection, extra_callback_info1 & 0xFF) {
+    1: return logging_trailer_80t_medium;
+    2: return trailer_drawbar;
+    3: return logging_trailer_40t;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+item(FEAT_ROADVEHS, cascade_c16_logging_truck, 171) {
+    property {
+        name: string(STR_CASCADE_C16_LOGGING_TRUCK);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1971, 1, 1);
+        reliability_decay: 32;
+        vehicle_life: 40;
+        model_life: VEHICLE_NEVER_EXPIRES;
+        cost_factor: 96;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 95;
+        speed: 96 nfo;
+        power: 600 hp;
+        weight: 32.0 ton;
+        tractive_effort_coefficient: 0.8;
+        sound_effect: 25;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x27;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 1;
+        refittable_cargo_classes: LOGS_CLASSES;
+        non_refittable_cargo_classes: LOGS_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        articulated_part: cascade_c16_logging_truck_trailer_selection;
+        additional_text: string(STR_INFO_DOUBLE_LOG_TRAILER);
+        default: cascade_c10_logging_truck_consist_graphics;
+    }
+}
+
+item(FEAT_ROADVEHS, mackenzie_logging_truck, 172) {
+    property {
+        name: string(STR_MACKENZIE_LOGGING_TRUCK);
+        climates_available: core_vehicles ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1992, 1, 1);
+        reliability_decay: 32;
+        vehicle_life: 40;
+        model_life: VEHICLE_NEVER_EXPIRES;
+        cost_factor: 111;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 111;
+        speed: 120 nfo;
+        power: 750 hp;
+        weight: 41.5 ton;
+        tractive_effort_coefficient: 0.8;
+        sound_effect: 25;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        visual_effect: 0x27;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 21;
+        refittable_cargo_classes: LOGS_CLASSES;
+        non_refittable_cargo_classes: LOGS_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        articulated_part: cascade_c16_logging_truck_trailer_selection;
+        additional_text: string(STR_INFO_DOUBLE_LOG_TRAILER);
+        default: cascade_c10_logging_truck_consist_graphics;
+    }
+}

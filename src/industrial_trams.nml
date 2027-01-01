@@ -1,0 +1,1149 @@
+// Each size has its own fixed consist. The fifteen positions include
+// spacers to keep the original wagon offsets and cornering behaviour.
+// Steam and electric models can share wagon layouts.
+switch(FEAT_ROADVEHS, SELF, industrial_tram_wagon_short_consist, extra_callback_info1 & 0xFF) {
+    1..3: return industrial_tram_wagon_spacer;
+    4: return industrial_tram_wagon_close_coupled;
+    5..6: return industrial_tram_wagon_spacer;
+    7: return industrial_tram_wagon_close_coupled;
+    8..9: return industrial_tram_wagon_spacer;
+    10: return industrial_tram_wagon_close_coupled;
+    11..12: return industrial_tram_wagon_spacer;
+    13: return industrial_tram_wagon_close_coupled;
+    14..15: return industrial_tram_wagon_spacer;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y120, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 120, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y120, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_6(0, 120, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y140, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_6(0, 140, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, dorstfeld_industrial_tram_steam_appearance_build_year, build_year) {
+    0..2006: sprites_industrial_tram_locomotives_x0_y120;
+    sprites_industrial_tram_locomotives_x0_y140;
+}
+
+item(FEAT_ROADVEHS, dorstfeld_industrial_tram_steam, 208) {
+    property {
+        name: string(STR_DORSTFELD_INDUSTRIAL_TRAM_STEAM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1869, 12, 28);
+        reliability_decay: 32;
+        vehicle_life: 23;
+        model_life: 120;
+        cost_factor: 18;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 22;
+        speed: 48 nfo;
+        power: 60 hp;
+        weight: 11.0 ton;
+        tractive_effort_coefficient: 0.313725;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 1;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_short_consist;
+        purchase: sprites_industrial_tram_locomotives_x256_y120;
+        default: dorstfeld_industrial_tram_steam_appearance_build_year;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, industrial_tram_wagon_medium_consist, extra_callback_info1 & 0xFF) {
+    1..6: return industrial_tram_wagon_standard;
+    7: return industrial_tram_wagon_close_coupled;
+    8..9: return industrial_tram_wagon_spacer;
+    10: return industrial_tram_wagon_close_coupled;
+    11..12: return industrial_tram_wagon_spacer;
+    13: return industrial_tram_wagon_close_coupled;
+    14..15: return industrial_tram_wagon_spacer;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+item(FEAT_ROADVEHS, dorstfeld_industrial_tram_steam_medium, 240) {
+    property {
+        variant_group: dorstfeld_industrial_tram_steam;
+        name: string(STR_DORSTFELD_INDUSTRIAL_TRAM_STEAM_MEDIUM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1869, 12, 28);
+        reliability_decay: 32;
+        vehicle_life: 23;
+        model_life: 120;
+        cost_factor: 18;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 48;
+        speed: 48 nfo;
+        power: 60 hp;
+        weight: 11.0 ton;
+        tractive_effort_coefficient: 0.313725;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 3;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_medium_consist;
+        purchase: sprites_industrial_tram_locomotives_x256_y120;
+        default: dorstfeld_industrial_tram_steam_appearance_build_year;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, industrial_tram_wagon_long_consist, extra_callback_info1 & 0xFF) {
+    1..15: return industrial_tram_wagon_standard;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+item(FEAT_ROADVEHS, dorstfeld_industrial_tram_steam_long, 241) {
+    property {
+        variant_group: dorstfeld_industrial_tram_steam;
+        name: string(STR_DORSTFELD_INDUSTRIAL_TRAM_STEAM_LONG);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1869, 12, 28);
+        reliability_decay: 32;
+        vehicle_life: 23;
+        model_life: 120;
+        cost_factor: 18;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 90;
+        speed: 48 nfo;
+        power: 60 hp;
+        weight: 11.0 ton;
+        tractive_effort_coefficient: 0.313725;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 3;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_long_consist;
+        purchase: sprites_industrial_tram_locomotives_x256_y120;
+        default: dorstfeld_industrial_tram_steam_appearance_build_year;
+    }
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y160, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 160, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y180, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 180, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, chemnitz_industrial_tram_steam_purchase_current_year, current_year) {
+    0..1992: sprites_industrial_tram_locomotives_x256_y160;
+    sprites_industrial_tram_locomotives_x256_y180;
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y160, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_7(0, 160, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y180, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_7(0, 180, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, chemnitz_industrial_tram_steam_appearance_build_year, build_year) {
+    0..2006: sprites_industrial_tram_locomotives_x0_y160;
+    sprites_industrial_tram_locomotives_x0_y180;
+}
+
+item(FEAT_ROADVEHS, chemnitz_industrial_tram_steam, 209) {
+    property {
+        name: string(STR_CHEMNITZ_INDUSTRIAL_TRAM_STEAM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1880, 1, 1);
+        reliability_decay: 32;
+        vehicle_life: 35;
+        model_life: 150;
+        cost_factor: 27;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 31;
+        speed: 48 nfo;
+        power: 100 hp;
+        weight: 20.0 ton;
+        tractive_effort_coefficient: 0.313725;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 1;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_short_consist;
+        purchase: chemnitz_industrial_tram_steam_purchase_current_year;
+        default: chemnitz_industrial_tram_steam_appearance_build_year;
+    }
+}
+
+item(FEAT_ROADVEHS, chemnitz_industrial_tram_steam_medium, 242) {
+    property {
+        variant_group: chemnitz_industrial_tram_steam;
+        name: string(STR_CHEMNITZ_INDUSTRIAL_TRAM_STEAM_MEDIUM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1880, 1, 1);
+        reliability_decay: 32;
+        vehicle_life: 35;
+        model_life: 150;
+        cost_factor: 27;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 63;
+        speed: 48 nfo;
+        power: 100 hp;
+        weight: 20.0 ton;
+        tractive_effort_coefficient: 0.313725;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 4;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_medium_consist;
+        purchase: chemnitz_industrial_tram_steam_purchase_current_year;
+        default: chemnitz_industrial_tram_steam_appearance_build_year;
+    }
+}
+
+item(FEAT_ROADVEHS, chemnitz_industrial_tram_steam_long, 243) {
+    property {
+        variant_group: chemnitz_industrial_tram_steam;
+        name: string(STR_CHEMNITZ_INDUSTRIAL_TRAM_STEAM_LONG);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1880, 1, 1);
+        reliability_decay: 32;
+        vehicle_life: 35;
+        model_life: 150;
+        cost_factor: 27;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 127;
+        speed: 48 nfo;
+        power: 100 hp;
+        weight: 20.0 ton;
+        tractive_effort_coefficient: 0.313725;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 4;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_long_consist;
+        purchase: chemnitz_industrial_tram_steam_purchase_current_year;
+        default: chemnitz_industrial_tram_steam_appearance_build_year;
+    }
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y200, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 200, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y220, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 220, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, kassel_industrial_tram_steam_purchase_current_year, current_year) {
+    0..1992: sprites_industrial_tram_locomotives_x256_y200;
+    sprites_industrial_tram_locomotives_x256_y220;
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y200, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_8(0, 200, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y220, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_8(0, 220, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, kassel_industrial_tram_steam_appearance_build_year, build_year) {
+    0..2006: sprites_industrial_tram_locomotives_x0_y200;
+    sprites_industrial_tram_locomotives_x0_y220;
+}
+
+item(FEAT_ROADVEHS, kassel_industrial_tram_steam, 210) {
+    property {
+        name: string(STR_KASSEL_INDUSTRIAL_TRAM_STEAM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1898, 1, 1);
+        reliability_decay: 32;
+        vehicle_life: 30;
+        model_life: 150;
+        cost_factor: 41;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 47;
+        speed: 64 nfo;
+        power: 170 hp;
+        weight: 26.0 ton;
+        tractive_effort_coefficient: 0.313725;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 2;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_short_consist;
+        purchase: kassel_industrial_tram_steam_purchase_current_year;
+        default: kassel_industrial_tram_steam_appearance_build_year;
+    }
+}
+
+item(FEAT_ROADVEHS, kassel_industrial_tram_steam_medium, 244) {
+    property {
+        variant_group: kassel_industrial_tram_steam;
+        name: string(STR_KASSEL_INDUSTRIAL_TRAM_STEAM_MEDIUM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1898, 1, 1);
+        reliability_decay: 32;
+        vehicle_life: 30;
+        model_life: 150;
+        cost_factor: 41;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 95;
+        speed: 64 nfo;
+        power: 170 hp;
+        weight: 26.0 ton;
+        tractive_effort_coefficient: 0.313725;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 4;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_medium_consist;
+        purchase: kassel_industrial_tram_steam_purchase_current_year;
+        default: kassel_industrial_tram_steam_appearance_build_year;
+    }
+}
+
+item(FEAT_ROADVEHS, kassel_industrial_tram_steam_long, 245) {
+    property {
+        variant_group: kassel_industrial_tram_steam;
+        name: string(STR_KASSEL_INDUSTRIAL_TRAM_STEAM_LONG);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1898, 1, 1);
+        reliability_decay: 32;
+        vehicle_life: 30;
+        model_life: 150;
+        cost_factor: 41;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 155;
+        speed: 64 nfo;
+        power: 170 hp;
+        weight: 26.0 ton;
+        tractive_effort_coefficient: 0.313725;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 4;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_long_consist;
+        purchase: kassel_industrial_tram_steam_purchase_current_year;
+        default: kassel_industrial_tram_steam_appearance_build_year;
+    }
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y360, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 360, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y380, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 380, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, afonside_industrial_tram_steam_purchase_current_year, current_year) {
+    0..1992: sprites_industrial_tram_locomotives_x256_y360;
+    sprites_industrial_tram_locomotives_x256_y380;
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y360, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_9(0, 360, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y380, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_9(0, 380, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, afonside_industrial_tram_steam_appearance_build_year, build_year) {
+    0..2006: sprites_industrial_tram_locomotives_x0_y360;
+    sprites_industrial_tram_locomotives_x0_y380;
+}
+
+item(FEAT_ROADVEHS, afonside_industrial_tram_steam, 214) {
+    property {
+        name: string(STR_AFONSIDE_INDUSTRIAL_TRAM_STEAM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1885, 1, 1);
+        reliability_decay: 47;
+        vehicle_life: 20;
+        model_life: 150;
+        cost_factor: 53;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 56;
+        speed: 48 nfo;
+        power: 280 hp;
+        weight: 34.0 ton;
+        tractive_effort_coefficient: 0.313725;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 3;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_short_consist;
+        purchase: afonside_industrial_tram_steam_purchase_current_year;
+        default: afonside_industrial_tram_steam_appearance_build_year;
+    }
+}
+
+item(FEAT_ROADVEHS, afonside_industrial_tram_steam_medium, 246) {
+    property {
+        variant_group: afonside_industrial_tram_steam;
+        name: string(STR_AFONSIDE_INDUSTRIAL_TRAM_STEAM_MEDIUM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1885, 1, 1);
+        reliability_decay: 47;
+        vehicle_life: 20;
+        model_life: 150;
+        cost_factor: 53;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 121;
+        speed: 48 nfo;
+        power: 280 hp;
+        weight: 34.0 ton;
+        tractive_effort_coefficient: 0.313725;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 6;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_medium_consist;
+        purchase: afonside_industrial_tram_steam_purchase_current_year;
+        default: afonside_industrial_tram_steam_appearance_build_year;
+    }
+}
+
+item(FEAT_ROADVEHS, afonside_industrial_tram_steam_long, 247) {
+    property {
+        variant_group: afonside_industrial_tram_steam;
+        name: string(STR_AFONSIDE_INDUSTRIAL_TRAM_STEAM_LONG);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1885, 1, 1);
+        reliability_decay: 47;
+        vehicle_life: 20;
+        model_life: 150;
+        cost_factor: 53;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 197;
+        speed: 48 nfo;
+        power: 280 hp;
+        weight: 34.0 ton;
+        tractive_effort_coefficient: 0.313725;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 6;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_long_consist;
+        purchase: afonside_industrial_tram_steam_purchase_current_year;
+        default: afonside_industrial_tram_steam_appearance_build_year;
+    }
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y0, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 0, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y20, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 20, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, kreuzberg_industrial_tram_electric_purchase_current_year, current_year) {
+    0..1992: sprites_industrial_tram_locomotives_x256_y0;
+    sprites_industrial_tram_locomotives_x256_y20;
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y0, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_10(0, 0, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y20, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_10(0, 20, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, kreuzberg_industrial_tram_electric_appearance_build_year, build_year) {
+    0..2006: sprites_industrial_tram_locomotives_x0_y0;
+    sprites_industrial_tram_locomotives_x0_y20;
+}
+
+item(FEAT_ROADVEHS, kreuzberg_industrial_tram_electric, 224) {
+    property {
+        name: string(STR_KREUZBERG_INDUSTRIAL_TRAM_ELECTRIC);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1902, 11, 1);
+        reliability_decay: 16;
+        vehicle_life: 50;
+        model_life: 150;
+        cost_factor: 26;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 20;
+        speed: 64 nfo;
+        power: 90 hp;
+        weight: 15.0 ton;
+        tractive_effort_coefficient: 0.352941;
+        sound_effect: 32;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x38;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 1;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_short_consist;
+        purchase: kreuzberg_industrial_tram_electric_purchase_current_year;
+        default: kreuzberg_industrial_tram_electric_appearance_build_year;
+    }
+}
+
+item(FEAT_ROADVEHS, kreuzberg_industrial_tram_electric_medium, 248) {
+    property {
+        variant_group: kreuzberg_industrial_tram_electric;
+        name: string(STR_KREUZBERG_INDUSTRIAL_TRAM_ELECTRIC_MEDIUM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1902, 11, 1);
+        reliability_decay: 16;
+        vehicle_life: 50;
+        model_life: 150;
+        cost_factor: 26;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 39;
+        speed: 64 nfo;
+        power: 90 hp;
+        weight: 15.0 ton;
+        tractive_effort_coefficient: 0.352941;
+        sound_effect: 32;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x38;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 3;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_medium_consist;
+        purchase: kreuzberg_industrial_tram_electric_purchase_current_year;
+        default: kreuzberg_industrial_tram_electric_appearance_build_year;
+    }
+}
+
+item(FEAT_ROADVEHS, kreuzberg_industrial_tram_electric_long, 249) {
+    property {
+        variant_group: kreuzberg_industrial_tram_electric;
+        name: string(STR_KREUZBERG_INDUSTRIAL_TRAM_ELECTRIC_LONG);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1902, 11, 1);
+        reliability_decay: 16;
+        vehicle_life: 50;
+        model_life: 150;
+        cost_factor: 26;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 70;
+        speed: 64 nfo;
+        power: 90 hp;
+        weight: 15.0 ton;
+        tractive_effort_coefficient: 0.352941;
+        sound_effect: 32;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x38;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 3;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: industrial_tram_wagon_long_consist;
+        purchase: kreuzberg_industrial_tram_electric_purchase_current_year;
+        default: kreuzberg_industrial_tram_electric_appearance_build_year;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, heavy_tram_wagon_short_consist, extra_callback_info1 & 0xFF) {
+    1..3: return heavy_tram_wagon_spacer;
+    4: return heavy_tram_wagon_close_coupled;
+    5..7: return heavy_tram_wagon_spacer;
+    8: return heavy_tram_wagon_close_coupled;
+    9..11: return heavy_tram_wagon_spacer;
+    12: return heavy_tram_wagon_close_coupled;
+    13..15: return heavy_tram_wagon_spacer;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y40, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 40, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y40, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_11(0, 40, 0)
+}
+
+item(FEAT_ROADVEHS, hennigsdorf_industrial_tram_electric, 225) {
+    property {
+        name: string(STR_HENNIGSDORF_INDUSTRIAL_TRAM_ELECTRIC);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1922, 1, 4);
+        reliability_decay: 32;
+        vehicle_life: 50;
+        model_life: 150;
+        cost_factor: 63;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 63;
+        speed: 96 nfo;
+        power: 420 hp;
+        weight: 46.0 ton;
+        tractive_effort_coefficient: 0.352941;
+        sound_effect: 32;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x38;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 1;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: heavy_tram_wagon_short_consist;
+        purchase: sprites_industrial_tram_locomotives_x256_y40;
+        default: sprites_industrial_tram_locomotives_x0_y40;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, heavy_tram_wagon_medium_consist, extra_callback_info1 & 0xFF) {
+    1..7: return heavy_tram_wagon_standard;
+    8: return heavy_tram_wagon_close_coupled;
+    9..11: return heavy_tram_wagon_spacer;
+    12: return heavy_tram_wagon_close_coupled;
+    13..15: return heavy_tram_wagon_spacer;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+item(FEAT_ROADVEHS, hennigsdorf_industrial_tram_electric_medium, 250) {
+    property {
+        variant_group: hennigsdorf_industrial_tram_electric;
+        name: string(STR_HENNIGSDORF_INDUSTRIAL_TRAM_ELECTRIC_MEDIUM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1922, 1, 4);
+        reliability_decay: 32;
+        vehicle_life: 50;
+        model_life: 150;
+        cost_factor: 63;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 143;
+        speed: 96 nfo;
+        power: 420 hp;
+        weight: 46.0 ton;
+        tractive_effort_coefficient: 0.352941;
+        sound_effect: 32;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x38;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 5;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: heavy_tram_wagon_medium_consist;
+        purchase: sprites_industrial_tram_locomotives_x256_y40;
+        default: sprites_industrial_tram_locomotives_x0_y40;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, heavy_tram_wagon_long_consist, extra_callback_info1 & 0xFF) {
+    1..15: return heavy_tram_wagon_standard;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+item(FEAT_ROADVEHS, hennigsdorf_industrial_tram_electric_long, 251) {
+    property {
+        variant_group: hennigsdorf_industrial_tram_electric;
+        name: string(STR_HENNIGSDORF_INDUSTRIAL_TRAM_ELECTRIC_LONG);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1922, 1, 4);
+        reliability_decay: 32;
+        vehicle_life: 50;
+        model_life: 150;
+        cost_factor: 63;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 224;
+        speed: 96 nfo;
+        power: 420 hp;
+        weight: 46.0 ton;
+        tractive_effort_coefficient: 0.352941;
+        sound_effect: 32;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x38;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 5;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: heavy_tram_wagon_long_consist;
+        purchase: sprites_industrial_tram_locomotives_x256_y40;
+        default: sprites_industrial_tram_locomotives_x0_y40;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, large_tram_wagon_short_consist, extra_callback_info1 & 0xFF) {
+    1..3: return large_tram_wagon_spacer;
+    4..5: return large_tram_wagon_standard;
+    6: return large_tram_wagon_close_coupled;
+    7..10: return large_tram_wagon_spacer;
+    11: return large_tram_wagon_close_coupled;
+    12..15: return large_tram_wagon_spacer;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y80, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 80, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y100, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 100, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, ishizuchi_industrial_tram_electric_purchase_current_year, current_year) {
+    0..1992: sprites_industrial_tram_locomotives_x256_y80;
+    sprites_industrial_tram_locomotives_x256_y100;
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y80, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_11(0, 80, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y100, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_11(0, 100, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, ishizuchi_industrial_tram_electric_appearance_build_year, build_year) {
+    0..2006: sprites_industrial_tram_locomotives_x0_y80;
+    sprites_industrial_tram_locomotives_x0_y100;
+}
+
+item(FEAT_ROADVEHS, ishizuchi_industrial_tram_electric, 226) {
+    property {
+        name: string(STR_ISHIZUCHI_INDUSTRIAL_TRAM_ELECTRIC);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1952, 1, 28);
+        reliability_decay: 32;
+        vehicle_life: 40;
+        model_life: 150;
+        cost_factor: 71;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 77;
+        speed: 100 nfo;
+        power: 1020 hp;
+        weight: 62.0 ton;
+        tractive_effort_coefficient: 0.352941;
+        sound_effect: 32;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x3A;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 3;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: large_tram_wagon_short_consist;
+        purchase: ishizuchi_industrial_tram_electric_purchase_current_year;
+        default: ishizuchi_industrial_tram_electric_appearance_build_year;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, large_tram_wagon_medium_consist, extra_callback_info1 & 0xFF) {
+    1..2: return large_tram_wagon_spacer;
+    3..10: return large_tram_wagon_standard;
+    11: return large_tram_wagon_close_coupled;
+    12..15: return large_tram_wagon_spacer;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+item(FEAT_ROADVEHS, ishizuchi_industrial_tram_electric_medium, 252) {
+    property {
+        variant_group: ishizuchi_industrial_tram_electric;
+        name: string(STR_ISHIZUCHI_INDUSTRIAL_TRAM_ELECTRIC_MEDIUM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1952, 1, 28);
+        reliability_decay: 32;
+        vehicle_life: 40;
+        model_life: 150;
+        cost_factor: 71;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 157;
+        speed: 100 nfo;
+        power: 1020 hp;
+        weight: 62.0 ton;
+        tractive_effort_coefficient: 0.352941;
+        sound_effect: 32;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x3A;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 4;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: large_tram_wagon_medium_consist;
+        purchase: ishizuchi_industrial_tram_electric_purchase_current_year;
+        default: ishizuchi_industrial_tram_electric_appearance_build_year;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, large_tram_wagon_long_consist, extra_callback_info1 & 0xFF) {
+    1..15: return large_tram_wagon_standard;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+item(FEAT_ROADVEHS, ishizuchi_industrial_tram_electric_long, 253) {
+    property {
+        variant_group: ishizuchi_industrial_tram_electric;
+        name: string(STR_ISHIZUCHI_INDUSTRIAL_TRAM_ELECTRIC_LONG);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1952, 1, 28);
+        reliability_decay: 32;
+        vehicle_life: 40;
+        model_life: 150;
+        cost_factor: 71;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 255;
+        speed: 100 nfo;
+        power: 1020 hp;
+        weight: 62.0 ton;
+        tractive_effort_coefficient: 0.352941;
+        sound_effect: 32;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x3A;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 6;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: large_tram_wagon_long_consist;
+        purchase: ishizuchi_industrial_tram_electric_purchase_current_year;
+        default: ishizuchi_industrial_tram_electric_appearance_build_year;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, express_tram_wagon_short_consist, extra_callback_info1 & 0xFF) {
+    1..3: return express_tram_wagon_spacer;
+    4: return express_tram_wagon_standard;
+    5: return express_tram_wagon_close_coupled;
+    6..9: return express_tram_wagon_spacer;
+    10: return express_tram_wagon_close_coupled;
+    11..14: return express_tram_wagon_spacer;
+    15: return express_tram_wagon_rear_cab;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+spriteset(sprites_express_tram_locomotive_1_x256_y0, "sprites/graphics/express_tram_locomotive_1.png") {
+    layout_4_views_36px_2(256, 0, 0)
+}
+
+spriteset(sprites_express_tram_locomotive_1_x0_y0, "sprites/graphics/express_tram_locomotive_1.png") {
+    layout_8_views_28px_6(0, 0, 0)
+}
+
+item(FEAT_ROADVEHS, dynamo_express_tram_electric, 227) {
+    property {
+        name: string(STR_DYNAMO_EXPRESS_TRAM_ELECTRIC);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(2009, 1, 3);
+        reliability_decay: 32;
+        vehicle_life: 20;
+        model_life: 150;
+        cost_factor: 97;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 64;
+        speed: 160 nfo;
+        power: 850 hp;
+        weight: 63.75 ton;
+        tractive_effort_coefficient: 0.478431;
+        sound_effect: 32;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x3A;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 16;
+        cargo_capacity: 16;
+        length: 2;
+        refittable_cargo_classes: EXPRESS_CLASSES;
+        non_refittable_cargo_classes: EXPRESS_EXCLUDED;
+        cargo_disallow_refit: [IORE, COAL, CORE, AORE, SCRP, SAND, GRVL];
+        default_cargo_type: MAIL;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: express_tram_wagon_short_consist;
+        purchase: sprites_express_tram_locomotive_1_x256_y0;
+        default: sprites_express_tram_locomotive_1_x0_y0;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, express_tram_wagon_medium_consist, extra_callback_info1 & 0xFF) {
+    1..2: return express_tram_wagon_spacer;
+    3..9: return express_tram_wagon_standard;
+    10: return express_tram_wagon_close_coupled;
+    11..14: return express_tram_wagon_spacer;
+    15: return express_tram_wagon_rear_cab;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+item(FEAT_ROADVEHS, dynamo_express_tram_electric_medium, 254) {
+    property {
+        variant_group: dynamo_express_tram_electric;
+        name: string(STR_DYNAMO_EXPRESS_TRAM_ELECTRIC_MEDIUM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(2009, 1, 3);
+        reliability_decay: 32;
+        vehicle_life: 20;
+        model_life: 150;
+        cost_factor: 97;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 161;
+        speed: 160 nfo;
+        power: 1700 hp;
+        weight: 63.75 ton;
+        tractive_effort_coefficient: 0.478431;
+        sound_effect: 32;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x3A;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 16;
+        cargo_capacity: 16;
+        length: 3;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: EXPRESS_CLASSES;
+        non_refittable_cargo_classes: EXPRESS_EXCLUDED;
+        cargo_disallow_refit: [IORE, COAL, CORE, AORE, SCRP, SAND, GRVL];
+        default_cargo_type: MAIL;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: express_tram_wagon_medium_consist;
+        purchase: sprites_express_tram_locomotive_1_x256_y0;
+        default: sprites_express_tram_locomotive_1_x0_y0;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, express_tram_wagon_long_consist, extra_callback_info1 & 0xFF) {
+    1..14: return express_tram_wagon_standard;
+    15: return express_tram_wagon_rear_cab;
+    return CB_RESULT_NO_MORE_ARTICULATED_PARTS;
+}
+
+item(FEAT_ROADVEHS, dynamo_express_tram_electric_long, 255) {
+    property {
+        variant_group: dynamo_express_tram_electric;
+        name: string(STR_DYNAMO_EXPRESS_TRAM_ELECTRIC_LONG);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(2009, 1, 3);
+        reliability_decay: 32;
+        vehicle_life: 20;
+        model_life: 150;
+        cost_factor: 97;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 255;
+        speed: 160 nfo;
+        power: 2550 hp;
+        weight: 63.75 ton;
+        tractive_effort_coefficient: 0.478431;
+        sound_effect: 32;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x3A;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 16;
+        cargo_capacity: 16;
+        length: 5;
+        extra_flags: bitmask(VEHICLE_FLAG_SYNC_VARIANT_EXCLUSIVE_PREVIEW, VEHICLE_FLAG_SYNC_VARIANT_RELIABILITY);
+        refittable_cargo_classes: EXPRESS_CLASSES;
+        non_refittable_cargo_classes: EXPRESS_EXCLUDED;
+        cargo_disallow_refit: [IORE, COAL, CORE, AORE, SCRP, SAND, GRVL];
+        default_cargo_type: MAIL;
+        refit_cost: 0;
+    }
+    graphics {
+        articulated_part: express_tram_wagon_long_consist;
+        purchase: sprites_express_tram_locomotive_1_x256_y0;
+        default: sprites_express_tram_locomotive_1_x0_y0;
+    }
+}
+
+// Keep the articulated steam locomotive next to the other steam engines.
+sort(FEAT_ROADVEHS, [dorstfeld_industrial_tram_steam,
+    chemnitz_industrial_tram_steam,
+    kassel_industrial_tram_steam,
+    afonside_industrial_tram_steam]);

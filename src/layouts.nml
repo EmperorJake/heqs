@@ -1,0 +1,623 @@
+// Sprite layouts shared across the set. Preserve the original offsets,
+// cropping flags and palette animation in the source sheets.
+template layout_8_views_36px(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -16, flags]
+    [x + 32, y + 0, 26, 20, -12, -11, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -18, -8, flags]
+    [x + 112, y + 0, 26, 20, -4, -5, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -8, -8, flags]
+    [x + 176, y + 0, 26, 20, -26, -4, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -22, -8, flags]
+    [x + 256, y + 0, 26, 20, -10, -10, NOCROP | flags]
+}
+
+template layout_8_views_36px_2(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -15, flags]
+    [x + 32, y + 0, 26, 20, -17, -12, flags]
+    [x + 64, y + 0, 36, 16, -10, -11, flags]
+    [x + 112, y + 0, 26, 20, -9, -11, flags]
+    [x + 144, y + 0, 12, 24, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -17, -11, flags]
+    [x + 208, y + 0, 36, 16, -26, -10, flags]
+    [x + 256, y + 0, 26, 20, -10, -13, flags]
+}
+
+template layout_8_views_36px_3(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -3, -10, flags]
+    [x + 32, y + 0, 26, 20, -11, -9, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -15, -7, flags]
+    [x + 112, y + 0, 26, 20, -9, -7, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -9, -16, flags]
+    [x + 176, y + 0, 26, 20, -17, -7, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -19, -8, flags]
+    [x + 256, y + 0, 26, 20, -13, -10, NOCROP | flags]
+}
+
+template layout_8_views_36px_4(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -3, -10, flags]
+    [x + 32, y + 0, 20, 20, -11, -9, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -15, -7, flags]
+    [x + 112, y + 0, 26, 20, -9, -7, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -9, -16, flags]
+    [x + 176, y + 0, 26, 20, -17, -7, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -19, -8, flags]
+    [x + 256, y + 0, 26, 20, -13, -10, NOCROP | flags]
+}
+
+template layout_8_views_36px_5(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -3, -10, flags]
+    [x + 32, y + 0, 26, 20, -11, -9, flags]
+    [x + 64, y + 0, 36, 16, -15, -7, flags]
+    [x + 112, y + 0, 26, 20, -9, -7, flags]
+    [x + 144, y + 0, 12, 24, -9, -16, flags]
+    [x + 176, y + 0, 26, 20, -17, -7, flags]
+    [x + 208, y + 0, 36, 16, -19, -8, flags]
+    [x + 256, y + 0, 26, 20, -13, -10, flags]
+}
+
+template layout_8_views_36px_6(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -3, -16, flags]
+    [x + 32, y + 0, 26, 20, -14, -7, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -14, -8, flags]
+    [x + 112, y + 0, 26, 20, -10, -8, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -9, -16, flags]
+    [x + 176, y + 0, 26, 20, -15, -9, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -26, -9, flags]
+    [x + 256, y + 0, 26, 20, -10, -10, NOCROP | flags]
+}
+
+template layout_8_views_36px_7(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -3, -16, flags]
+    [x + 32, y + 0, 20, 20, -14, -7, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -14, -8, flags]
+    [x + 112, y + 0, 26, 20, -10, -8, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -9, -16, flags]
+    [x + 176, y + 0, 26, 20, -15, -9, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -26, -9, flags]
+    [x + 256, y + 0, 26, 20, -10, -10, NOCROP | flags]
+}
+
+template layout_8_views_36px_8(x, y, flags) {
+    [x + 0, y + 0, 12, 26, -6, -15, flags]
+    [x + 32, y + 0, 26, 23, -14, -11, NOCROP | flags]
+    [x + 64, y + 0, 36, 17, -12, -10, flags]
+    [x + 112, y + 0, 26, 23, -11, -11, NOCROP | flags]
+    [x + 144, y + 0, 12, 26, -7, -16, flags]
+    [x + 176, y + 0, 26, 23, -15, -11, NOCROP | flags]
+    [x + 208, y + 0, 36, 17, -23, -11, flags]
+    [x + 256, y + 0, 26, 23, -10, -12, NOCROP | flags]
+}
+
+template layout_8_views_36px_9(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -3, -16, flags]
+    [x + 32, y + 0, 26, 20, -14, -7, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -13, -7, flags]
+    [x + 112, y + 0, 26, 20, -10, -8, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -9, -16, flags]
+    [x + 176, y + 0, 26, 20, -15, -9, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -23, -10, flags]
+    [x + 256, y + 0, 26, 20, -10, -10, NOCROP | flags]
+}
+
+template layout_8_views_36px_10(x, y, flags) {
+    [x + 0, y + 0, 12, 26, -6, -16, flags]
+    [x + 32, y + 0, 26, 23, -16, -10, NOCROP | flags]
+    [x + 64, y + 0, 36, 17, -14, -10, flags]
+    [x + 112, y + 0, 26, 23, -10, -11, NOCROP | flags]
+    [x + 144, y + 0, 12, 26, -7, -16, flags]
+    [x + 176, y + 0, 26, 23, -17, -11, NOCROP | flags]
+    [x + 208, y + 0, 36, 17, -26, -11, flags]
+    [x + 256, y + 0, 26, 23, -10, -13, NOCROP | flags]
+}
+
+template layout_8_views_36px_11(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -14, flags]
+    [x + 32, y + 0, 26, 20, -15, -7, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -16, -9, flags]
+    [x + 112, y + 0, 26, 20, -15, -11, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -7, -16, flags]
+    [x + 176, y + 0, 26, 20, -11, -11, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -19, -10, flags]
+    [x + 256, y + 0, 26, 20, -10, -9, NOCROP | flags]
+}
+
+template layout_8_views_36px_12(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -14, flags]
+    [x + 32, y + 0, 26, 20, -15, -7, flags]
+    [x + 64, y + 0, 36, 16, -16, -9, flags]
+    [x + 112, y + 0, 26, 20, -15, -11, flags]
+    [x + 144, y + 0, 12, 24, -7, -16, flags]
+    [x + 176, y + 0, 26, 20, -11, -11, flags]
+    [x + 208, y + 0, 36, 16, -19, -10, flags]
+    [x + 256, y + 0, 26, 20, -10, -9, flags]
+}
+
+template layout_8_views_36px_13(x, y, flags) {
+    [x + 0, y + 0, 12, 26, -6, -15, flags]
+    [x + 32, y + 0, 31, 23, -15, -11, NOCROP | flags]
+    [x + 64, y + 0, 36, 17, -14, -11, flags]
+    [x + 112, y + 0, 31, 23, -10, -10, NOCROP | flags]
+    [x + 144, y + 0, 12, 26, -7, -16, flags]
+    [x + 176, y + 0, 31, 23, -15, -13, NOCROP | flags]
+    [x + 208, y + 0, 36, 17, -17, -11, flags]
+    [x + 256, y + 0, 31, 23, -10, -12, NOCROP | flags]
+}
+
+template layout_8_views_36px_14(x, y, flags) {
+    [x + 0, y + 0, 12, 26, -5, -10, flags]
+    [x + 32, y + 0, 26, 23, -23, -6, NOCROP | flags]
+    [x + 64, y + 0, 36, 17, -20, -10, flags]
+    [x + 112, y + 0, 26, 23, -18, -14, NOCROP | flags]
+    [x + 144, y + 0, 12, 26, -7, -22, flags]
+    [x + 176, y + 0, 26, 23, -5, -17, NOCROP | flags]
+    [x + 208, y + 0, 36, 17, -12, -11, flags]
+    [x + 256, y + 0, 26, 23, 0, -7, NOCROP | flags]
+}
+
+template layout_8_views_36px_15(x, y, flags) {
+    [x + 0, y + 0, 12, 26, -6, -15, flags]
+    [x + 32, y + 0, 26, 23, -15, -10, NOCROP | flags]
+    [x + 64, y + 0, 36, 17, -12, -10, flags]
+    [x + 112, y + 0, 26, 23, -10, -10, NOCROP | flags]
+    [x + 144, y + 0, 12, 26, -7, -16, flags]
+    [x + 176, y + 0, 26, 23, -13, -13, NOCROP | flags]
+    [x + 208, y + 0, 36, 17, -23, -11, flags]
+    [x + 256, y + 0, 26, 23, -8, -11, NOCROP | flags]
+}
+
+template layout_8_views_36px_16(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -3, -16, flags]
+    [x + 32, y + 0, 26, 20, -14, -7, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -14, -8, flags]
+    [x + 112, y + 0, 26, 20, -10, -8, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -9, -16, flags]
+    [x + 176, y + 0, 26, 20, -17, -8, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -26, -9, flags]
+    [x + 256, y + 0, 26, 20, -10, -10, NOCROP | flags]
+}
+
+template layout_8_views_36px_17(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -3, -10, flags]
+    [x + 32, y + 0, 26, 20, -11, -9, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -14, -6, flags]
+    [x + 112, y + 0, 26, 20, -9, -7, NOCROP | flags]
+    [x + 144, y + 0, 12, 21, -9, -16, flags]
+    [x + 176, y + 0, 26, 20, -17, -7, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -30, -8, flags]
+    [x + 256, y + 0, 26, 20, -13, -10, NOCROP | flags]
+}
+
+template layout_8_views_36px_18(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -15, flags]
+    [x + 32, y + 0, 26, 20, -15, -9, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -16, -8, flags]
+    [x + 112, y + 0, 26, 20, -5, -8, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -4, -12, flags]
+    [x + 176, y + 0, 26, 20, -18, -10, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -22, -9, flags]
+    [x + 256, y + 0, 26, 20, -8, -10, NOCROP | flags]
+}
+
+template layout_8_views_36px_19(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -15, flags]
+    [x + 32, y + 0, 26, 20, -15, -9, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -16, -8, flags]
+    [x + 112, y + 0, 26, 20, -7, -9, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -4, -12, flags]
+    [x + 176, y + 0, 26, 20, -18, -10, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -22, -9, flags]
+    [x + 256, y + 0, 26, 20, -8, -10, NOCROP | flags]
+}
+
+template layout_8_views_1px(x, y, flags) {
+    [x + 0, y + 0, 1, 1, 0, 0, flags]
+    [x + 0, y + 0, 1, 1, 0, 0, flags]
+    [x + 0, y + 0, 1, 1, 0, 0, flags]
+    [x + 0, y + 0, 1, 1, 0, 0, flags]
+    [x + 0, y + 0, 1, 1, 0, 0, flags]
+    [x + 0, y + 0, 1, 1, 0, 0, flags]
+    [x + 0, y + 0, 1, 1, 0, 0, flags]
+    [x + 0, y + 0, 1, 1, 0, 0, flags]
+}
+
+template layout_8_views_28px(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -3, -12, flags]
+    [x + 16, y + 0, 20, 16, -14, -5, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -13, -6, flags]
+    [x + 96, y + 0, 20, 16, -5, -5, NOCROP | flags]
+    [x + 0, y + 0, 8, 18, -4, -12, flags]
+    [x + 16, y + 0, 20, 16, -14, -6, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -13, -6, flags]
+    [x + 96, y + 0, 20, 16, -4, -6, NOCROP | flags]
+}
+
+template layout_8_views_28px_2(x, y, flags) {
+    [x + 128, y + 0, 8, 18, -3, -12, flags]
+    [x + 144, y + 0, 20, 16, -14, -5, NOCROP | flags]
+    [x + 176, y + 0, 28, 12, -13, -6, flags]
+    [x + 224, y + 0, 20, 16, -5, -5, NOCROP | flags]
+    [x + 0, y + 0, 8, 18, -4, -12, flags]
+    [x + 16, y + 0, 20, 16, -14, -6, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -13, -6, flags]
+    [x + 96, y + 0, 20, 16, -4, -6, NOCROP | flags]
+}
+
+template layout_4_views_36px(x, y, flags) {
+    []
+    []
+    [x + 0, y + 0, 36, 16, -14, -8, flags]
+    []
+}
+
+template layout_8_views_36px_20(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -15, flags]
+    [x + 32, y + 0, 26, 20, -16, -10, flags]
+    [x + 64, y + 0, 36, 16, -14, -9, flags]
+    [x + 112, y + 0, 26, 20, -5, -9, flags]
+    [x + 144, y + 0, 12, 24, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -17, -9, flags]
+    [x + 208, y + 0, 36, 16, -29, -8, flags]
+    [x + 256, y + 0, 26, 20, -10, -10, flags]
+}
+
+template layout_4_views_36px_2(x, y, flags) {
+    []
+    []
+    [x + 0, y + 0, 36, 12, -14, -6, flags]
+    []
+}
+
+template layout_8_views_36px_21(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -17, flags]
+    [x + 32, y + 0, 26, 20, -13, -12, flags]
+    [x + 64, y + 0, 36, 16, -12, -9, flags]
+    [x + 112, y + 0, 26, 20, -5, -8, flags]
+    [x + 144, y + 0, 12, 24, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -18, -7, flags]
+    [x + 208, y + 0, 36, 16, -27, -8, flags]
+    [x + 256, y + 0, 26, 20, -12, -11, flags]
+}
+
+template layout_4_views_36px_3(x, y, flags) {
+    []
+    []
+    [x + 0, y + 0, 36, 16, -14, -9, flags]
+    []
+}
+
+template layout_4_views_36px_4(x, y, flags) {
+    []
+    []
+    [x + 0, y + 0, 36, 12, -27, -6, flags]
+    []
+}
+
+template layout_8_views_36px_22(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -17, flags]
+    [x + 32, y + 0, 26, 20, -17, -9, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -14, -8, flags]
+    [x + 112, y + 0, 26, 20, -8, -8, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -16, -8, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -23, -9, flags]
+    [x + 256, y + 0, 26, 20, -11, -10, NOCROP | flags]
+}
+
+template layout_8_views_36px_23(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -17, flags]
+    [x + 32, y + 0, 26, 20, -17, -9, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -14, -8, flags]
+    [x + 112, y + 0, 26, 20, -8, -8, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -16, -8, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -27, -9, flags]
+    [x + 256, y + 0, 26, 20, -11, -10, NOCROP | flags]
+}
+
+template layout_4_views_36px_5(x, y, flags) {
+    []
+    []
+    [x + 0, y + 0, 36, 12, -23, -6, flags]
+    []
+}
+
+template layout_4_views_36px_6(x, y, flags) {
+    []
+    []
+    [x + 0, y + 0, 36, 12, -26, -6, flags]
+    []
+}
+
+template layout_8_views_36px_24(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -17, flags]
+    [x + 32, y + 0, 26, 20, -15, -10, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -14, -8, flags]
+    [x + 112, y + 0, 26, 20, -9, -9, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -16, -9, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -22, -10, flags]
+    [x + 256, y + 0, 26, 20, -10, -10, NOCROP | flags]
+}
+
+template layout_8_views_36px_25(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -17, flags]
+    [x + 32, y + 0, 26, 20, -15, -10, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -14, -8, flags]
+    [x + 112, y + 0, 26, 20, -9, -9, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -16, -9, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -23, -10, flags]
+    [x + 256, y + 0, 26, 20, -10, -10, NOCROP | flags]
+}
+
+template layout_4_views_36px_7(x, y, flags) {
+    []
+    []
+    [x + 0, y + 0, 36, 12, -22, -6, flags]
+    []
+}
+
+template layout_1_views_36px(x, y, flags) {
+    [x + 0, y + 0, 36, 12, -14, -6, flags]
+}
+
+template layout_8_views_36px_26(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -19, flags]
+    [x + 32, y + 0, 26, 20, -17, -12, flags]
+    [x + 64, y + 0, 36, 16, -10, -11, flags]
+    [x + 112, y + 0, 26, 20, -9, -11, flags]
+    [x + 144, y + 0, 12, 24, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -17, -11, flags]
+    [x + 208, y + 0, 36, 16, -26, -10, flags]
+    [x + 256, y + 0, 26, 20, -10, -13, flags]
+}
+
+template layout_8_views_36px_27(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -17, flags]
+    [x + 32, y + 0, 26, 20, -14, -9, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -13, -9, flags]
+    [x + 112, y + 0, 26, 20, -7, -8, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -5, -12, flags]
+    [x + 176, y + 0, 26, 20, -16, -11, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -19, -9, flags]
+    [x + 256, y + 0, 26, 20, -9, -10, NOCROP | flags]
+}
+
+template layout_8_views_36px_28(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -14, flags]
+    [x + 32, y + 0, 26, 20, -15, -10, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -12, -8, flags]
+    [x + 112, y + 0, 26, 20, -4, -9, NOCROP | flags]
+    [x + 144, y + 0, 12, 21, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -19, -6, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -24, -9, flags]
+    [x + 256, y + 0, 26, 20, -10, -8, NOCROP | flags]
+}
+
+template layout_8_views_36px_29(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -15, flags]
+    [x + 32, y + 0, 26, 20, -17, -10, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -15, -8, flags]
+    [x + 112, y + 0, 26, 20, -6, -10, NOCROP | flags]
+    [x + 144, y + 0, 12, 21, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -14, -7, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -21, -9, flags]
+    [x + 256, y + 0, 26, 20, -8, -9, NOCROP | flags]
+}
+
+template layout_8_views_36px_30(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -18, flags]
+    [x + 32, y + 0, 26, 20, -13, -9, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -10, -10, flags]
+    [x + 112, y + 0, 26, 20, -7, -9, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -5, -16, flags]
+    [x + 176, y + 0, 26, 20, -21, -6, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -28, -9, flags]
+    [x + 256, y + 0, 26, 20, -14, -13, NOCROP | flags]
+}
+
+template layout_8_views_36px_31(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -14, flags]
+    [x + 32, y + 0, 26, 20, -17, -8, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -18, -10, flags]
+    [x + 112, y + 0, 26, 20, -10, -9, NOCROP | flags]
+    [x + 144, y + 0, 12, 21, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -14, -8, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -18, -9, flags]
+    [x + 256, y + 0, 26, 20, -9, -8, NOCROP | flags]
+}
+
+template layout_8_views_36px_32(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -16, flags]
+    [x + 32, y + 0, 26, 20, -15, -8, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -18, -10, flags]
+    [x + 112, y + 0, 26, 20, -11, -9, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -5, -15, flags]
+    [x + 176, y + 0, 26, 20, -16, -9, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -20, -10, flags]
+    [x + 256, y + 0, 26, 20, -10, -11, NOCROP | flags]
+}
+
+template layout_8_views_36px_33(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -13, flags]
+    [x + 32, y + 0, 30, 22, -19, -10, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -17, -10, flags]
+    [x + 112, y + 0, 30, 22, -9, -10, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -5, -11, flags]
+    [x + 176, y + 0, 30, 22, -18, -11, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -19, -10, flags]
+    [x + 256, y + 0, 30, 22, -9, -9, NOCROP | flags]
+}
+
+template layout_1_views_28px(x, y, flags) {
+    [x + 0, y + 0, 28, 12, -21, -6, flags]
+}
+
+template layout_8_views_28px_3(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -3, -13, flags]
+    [x + 16, y + 0, 20, 16, -10, -8, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -13, -6, flags]
+    [x + 96, y + 0, 20, 16, -2, -5, NOCROP | flags]
+    [x + 128, y + 0, 8, 18, -4, -10, flags]
+    [x + 144, y + 0, 20, 16, -16, -5, NOCROP | flags]
+    [x + 176, y + 0, 28, 12, -14, -6, flags]
+    [x + 224, y + 0, 20, 16, -9, -8, NOCROP | flags]
+}
+
+template layout_8_views_28px_4(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -3, -14, flags]
+    [x + 16, y + 0, 20, 16, -9, -11, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -6, -8, flags]
+    [x + 96, y + 0, 20, 16, -1, -7, NOCROP | flags]
+    [x + 128, y + 0, 8, 18, -3, -6, flags]
+    [x + 144, y + 0, 20, 16, -17, -7, NOCROP | flags]
+    [x + 176, y + 0, 28, 12, -22, -8, flags]
+    [x + 224, y + 0, 20, 16, -9, -11, NOCROP | flags]
+}
+
+template layout_8_views_28px_5(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -3, -15, flags]
+    [x + 16, y + 0, 20, 16, -10, -8, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -13, -6, flags]
+    [x + 96, y + 0, 20, 16, -1, -4, NOCROP | flags]
+    [x + 128, y + 0, 8, 18, -4, -12, flags]
+    [x + 144, y + 0, 20, 16, -18, -4, NOCROP | flags]
+    [x + 176, y + 0, 28, 12, -14, -6, flags]
+    [x + 224, y + 0, 20, 16, -9, -8, NOCROP | flags]
+}
+
+template layout_1_views_36px_2(x, y, flags) {
+    [x + 0, y + 0, 36, 16, -14, -8, flags]
+}
+
+template layout_8_views_36px_34(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -15, flags]
+    [x + 32, y + 0, 26, 20, -17, -9, flags]
+    [x + 64, y + 0, 36, 16, -14, -9, flags]
+    [x + 112, y + 0, 26, 20, -9, -10, flags]
+    [x + 144, y + 0, 12, 24, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -17, -9, flags]
+    [x + 208, y + 0, 36, 16, -31, -8, flags]
+    [x + 256, y + 0, 26, 20, -10, -10, flags]
+}
+
+template layout_8_views_36px_35(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -15, flags]
+    [x + 32, y + 0, 26, 20, -17, -9, flags]
+    [x + 64, y + 0, 36, 16, -14, -9, flags]
+    [x + 112, y + 0, 26, 20, -9, -10, flags]
+    [x + 144, y + 0, 12, 24, -5, -13, flags]
+    [x + 176, y + 0, 26, 20, -17, -9, flags]
+    [x + 208, y + 0, 36, 16, -30, -8, flags]
+    [x + 256, y + 0, 26, 20, -10, -10, flags]
+}
+
+template layout_8_views_36px_36(x, y, flags) {
+    [x + 0, y + 0, 12, 24, -5, -12, flags]
+    [x + 32, y + 0, 26, 20, -17, -8, NOCROP | flags]
+    [x + 64, y + 0, 36, 16, -17, -9, flags]
+    [x + 112, y + 0, 26, 20, -8, -9, NOCROP | flags]
+    [x + 144, y + 0, 12, 24, -5, -17, flags]
+    [x + 176, y + 0, 26, 20, -16, -9, NOCROP | flags]
+    [x + 208, y + 0, 36, 16, -16, -9, flags]
+    [x + 256, y + 0, 26, 20, -6, -9, NOCROP | flags]
+}
+
+template layout_8_views_28px_6(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -3, -12, flags]
+    [x + 16, y + 0, 20, 16, -14, -5, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -13, -6, flags]
+    [x + 96, y + 0, 20, 16, -5, -5, NOCROP | flags]
+    [x + 128, y + 0, 8, 18, -4, -12, flags]
+    [x + 144, y + 0, 20, 16, -14, -6, NOCROP | flags]
+    [x + 176, y + 0, 28, 12, -13, -6, flags]
+    [x + 224, y + 0, 20, 16, -4, -6, NOCROP | flags]
+}
+
+template layout_8_views_28px_7(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -3, -12, flags]
+    [x + 16, y + 0, 20, 16, -10, -5, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -14, -6, flags]
+    [x + 96, y + 0, 20, 16, -5, -6, NOCROP | flags]
+    [x + 128, y + 0, 8, 18, -4, -12, flags]
+    [x + 144, y + 0, 20, 16, -14, -7, NOCROP | flags]
+    [x + 176, y + 0, 28, 12, -14, -6, flags]
+    [x + 224, y + 0, 20, 16, -7, -6, NOCROP | flags]
+}
+
+template layout_8_views_28px_8(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -3, -12, flags]
+    [x + 16, y + 0, 20, 16, -15, -5, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -14, -6, flags]
+    [x + 96, y + 0, 20, 16, -6, -5, NOCROP | flags]
+    [x + 128, y + 0, 8, 18, -4, -12, flags]
+    [x + 144, y + 0, 20, 16, -13, -6, NOCROP | flags]
+    [x + 176, y + 0, 28, 12, -14, -6, flags]
+    [x + 224, y + 0, 20, 16, -6, -6, NOCROP | flags]
+}
+
+template layout_8_views_28px_9(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -3, -12, flags]
+    [x + 16, y + 0, 20, 16, -14, -5, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -14, -6, flags]
+    [x + 96, y + 0, 20, 16, -5, -5, NOCROP | flags]
+    [x + 0, y + 0, 8, 18, -4, -12, flags]
+    [x + 16, y + 0, 20, 16, -14, -6, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -13, -6, flags]
+    [x + 96, y + 0, 20, 16, -4, -6, NOCROP | flags]
+}
+
+template layout_8_views_28px_10(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -3, -12, flags]
+    [x + 16, y + 0, 20, 16, -14, -5, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -13, -6, flags]
+    [x + 96, y + 0, 20, 16, -5, -5, NOCROP | flags]
+    [x + 0, y + 0, 8, 18, -4, -12, flags]
+    [x + 144, y + 0, 20, 16, -14, -6, NOCROP | flags]
+    [x + 176, y + 0, 28, 12, -13, -6, flags]
+    [x + 224, y + 0, 20, 16, -4, -6, NOCROP | flags]
+}
+
+template layout_8_views_28px_11(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -3, -12, flags]
+    [x + 16, y + 0, 20, 16, -14, -5, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -14, -6, flags]
+    [x + 96, y + 0, 20, 16, -5, -5, NOCROP | flags]
+    [x + 0, y + 0, 8, 18, -4, -12, flags]
+    [x + 16, y + 0, 20, 16, -14, -6, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -14, -6, flags]
+    [x + 96, y + 0, 20, 16, -4, -6, NOCROP | flags]
+}
+
+template layout_8_views_28px_12(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -3, -12, flags]
+    [x + 16, y + 0, 20, 16, -14, -5, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -14, -6, flags]
+    [x + 96, y + 0, 20, 16, -5, -5, NOCROP | flags]
+    [x + 128, y + 0, 8, 18, -4, -12, flags]
+    [x + 144, y + 0, 20, 16, -14, -6, NOCROP | flags]
+    [x + 176, y + 0, 28, 12, -14, -6, flags]
+    [x + 224, y + 0, 20, 16, -4, -6, NOCROP | flags]
+}
+
+template layout_8_views_28px_13(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -4, -12, flags]
+    [x + 16, y + 0, 20, 16, -14, -6, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -13, -7, flags]
+    [x + 96, y + 0, 20, 16, -5, -7, NOCROP | flags]
+    [x + 128, y + 0, 8, 18, -3, -12, flags]
+    [x + 144, y + 0, 20, 16, -14, -5, NOCROP | flags]
+    [x + 176, y + 0, 28, 12, -13, -7, flags]
+    [x + 224, y + 0, 20, 16, -4, -5, NOCROP | flags]
+}
+
+template layout_8_views_28px_14(x, y, flags) {
+    [x + 0, y + 0, 8, 18, -4, -12, flags]
+    [x + 16, y + 0, 20, 16, -14, -6, NOCROP | flags]
+    [x + 48, y + 0, 28, 12, -14, -6, flags]
+    [x + 96, y + 0, 20, 16, -5, -7, NOCROP | flags]
+    [x + 128, y + 0, 8, 18, -4, -12, flags]
+    [x + 144, y + 0, 20, 16, -14, -5, NOCROP | flags]
+    [x + 176, y + 0, 28, 12, -14, -6, flags]
+    [x + 224, y + 0, 20, 16, -4, -5, NOCROP | flags]
+}

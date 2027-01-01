@@ -1,0 +1,1745 @@
+spriteset(sprites_drawbar_x34_y10, "sprites/graphics/drawbar.png") {
+    layout_8_views_36px(34, 10, 0)
+}
+
+item(FEAT_ROADVEHS, trailer_drawbar, 111) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 3;
+    }
+    graphics {
+        default: sprites_drawbar_x34_y10;
+    }
+}
+
+spriteset(sprites_bulldozers_x34_y1650, "sprites/graphics/bulldozers.png") {
+    layout_8_views_36px_2(34, 1650, 0)
+}
+
+item(FEAT_ROADVEHS, red_peak_rear_unit, 110) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        length: 5;
+    }
+    graphics {
+        default: sprites_bulldozers_x34_y1650;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_style_label, cargo_subtype) {
+    0: return string(STR_WHEELS);
+    1: return string(STR_SLED);
+    return CB_RESULT_NO_TEXT;
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y50, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 50, 0)
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y170, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 170, 0)
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y210, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 210, 0)
+}
+
+spritegroup group_crawler_10t_trailer_coal_load {
+    loaded: [sprites_medium_trailer_4_wheel_x34_y50, sprites_medium_trailer_4_wheel_x34_y170, sprites_medium_trailer_4_wheel_x34_y210];
+    loading: [sprites_medium_trailer_4_wheel_x34_y50, sprites_medium_trailer_4_wheel_x34_y170, sprites_medium_trailer_4_wheel_x34_y210];
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y10, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 10, ANIM)
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y730, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 730, 0)
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y810, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 810, ANIM)
+}
+
+spritegroup group_crawler_10t_trailer_lvst_load {
+    loaded: [sprites_medium_trailer_4_wheel_x34_y730, sprites_medium_trailer_4_wheel_x34_y810, sprites_medium_trailer_4_wheel_x34_y810];
+    loading: [sprites_medium_trailer_4_wheel_x34_y730, sprites_medium_trailer_4_wheel_x34_y810, sprites_medium_trailer_4_wheel_x34_y810];
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y250, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 250, 0)
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y290, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 290, 0)
+}
+
+spritegroup group_crawler_10t_trailer_grai_load {
+    loaded: [sprites_medium_trailer_4_wheel_x34_y50, sprites_medium_trailer_4_wheel_x34_y250, sprites_medium_trailer_4_wheel_x34_y290];
+    loading: [sprites_medium_trailer_4_wheel_x34_y50, sprites_medium_trailer_4_wheel_x34_y250, sprites_medium_trailer_4_wheel_x34_y290];
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y610, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 610, 0)
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y650, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 650, 0)
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y690, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 690, 0)
+}
+
+spritegroup group_crawler_10t_trailer_wood_load {
+    loaded: [sprites_medium_trailer_4_wheel_x34_y610, sprites_medium_trailer_4_wheel_x34_y650, sprites_medium_trailer_4_wheel_x34_y690];
+    loading: [sprites_medium_trailer_4_wheel_x34_y610, sprites_medium_trailer_4_wheel_x34_y650, sprites_medium_trailer_4_wheel_x34_y690];
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y490, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_4(34, 490, 0)
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y530, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_4(34, 530, 0)
+}
+
+spritegroup group_crawler_10t_trailer_iore_load {
+    loaded: [sprites_medium_trailer_4_wheel_x34_y50, sprites_medium_trailer_4_wheel_x34_y490, sprites_medium_trailer_4_wheel_x34_y530];
+    loading: [sprites_medium_trailer_4_wheel_x34_y50, sprites_medium_trailer_4_wheel_x34_y490, sprites_medium_trailer_4_wheel_x34_y530];
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y970, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 970, 0)
+}
+
+spritegroup group_crawler_10t_trailer_stel_load {
+    loaded: [sprites_medium_trailer_4_wheel_x34_y730, sprites_medium_trailer_4_wheel_x34_y970, sprites_medium_trailer_4_wheel_x34_y970];
+    loading: [sprites_medium_trailer_4_wheel_x34_y730, sprites_medium_trailer_4_wheel_x34_y970, sprites_medium_trailer_4_wheel_x34_y970];
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y1130, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 1130, 0)
+}
+
+spritegroup group_crawler_10t_trailer_papr_load {
+    loaded: [sprites_medium_trailer_4_wheel_x34_y730, sprites_medium_trailer_4_wheel_x34_y1130, sprites_medium_trailer_4_wheel_x34_y1130];
+    loading: [sprites_medium_trailer_4_wheel_x34_y730, sprites_medium_trailer_4_wheel_x34_y1130, sprites_medium_trailer_4_wheel_x34_y1130];
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y410, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 410, 0)
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y450, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_3(34, 450, 0)
+}
+
+spritegroup group_crawler_10t_trailer_core_load {
+    loaded: [sprites_medium_trailer_4_wheel_x34_y50, sprites_medium_trailer_4_wheel_x34_y410, sprites_medium_trailer_4_wheel_x34_y450];
+    loading: [sprites_medium_trailer_4_wheel_x34_y50, sprites_medium_trailer_4_wheel_x34_y410, sprites_medium_trailer_4_wheel_x34_y450];
+}
+
+spriteset(sprites_medium_trailer_4_wheel_x34_y570, "sprites/graphics/medium_trailer_4_wheel.png") {
+    layout_8_views_36px_5(34, 570, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_load_piece_goods_wheels, hasbit(cargo_classes, CC_PIECE_GOODS)) {
+    1: group_crawler_10t_trailer_stel_load;
+    sprites_medium_trailer_4_wheel_x34_y570;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_load_covered_bulk_wheels, hasbit(cargo_classes, CC_COVERED_BULK)) {
+    1: group_crawler_10t_trailer_grai_load;
+    crawler_10t_trailer_load_piece_goods_wheels;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_load_open_bulk_wheels, hasbit(cargo_classes, CC_OPEN_BULK)) {
+    1: group_crawler_10t_trailer_coal_load;
+    crawler_10t_trailer_load_covered_bulk_wheels;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_load_flatbed_wheels, hasbit(cargo_classes, CC_FLATBED)) {
+    1: group_crawler_10t_trailer_wood_load;
+    crawler_10t_trailer_load_open_bulk_wheels;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_load_liquid_wheels, hasbit(cargo_classes, CC_LIQUID)) {
+    1: sprites_medium_trailer_4_wheel_x34_y10;
+    crawler_10t_trailer_load_flatbed_wheels;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_appearance_cargo_wheels, cargo_type_in_veh) {
+    COAL: group_crawler_10t_trailer_coal_load;
+    OIL_: sprites_medium_trailer_4_wheel_x34_y10;
+    LVST: group_crawler_10t_trailer_lvst_load;
+    GRAI: group_crawler_10t_trailer_grai_load;
+    WOOD: group_crawler_10t_trailer_wood_load;
+    IORE: group_crawler_10t_trailer_iore_load;
+    STEL: group_crawler_10t_trailer_stel_load;
+    PAPR: group_crawler_10t_trailer_papr_load;
+    CORE: group_crawler_10t_trailer_core_load;
+    WATR: sprites_medium_trailer_4_wheel_x34_y10;
+    RUBR: sprites_medium_trailer_4_wheel_x34_y10;
+    CERE: group_crawler_10t_trailer_grai_load;
+    SAND: group_crawler_10t_trailer_grai_load;
+    WHEA: group_crawler_10t_trailer_grai_load;
+    MAIZ: group_crawler_10t_trailer_grai_load;
+    TWOD: group_crawler_10t_trailer_wood_load;
+    crawler_10t_trailer_load_liquid_wheels;
+}
+
+spriteset(sprites_medium_sled_x34_y50, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 50, 0)
+}
+
+spriteset(sprites_medium_sled_x34_y170, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 170, 0)
+}
+
+spriteset(sprites_medium_sled_x34_y210, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 210, 0)
+}
+
+spritegroup group_crawler_10t_trailer_coal_load_2 {
+    loaded: [sprites_medium_sled_x34_y50, sprites_medium_sled_x34_y170, sprites_medium_sled_x34_y210];
+    loading: [sprites_medium_sled_x34_y50, sprites_medium_sled_x34_y170, sprites_medium_sled_x34_y210];
+}
+
+spriteset(sprites_medium_sled_x34_y10, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 10, ANIM)
+}
+
+spriteset(sprites_medium_sled_x34_y730, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 730, 0)
+}
+
+spriteset(sprites_medium_sled_x34_y810, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 810, ANIM)
+}
+
+spritegroup group_crawler_10t_trailer_lvst_load_2 {
+    loaded: [sprites_medium_sled_x34_y730, sprites_medium_sled_x34_y810, sprites_medium_sled_x34_y810];
+    loading: [sprites_medium_sled_x34_y730, sprites_medium_sled_x34_y810, sprites_medium_sled_x34_y810];
+}
+
+spriteset(sprites_medium_sled_x34_y250, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 250, 0)
+}
+
+spriteset(sprites_medium_sled_x34_y290, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 290, 0)
+}
+
+spritegroup group_crawler_10t_trailer_grai_load_2 {
+    loaded: [sprites_medium_sled_x34_y50, sprites_medium_sled_x34_y250, sprites_medium_sled_x34_y290];
+    loading: [sprites_medium_sled_x34_y50, sprites_medium_sled_x34_y250, sprites_medium_sled_x34_y290];
+}
+
+spriteset(sprites_medium_sled_x34_y610, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 610, 0)
+}
+
+spriteset(sprites_medium_sled_x34_y650, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 650, 0)
+}
+
+spriteset(sprites_medium_sled_x34_y690, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 690, 0)
+}
+
+spritegroup group_crawler_10t_trailer_wood_load_2 {
+    loaded: [sprites_medium_sled_x34_y610, sprites_medium_sled_x34_y650, sprites_medium_sled_x34_y690];
+    loading: [sprites_medium_sled_x34_y610, sprites_medium_sled_x34_y650, sprites_medium_sled_x34_y690];
+}
+
+spriteset(sprites_medium_sled_x34_y490, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_4(34, 490, 0)
+}
+
+spriteset(sprites_medium_sled_x34_y530, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_4(34, 530, 0)
+}
+
+spritegroup group_crawler_10t_trailer_iore_load_2 {
+    loaded: [sprites_medium_sled_x34_y50, sprites_medium_sled_x34_y490, sprites_medium_sled_x34_y530];
+    loading: [sprites_medium_sled_x34_y50, sprites_medium_sled_x34_y490, sprites_medium_sled_x34_y530];
+}
+
+spriteset(sprites_medium_sled_x34_y970, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 970, 0)
+}
+
+spritegroup group_crawler_10t_trailer_stel_load_2 {
+    loaded: [sprites_medium_sled_x34_y730, sprites_medium_sled_x34_y970, sprites_medium_sled_x34_y970];
+    loading: [sprites_medium_sled_x34_y730, sprites_medium_sled_x34_y970, sprites_medium_sled_x34_y970];
+}
+
+spriteset(sprites_medium_sled_x34_y1130, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 1130, 0)
+}
+
+spritegroup group_crawler_10t_trailer_papr_load_2 {
+    loaded: [sprites_medium_sled_x34_y730, sprites_medium_sled_x34_y1130, sprites_medium_sled_x34_y1130];
+    loading: [sprites_medium_sled_x34_y730, sprites_medium_sled_x34_y1130, sprites_medium_sled_x34_y1130];
+}
+
+spriteset(sprites_medium_sled_x34_y410, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 410, 0)
+}
+
+spriteset(sprites_medium_sled_x34_y450, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_3(34, 450, 0)
+}
+
+spritegroup group_crawler_10t_trailer_core_load_2 {
+    loaded: [sprites_medium_sled_x34_y50, sprites_medium_sled_x34_y410, sprites_medium_sled_x34_y450];
+    loading: [sprites_medium_sled_x34_y50, sprites_medium_sled_x34_y410, sprites_medium_sled_x34_y450];
+}
+
+spriteset(sprites_medium_sled_x34_y570, "sprites/graphics/medium_sled.png") {
+    layout_8_views_36px_5(34, 570, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_load_piece_goods_sled, hasbit(cargo_classes, CC_PIECE_GOODS)) {
+    1: group_crawler_10t_trailer_stel_load_2;
+    sprites_medium_sled_x34_y570;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_load_covered_bulk_sled, hasbit(cargo_classes, CC_COVERED_BULK)) {
+    1: group_crawler_10t_trailer_grai_load_2;
+    crawler_10t_trailer_load_piece_goods_sled;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_load_open_bulk_sled, hasbit(cargo_classes, CC_OPEN_BULK)) {
+    1: group_crawler_10t_trailer_coal_load_2;
+    crawler_10t_trailer_load_covered_bulk_sled;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_load_flatbed_sled, hasbit(cargo_classes, CC_FLATBED)) {
+    1: group_crawler_10t_trailer_wood_load_2;
+    crawler_10t_trailer_load_open_bulk_sled;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_load_liquid_sled, hasbit(cargo_classes, CC_LIQUID)) {
+    1: sprites_medium_sled_x34_y10;
+    crawler_10t_trailer_load_flatbed_sled;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_appearance_cargo_sled, cargo_type_in_veh) {
+    COAL: group_crawler_10t_trailer_coal_load_2;
+    OIL_: sprites_medium_sled_x34_y10;
+    LVST: group_crawler_10t_trailer_lvst_load_2;
+    GRAI: group_crawler_10t_trailer_grai_load_2;
+    WOOD: group_crawler_10t_trailer_wood_load_2;
+    IORE: group_crawler_10t_trailer_iore_load_2;
+    STEL: group_crawler_10t_trailer_stel_load_2;
+    PAPR: group_crawler_10t_trailer_papr_load_2;
+    CORE: group_crawler_10t_trailer_core_load_2;
+    WATR: sprites_medium_sled_x34_y10;
+    RUBR: sprites_medium_sled_x34_y10;
+    CERE: group_crawler_10t_trailer_grai_load_2;
+    SAND: group_crawler_10t_trailer_grai_load_2;
+    WHEA: group_crawler_10t_trailer_grai_load_2;
+    MAIZ: group_crawler_10t_trailer_grai_load_2;
+    TWOD: group_crawler_10t_trailer_wood_load_2;
+    crawler_10t_trailer_load_liquid_sled;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_10t_trailer_appearance_trailer_style, cargo_subtype) {
+    0: return crawler_10t_trailer_appearance_cargo_wheels;
+    1: return crawler_10t_trailer_appearance_cargo_sled;
+    sprites_medium_trailer_4_wheel_x34_y570;
+}
+
+item(FEAT_ROADVEHS, crawler_10t_trailer, 89) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 10;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        cargo_subtype_text: crawler_10t_trailer_style_label;
+        default: crawler_10t_trailer_appearance_trailer_style;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_12t_trailer, 90) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 12;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        cargo_subtype_text: crawler_10t_trailer_style_label;
+        default: crawler_10t_trailer_appearance_trailer_style;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_14t_trailer, 91) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 14;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        cargo_subtype_text: crawler_10t_trailer_style_label;
+        default: crawler_10t_trailer_appearance_trailer_style;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_16t_trailer, 92) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 16;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        cargo_subtype_text: crawler_10t_trailer_style_label;
+        default: crawler_10t_trailer_appearance_trailer_style;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_19t_trailer, 93) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 19;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        cargo_subtype_text: crawler_10t_trailer_style_label;
+        default: crawler_10t_trailer_appearance_trailer_style;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_22t_trailer, 94) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 22;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        cargo_subtype_text: crawler_10t_trailer_style_label;
+        default: crawler_10t_trailer_appearance_trailer_style;
+    }
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y50, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_6(34, 50, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y170, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_6(34, 170, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y210, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_6(34, 210, 0)
+}
+
+spritegroup group_crawler_30t_logging_trailer_coal_load {
+    loaded: [sprites_bulldozer_trailer_large_x34_y50, sprites_bulldozer_trailer_large_x34_y170, sprites_bulldozer_trailer_large_x34_y210];
+    loading: [sprites_bulldozer_trailer_large_x34_y50, sprites_bulldozer_trailer_large_x34_y170, sprites_bulldozer_trailer_large_x34_y210];
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y490, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_7(34, 490, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y530, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_7(34, 530, 0)
+}
+
+spritegroup group_crawler_30t_logging_trailer_iore_load {
+    loaded: [sprites_bulldozer_trailer_large_x34_y50, sprites_bulldozer_trailer_large_x34_y490, sprites_bulldozer_trailer_large_x34_y530];
+    loading: [sprites_bulldozer_trailer_large_x34_y50, sprites_bulldozer_trailer_large_x34_y490, sprites_bulldozer_trailer_large_x34_y530];
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y410, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_6(34, 410, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y450, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_6(34, 450, 0)
+}
+
+spritegroup group_crawler_30t_logging_trailer_core_load {
+    loaded: [sprites_bulldozer_trailer_large_x34_y50, sprites_bulldozer_trailer_large_x34_y410, sprites_bulldozer_trailer_large_x34_y450];
+    loading: [sprites_bulldozer_trailer_large_x34_y50, sprites_bulldozer_trailer_large_x34_y410, sprites_bulldozer_trailer_large_x34_y450];
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y570, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_8(34, 570, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y610, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_8(34, 610, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y650, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_8(34, 650, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y690, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_8(34, 690, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y730, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_8(34, 730, 0)
+}
+
+spritegroup group_crawler_30t_logging_trailer_wood_load {
+    loaded: [sprites_bulldozer_trailer_large_x34_y570, sprites_bulldozer_trailer_large_x34_y610, sprites_bulldozer_trailer_large_x34_y650, sprites_bulldozer_trailer_large_x34_y690, sprites_bulldozer_trailer_large_x34_y730];
+    loading: [sprites_bulldozer_trailer_large_x34_y570, sprites_bulldozer_trailer_large_x34_y610, sprites_bulldozer_trailer_large_x34_y650, sprites_bulldozer_trailer_large_x34_y690, sprites_bulldozer_trailer_large_x34_y730];
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y250, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_6(34, 250, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y290, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_6(34, 290, 0)
+}
+
+spritegroup group_crawler_30t_logging_trailer_sand_load {
+    loaded: [sprites_bulldozer_trailer_large_x34_y50, sprites_bulldozer_trailer_large_x34_y250, sprites_bulldozer_trailer_large_x34_y290];
+    loading: [sprites_bulldozer_trailer_large_x34_y50, sprites_bulldozer_trailer_large_x34_y250, sprites_bulldozer_trailer_large_x34_y290];
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y90, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_6(34, 90, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_large_x34_y130, "sprites/graphics/bulldozer_trailer_large.png") {
+    layout_8_views_36px_6(34, 130, 0)
+}
+
+spritegroup group_crawler_30t_logging_trailer_standard_load {
+    loaded: [sprites_bulldozer_trailer_large_x34_y50, sprites_bulldozer_trailer_large_x34_y90, sprites_bulldozer_trailer_large_x34_y130];
+    loading: [sprites_bulldozer_trailer_large_x34_y50, sprites_bulldozer_trailer_large_x34_y90, sprites_bulldozer_trailer_large_x34_y130];
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_30t_logging_trailer_load_open_bulk_body, hasbit(cargo_classes, CC_OPEN_BULK)) {
+    1: group_crawler_30t_logging_trailer_coal_load;
+    group_crawler_30t_logging_trailer_standard_load;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_30t_logging_trailer_load_flatbed_body, hasbit(cargo_classes, CC_FLATBED)) {
+    1: group_crawler_30t_logging_trailer_wood_load;
+    crawler_30t_logging_trailer_load_open_bulk_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_30t_logging_trailer_appearance_cargo, cargo_type_in_veh) {
+    COAL: group_crawler_30t_logging_trailer_coal_load;
+    IORE: group_crawler_30t_logging_trailer_iore_load;
+    CORE: group_crawler_30t_logging_trailer_core_load;
+    WOOD: group_crawler_30t_logging_trailer_wood_load;
+    SAND: group_crawler_30t_logging_trailer_sand_load;
+    crawler_30t_logging_trailer_load_flatbed_body;
+}
+
+item(FEAT_ROADVEHS, crawler_30t_logging_trailer, 112) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 30;
+        refittable_cargo_classes: MIXED_BULK_CLASSES;
+        non_refittable_cargo_classes: MIXED_BULK_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD, GRAI, FRUT, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        default: crawler_30t_logging_trailer_appearance_cargo;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_36t_logging_trailer, 113) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 36;
+        refittable_cargo_classes: MIXED_BULK_CLASSES;
+        non_refittable_cargo_classes: MIXED_BULK_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD, GRAI, FRUT, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        default: crawler_30t_logging_trailer_appearance_cargo;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_42t_logging_trailer, 114) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 42;
+        refittable_cargo_classes: MIXED_BULK_CLASSES;
+        non_refittable_cargo_classes: MIXED_BULK_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD, GRAI, FRUT, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        default: crawler_30t_logging_trailer_appearance_cargo;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_56t_logging_trailer, 115) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 56;
+        refittable_cargo_classes: MIXED_BULK_CLASSES;
+        non_refittable_cargo_classes: MIXED_BULK_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD, GRAI, FRUT, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 6;
+    }
+    graphics {
+        default: crawler_30t_logging_trailer_appearance_cargo;
+    }
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y50, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_9(34, 50, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y170, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_9(34, 170, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y210, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_9(34, 210, 0)
+}
+
+spritegroup group_crawler_70t_logging_trailer_coal_load {
+    loaded: [sprites_bulldozer_trailer_very_large_x34_y50, sprites_bulldozer_trailer_very_large_x34_y170, sprites_bulldozer_trailer_very_large_x34_y210];
+    loading: [sprites_bulldozer_trailer_very_large_x34_y50, sprites_bulldozer_trailer_very_large_x34_y170, sprites_bulldozer_trailer_very_large_x34_y210];
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y490, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_9(34, 490, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y530, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_9(34, 530, 0)
+}
+
+spritegroup group_crawler_70t_logging_trailer_iore_load {
+    loaded: [sprites_bulldozer_trailer_very_large_x34_y50, sprites_bulldozer_trailer_very_large_x34_y490, sprites_bulldozer_trailer_very_large_x34_y530];
+    loading: [sprites_bulldozer_trailer_very_large_x34_y50, sprites_bulldozer_trailer_very_large_x34_y490, sprites_bulldozer_trailer_very_large_x34_y530];
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y410, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_9(34, 410, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y450, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_9(34, 450, 0)
+}
+
+spritegroup group_crawler_70t_logging_trailer_core_load {
+    loaded: [sprites_bulldozer_trailer_very_large_x34_y50, sprites_bulldozer_trailer_very_large_x34_y410, sprites_bulldozer_trailer_very_large_x34_y450];
+    loading: [sprites_bulldozer_trailer_very_large_x34_y50, sprites_bulldozer_trailer_very_large_x34_y410, sprites_bulldozer_trailer_very_large_x34_y450];
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y570, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_10(34, 570, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y610, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_10(34, 610, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y650, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_10(34, 650, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y690, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_10(34, 690, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y730, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_10(34, 730, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y770, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_10(34, 770, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y810, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_10(34, 810, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y850, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_10(34, 850, 0)
+}
+
+spritegroup group_crawler_70t_logging_trailer_wood_load {
+    loaded: [sprites_bulldozer_trailer_very_large_x34_y570, sprites_bulldozer_trailer_very_large_x34_y610, sprites_bulldozer_trailer_very_large_x34_y650, sprites_bulldozer_trailer_very_large_x34_y690, sprites_bulldozer_trailer_very_large_x34_y730, sprites_bulldozer_trailer_very_large_x34_y770, sprites_bulldozer_trailer_very_large_x34_y810, sprites_bulldozer_trailer_very_large_x34_y850];
+    loading: [sprites_bulldozer_trailer_very_large_x34_y570, sprites_bulldozer_trailer_very_large_x34_y610, sprites_bulldozer_trailer_very_large_x34_y650, sprites_bulldozer_trailer_very_large_x34_y690, sprites_bulldozer_trailer_very_large_x34_y730, sprites_bulldozer_trailer_very_large_x34_y770, sprites_bulldozer_trailer_very_large_x34_y810, sprites_bulldozer_trailer_very_large_x34_y850];
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y250, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_9(34, 250, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y290, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_9(34, 290, 0)
+}
+
+spritegroup group_crawler_70t_logging_trailer_sand_load {
+    loaded: [sprites_bulldozer_trailer_very_large_x34_y50, sprites_bulldozer_trailer_very_large_x34_y250, sprites_bulldozer_trailer_very_large_x34_y290];
+    loading: [sprites_bulldozer_trailer_very_large_x34_y50, sprites_bulldozer_trailer_very_large_x34_y250, sprites_bulldozer_trailer_very_large_x34_y290];
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y90, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_9(34, 90, 0)
+}
+
+spriteset(sprites_bulldozer_trailer_very_large_x34_y130, "sprites/graphics/bulldozer_trailer_very_large.png") {
+    layout_8_views_36px_9(34, 130, 0)
+}
+
+spritegroup group_crawler_70t_logging_trailer_standard_load {
+    loaded: [sprites_bulldozer_trailer_very_large_x34_y50, sprites_bulldozer_trailer_very_large_x34_y90, sprites_bulldozer_trailer_very_large_x34_y130];
+    loading: [sprites_bulldozer_trailer_very_large_x34_y50, sprites_bulldozer_trailer_very_large_x34_y90, sprites_bulldozer_trailer_very_large_x34_y130];
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_70t_logging_trailer_load_open_bulk_body, hasbit(cargo_classes, CC_OPEN_BULK)) {
+    1: group_crawler_70t_logging_trailer_coal_load;
+    group_crawler_70t_logging_trailer_standard_load;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_70t_logging_trailer_load_flatbed_body, hasbit(cargo_classes, CC_FLATBED)) {
+    1: group_crawler_70t_logging_trailer_wood_load;
+    crawler_70t_logging_trailer_load_open_bulk_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_70t_logging_trailer_appearance_cargo, cargo_type_in_veh) {
+    COAL: group_crawler_70t_logging_trailer_coal_load;
+    IORE: group_crawler_70t_logging_trailer_iore_load;
+    CORE: group_crawler_70t_logging_trailer_core_load;
+    WOOD: group_crawler_70t_logging_trailer_wood_load;
+    SAND: group_crawler_70t_logging_trailer_sand_load;
+    crawler_70t_logging_trailer_load_flatbed_body;
+}
+
+item(FEAT_ROADVEHS, crawler_70t_logging_trailer, 116) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 70;
+        refittable_cargo_classes: MIXED_BULK_CLASSES;
+        non_refittable_cargo_classes: MIXED_BULK_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD, GRAI, FRUT, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 8;
+    }
+    graphics {
+        default: crawler_70t_logging_trailer_appearance_cargo;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_84t_logging_trailer, 117) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 84;
+        refittable_cargo_classes: MIXED_BULK_CLASSES;
+        non_refittable_cargo_classes: MIXED_BULK_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD, GRAI, FRUT, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+        length: 8;
+    }
+    graphics {
+        default: crawler_70t_logging_trailer_appearance_cargo;
+    }
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_12t_flotation_trailer_style_label, cargo_subtype) {
+    0: return string(STR_FLOAT);
+    1: return string(STR_SLED);
+    return CB_RESULT_NO_TEXT;
+}
+
+spriteset(sprites_large_float_trailers_and_sleds_x34_y10, "sprites/graphics/large_float_trailers_and_sleds.png") {
+    layout_8_views_36px_11(34, 10, 0)
+}
+
+spriteset(sprites_large_float_trailers_and_sleds_x34_y50, "sprites/graphics/large_float_trailers_and_sleds.png") {
+    layout_8_views_36px_11(34, 50, 0)
+}
+
+spriteset(sprites_large_float_trailers_and_sleds_x34_y130, "sprites/graphics/large_float_trailers_and_sleds.png") {
+    layout_8_views_36px_11(34, 130, 0)
+}
+
+spriteset(sprites_large_float_trailers_and_sleds_x34_y90, "sprites/graphics/large_float_trailers_and_sleds.png") {
+    layout_8_views_36px_11(34, 90, 0)
+}
+
+spritegroup group_crawler_12t_flotation_trailer_standard_load {
+    loaded: [sprites_large_float_trailers_and_sleds_x34_y50, sprites_large_float_trailers_and_sleds_x34_y130];
+    loading: [sprites_large_float_trailers_and_sleds_x34_y50, sprites_large_float_trailers_and_sleds_x34_y90];
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_12t_flotation_trailer_load_liquid_wheels, hasbit(cargo_classes, CC_LIQUID)) {
+    1: sprites_large_float_trailers_and_sleds_x34_y10;
+    group_crawler_12t_flotation_trailer_standard_load;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_12t_flotation_trailer_appearance_cargo_wheels, cargo_type_in_veh) {
+    OIL_: sprites_large_float_trailers_and_sleds_x34_y10;
+    WATR: sprites_large_float_trailers_and_sleds_x34_y10;
+    RUBR: sprites_large_float_trailers_and_sleds_x34_y10;
+    crawler_12t_flotation_trailer_load_liquid_wheels;
+}
+
+spriteset(sprites_large_float_trailers_and_sleds_x34_y530, "sprites/graphics/large_float_trailers_and_sleds.png") {
+    layout_8_views_36px_11(34, 530, 0)
+}
+
+spriteset(sprites_large_float_trailers_and_sleds_x34_y570, "sprites/graphics/large_float_trailers_and_sleds.png") {
+    layout_8_views_36px_12(34, 570, 0)
+}
+
+spriteset(sprites_large_float_trailers_and_sleds_x34_y610, "sprites/graphics/large_float_trailers_and_sleds.png") {
+    layout_8_views_36px_12(34, 610, 0)
+}
+
+spriteset(sprites_large_float_trailers_and_sleds_x34_y650, "sprites/graphics/large_float_trailers_and_sleds.png") {
+    layout_8_views_36px_12(34, 650, 0)
+}
+
+spritegroup group_crawler_12t_flotation_trailer_standard_load_2 {
+    loaded: [sprites_large_float_trailers_and_sleds_x34_y570, sprites_large_float_trailers_and_sleds_x34_y610, sprites_large_float_trailers_and_sleds_x34_y650];
+    loading: [sprites_large_float_trailers_and_sleds_x34_y570, sprites_large_float_trailers_and_sleds_x34_y610, sprites_large_float_trailers_and_sleds_x34_y650];
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_12t_flotation_trailer_load_liquid_sled, hasbit(cargo_classes, CC_LIQUID)) {
+    1: sprites_large_float_trailers_and_sleds_x34_y530;
+    group_crawler_12t_flotation_trailer_standard_load_2;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_12t_flotation_trailer_appearance_cargo_sled, cargo_type_in_veh) {
+    OIL_: sprites_large_float_trailers_and_sleds_x34_y530;
+    WATR: sprites_large_float_trailers_and_sleds_x34_y530;
+    RUBR: sprites_large_float_trailers_and_sleds_x34_y530;
+    crawler_12t_flotation_trailer_load_liquid_sled;
+}
+
+switch(FEAT_ROADVEHS, SELF, crawler_12t_flotation_trailer_appearance_trailer_style, cargo_subtype) {
+    0: return crawler_12t_flotation_trailer_appearance_cargo_wheels;
+    1: return crawler_12t_flotation_trailer_appearance_cargo_sled;
+    group_crawler_12t_flotation_trailer_standard_load;
+}
+
+item(FEAT_ROADVEHS, crawler_12t_flotation_trailer, 118) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 12;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 8;
+    }
+    graphics {
+        cargo_subtype_text: crawler_12t_flotation_trailer_style_label;
+        default: crawler_12t_flotation_trailer_appearance_trailer_style;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_12t_low_pressure_trailer, 119) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 12;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 8;
+    }
+    graphics {
+        cargo_subtype_text: crawler_12t_flotation_trailer_style_label;
+        default: crawler_12t_flotation_trailer_appearance_trailer_style;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_14t_low_pressure_trailer, 120) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 14;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 8;
+    }
+    graphics {
+        cargo_subtype_text: crawler_12t_flotation_trailer_style_label;
+        default: crawler_12t_flotation_trailer_appearance_trailer_style;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_19t_low_pressure_trailer, 121) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 19;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 8;
+    }
+    graphics {
+        cargo_subtype_text: crawler_12t_flotation_trailer_style_label;
+        default: crawler_12t_flotation_trailer_appearance_trailer_style;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_24t_low_pressure_trailer, 122) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 24;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 8;
+    }
+    graphics {
+        cargo_subtype_text: crawler_12t_flotation_trailer_style_label;
+        default: crawler_12t_flotation_trailer_appearance_trailer_style;
+    }
+}
+
+item(FEAT_ROADVEHS, crawler_29t_low_pressure_trailer, 123) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 29;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 8;
+    }
+    graphics {
+        cargo_subtype_text: crawler_12t_flotation_trailer_style_label;
+        default: crawler_12t_flotation_trailer_appearance_trailer_style;
+    }
+}
+
+spriteset(sprites_logging_truck_trailer_large_x34_y10, "sprites/graphics/logging_truck_trailer_large.png") {
+    layout_8_views_36px_13(34, 10, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_large_x34_y50, "sprites/graphics/logging_truck_trailer_large.png") {
+    layout_8_views_36px_13(34, 50, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_large_x34_y90, "sprites/graphics/logging_truck_trailer_large.png") {
+    layout_8_views_36px_13(34, 90, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_large_x34_y130, "sprites/graphics/logging_truck_trailer_large.png") {
+    layout_8_views_36px_13(34, 130, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_large_x34_y170, "sprites/graphics/logging_truck_trailer_large.png") {
+    layout_8_views_36px_13(34, 170, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_large_x34_y210, "sprites/graphics/logging_truck_trailer_large.png") {
+    layout_8_views_36px_13(34, 210, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_large_x34_y250, "sprites/graphics/logging_truck_trailer_large.png") {
+    layout_8_views_36px_13(34, 250, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_large_x34_y290, "sprites/graphics/logging_truck_trailer_large.png") {
+    layout_8_views_36px_13(34, 290, 0)
+}
+
+spritegroup group_logging_trailer_60t_large_body_load {
+    loaded: [sprites_logging_truck_trailer_large_x34_y10, sprites_logging_truck_trailer_large_x34_y50, sprites_logging_truck_trailer_large_x34_y90, sprites_logging_truck_trailer_large_x34_y130, sprites_logging_truck_trailer_large_x34_y170, sprites_logging_truck_trailer_large_x34_y210, sprites_logging_truck_trailer_large_x34_y250, sprites_logging_truck_trailer_large_x34_y290];
+    loading: [sprites_logging_truck_trailer_large_x34_y50, sprites_logging_truck_trailer_large_x34_y90, sprites_logging_truck_trailer_large_x34_y130, sprites_logging_truck_trailer_large_x34_y170, sprites_logging_truck_trailer_large_x34_y210, sprites_logging_truck_trailer_large_x34_y250, sprites_logging_truck_trailer_large_x34_y290];
+}
+
+item(FEAT_ROADVEHS, logging_trailer_60t_large, 98) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 60;
+        refittable_cargo_classes: LOGS_CLASSES;
+        non_refittable_cargo_classes: LOGS_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        default: group_logging_trailer_60t_large_body_load;
+    }
+}
+
+item(FEAT_ROADVEHS, logging_trailer_80t_large, 99) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 80;
+        refittable_cargo_classes: LOGS_CLASSES;
+        non_refittable_cargo_classes: LOGS_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        default: group_logging_trailer_60t_large_body_load;
+    }
+}
+
+spriteset(sprites_logging_truck_trailer_medium_x34_y50, "sprites/graphics/logging_truck_trailer_medium.png") {
+    layout_8_views_36px_14(34, 50, 0)
+}
+
+spritegroup group_logging_trailer_60t_medium_body_load {
+    loaded: [sprites_logging_truck_trailer_medium_x34_y50, sprites_logging_truck_trailer_large_x34_y50, sprites_logging_truck_trailer_large_x34_y90, sprites_logging_truck_trailer_large_x34_y130, sprites_logging_truck_trailer_large_x34_y170, sprites_logging_truck_trailer_large_x34_y210, sprites_logging_truck_trailer_large_x34_y250, sprites_logging_truck_trailer_large_x34_y290];
+    loading: [sprites_logging_truck_trailer_large_x34_y50, sprites_logging_truck_trailer_large_x34_y90, sprites_logging_truck_trailer_large_x34_y130, sprites_logging_truck_trailer_large_x34_y170, sprites_logging_truck_trailer_large_x34_y210, sprites_logging_truck_trailer_large_x34_y250, sprites_logging_truck_trailer_large_x34_y290];
+}
+
+item(FEAT_ROADVEHS, logging_trailer_60t_medium, 100) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 60;
+        refittable_cargo_classes: LOGS_CLASSES;
+        non_refittable_cargo_classes: LOGS_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        default: group_logging_trailer_60t_medium_body_load;
+    }
+}
+
+item(FEAT_ROADVEHS, logging_trailer_80t_medium, 101) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 80;
+        refittable_cargo_classes: LOGS_CLASSES;
+        non_refittable_cargo_classes: LOGS_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        default: group_logging_trailer_60t_medium_body_load;
+    }
+}
+
+spriteset(sprites_logging_truck_trailer_medium_x34_y10, "sprites/graphics/logging_truck_trailer_medium.png") {
+    layout_8_views_36px_15(34, 10, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_medium_x34_y50_2, "sprites/graphics/logging_truck_trailer_medium.png") {
+    layout_8_views_36px_15(34, 50, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_medium_x34_y90, "sprites/graphics/logging_truck_trailer_medium.png") {
+    layout_8_views_36px_15(34, 90, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_medium_x34_y130, "sprites/graphics/logging_truck_trailer_medium.png") {
+    layout_8_views_36px_15(34, 130, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_medium_x34_y170, "sprites/graphics/logging_truck_trailer_medium.png") {
+    layout_8_views_36px_15(34, 170, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_medium_x34_y250, "sprites/graphics/logging_truck_trailer_medium.png") {
+    layout_8_views_36px_15(34, 250, 0)
+}
+
+spriteset(sprites_logging_truck_trailer_medium_x34_y210, "sprites/graphics/logging_truck_trailer_medium.png") {
+    layout_8_views_36px_15(34, 210, 0)
+}
+
+spritegroup group_logging_trailer_30t_body_load {
+    loaded: [sprites_logging_truck_trailer_medium_x34_y10, sprites_logging_truck_trailer_medium_x34_y50_2, sprites_logging_truck_trailer_medium_x34_y90, sprites_logging_truck_trailer_medium_x34_y130, sprites_logging_truck_trailer_medium_x34_y170, sprites_logging_truck_trailer_medium_x34_y250];
+    loading: [sprites_logging_truck_trailer_medium_x34_y50_2, sprites_logging_truck_trailer_medium_x34_y90, sprites_logging_truck_trailer_medium_x34_y130, sprites_logging_truck_trailer_medium_x34_y170, sprites_logging_truck_trailer_medium_x34_y210, sprites_logging_truck_trailer_medium_x34_y250];
+}
+
+item(FEAT_ROADVEHS, logging_trailer_30t, 102) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 30;
+        refittable_cargo_classes: LOGS_CLASSES;
+        non_refittable_cargo_classes: LOGS_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        default: group_logging_trailer_30t_body_load;
+    }
+}
+
+item(FEAT_ROADVEHS, logging_trailer_40t, 103) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 40;
+        refittable_cargo_classes: LOGS_CLASSES;
+        non_refittable_cargo_classes: LOGS_EXCLUDED;
+        cargo_allow_refit: [WOOD, TWOD];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        default: group_logging_trailer_30t_body_load;
+    }
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y50, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 50, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y170, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 170, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y210, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 210, 0)
+}
+
+spritegroup group_medium_belly_dump_coal_load {
+    loaded: [sprites_mining_truck_trailer_medium_a_x34_y50, sprites_mining_truck_trailer_medium_a_x34_y170, sprites_mining_truck_trailer_medium_a_x34_y210];
+    loading: [sprites_mining_truck_trailer_medium_a_x34_y50, sprites_mining_truck_trailer_medium_a_x34_y170, sprites_mining_truck_trailer_medium_a_x34_y210];
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y490, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 490, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y530, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 530, 0)
+}
+
+spritegroup group_medium_belly_dump_iore_load {
+    loaded: [sprites_mining_truck_trailer_medium_a_x34_y50, sprites_mining_truck_trailer_medium_a_x34_y490, sprites_mining_truck_trailer_medium_a_x34_y530];
+    loading: [sprites_mining_truck_trailer_medium_a_x34_y50, sprites_mining_truck_trailer_medium_a_x34_y490, sprites_mining_truck_trailer_medium_a_x34_y530];
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y330, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 330, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y370, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 370, 0)
+}
+
+spritegroup group_medium_belly_dump_core_load {
+    loaded: [sprites_mining_truck_trailer_medium_a_x34_y50, sprites_mining_truck_trailer_medium_a_x34_y330, sprites_mining_truck_trailer_medium_a_x34_y370];
+    loading: [sprites_mining_truck_trailer_medium_a_x34_y50, sprites_mining_truck_trailer_medium_a_x34_y330, sprites_mining_truck_trailer_medium_a_x34_y370];
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y410, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 410, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y450, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 450, 0)
+}
+
+spritegroup group_medium_belly_dump_clay_load {
+    loaded: [sprites_mining_truck_trailer_medium_a_x34_y50, sprites_mining_truck_trailer_medium_a_x34_y410, sprites_mining_truck_trailer_medium_a_x34_y450];
+    loading: [sprites_mining_truck_trailer_medium_a_x34_y50, sprites_mining_truck_trailer_medium_a_x34_y410, sprites_mining_truck_trailer_medium_a_x34_y450];
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y250, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 250, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y290, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 290, 0)
+}
+
+spritegroup group_medium_belly_dump_sand_load {
+    loaded: [sprites_mining_truck_trailer_medium_a_x34_y50, sprites_mining_truck_trailer_medium_a_x34_y250, sprites_mining_truck_trailer_medium_a_x34_y290];
+    loading: [sprites_mining_truck_trailer_medium_a_x34_y50, sprites_mining_truck_trailer_medium_a_x34_y250, sprites_mining_truck_trailer_medium_a_x34_y290];
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y90, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 90, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_medium_a_x34_y130, "sprites/graphics/mining_truck_trailer_medium_A.png") {
+    layout_8_views_36px_16(34, 130, 0)
+}
+
+spritegroup group_medium_belly_dump_standard_load {
+    loaded: [sprites_mining_truck_trailer_medium_a_x34_y50, sprites_mining_truck_trailer_medium_a_x34_y90, sprites_mining_truck_trailer_medium_a_x34_y130];
+    loading: [sprites_mining_truck_trailer_medium_a_x34_y50, sprites_mining_truck_trailer_medium_a_x34_y90, sprites_mining_truck_trailer_medium_a_x34_y130];
+}
+
+switch(FEAT_ROADVEHS, SELF, medium_belly_dump_load_open_bulk_body, hasbit(cargo_classes, CC_OPEN_BULK)) {
+    1: group_medium_belly_dump_coal_load;
+    group_medium_belly_dump_standard_load;
+}
+
+switch(FEAT_ROADVEHS, SELF, medium_belly_dump_appearance_cargo, cargo_type_in_veh) {
+    COAL: group_medium_belly_dump_coal_load;
+    IORE: group_medium_belly_dump_iore_load;
+    CORE: group_medium_belly_dump_core_load;
+    CLAY: group_medium_belly_dump_clay_load;
+    AORE: group_medium_belly_dump_core_load;
+    SAND: group_medium_belly_dump_sand_load;
+    medium_belly_dump_load_open_bulk_body;
+}
+
+item(FEAT_ROADVEHS, medium_belly_dump, 96) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 90;
+        refittable_cargo_classes: TIPPER_CLASSES;
+        non_refittable_cargo_classes: TIPPER_EXCLUDED;
+        cargo_allow_refit: [GRAI, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        default: medium_belly_dump_appearance_cargo;
+    }
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y50, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 50, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y170, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 170, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y210, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 210, 0)
+}
+
+spritegroup group_large_belly_dump_coal_load {
+    loaded: [sprites_mining_truck_trailer_large_a_x34_y50, sprites_mining_truck_trailer_large_a_x34_y170, sprites_mining_truck_trailer_large_a_x34_y210];
+    loading: [sprites_mining_truck_trailer_large_a_x34_y50, sprites_mining_truck_trailer_large_a_x34_y170, sprites_mining_truck_trailer_large_a_x34_y210];
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y490, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 490, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y530, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 530, 0)
+}
+
+spritegroup group_large_belly_dump_iore_load {
+    loaded: [sprites_mining_truck_trailer_large_a_x34_y50, sprites_mining_truck_trailer_large_a_x34_y490, sprites_mining_truck_trailer_large_a_x34_y530];
+    loading: [sprites_mining_truck_trailer_large_a_x34_y50, sprites_mining_truck_trailer_large_a_x34_y490, sprites_mining_truck_trailer_large_a_x34_y530];
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y330, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 330, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y370, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 370, 0)
+}
+
+spritegroup group_large_belly_dump_core_load {
+    loaded: [sprites_mining_truck_trailer_large_a_x34_y50, sprites_mining_truck_trailer_large_a_x34_y330, sprites_mining_truck_trailer_large_a_x34_y370];
+    loading: [sprites_mining_truck_trailer_large_a_x34_y50, sprites_mining_truck_trailer_large_a_x34_y330, sprites_mining_truck_trailer_large_a_x34_y370];
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y410, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 410, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y450, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 450, 0)
+}
+
+spritegroup group_large_belly_dump_clay_load {
+    loaded: [sprites_mining_truck_trailer_large_a_x34_y50, sprites_mining_truck_trailer_large_a_x34_y410, sprites_mining_truck_trailer_large_a_x34_y450];
+    loading: [sprites_mining_truck_trailer_large_a_x34_y50, sprites_mining_truck_trailer_large_a_x34_y410, sprites_mining_truck_trailer_large_a_x34_y450];
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y250, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 250, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y290, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 290, 0)
+}
+
+spritegroup group_large_belly_dump_sand_load {
+    loaded: [sprites_mining_truck_trailer_large_a_x34_y50, sprites_mining_truck_trailer_large_a_x34_y250, sprites_mining_truck_trailer_large_a_x34_y290];
+    loading: [sprites_mining_truck_trailer_large_a_x34_y50, sprites_mining_truck_trailer_large_a_x34_y250, sprites_mining_truck_trailer_large_a_x34_y290];
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y90, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 90, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_a_x34_y130, "sprites/graphics/mining_truck_trailer_large_A.png") {
+    layout_8_views_36px_16(34, 130, 0)
+}
+
+spritegroup group_large_belly_dump_standard_load {
+    loaded: [sprites_mining_truck_trailer_large_a_x34_y50, sprites_mining_truck_trailer_large_a_x34_y90, sprites_mining_truck_trailer_large_a_x34_y130];
+    loading: [sprites_mining_truck_trailer_large_a_x34_y50, sprites_mining_truck_trailer_large_a_x34_y90, sprites_mining_truck_trailer_large_a_x34_y130];
+}
+
+switch(FEAT_ROADVEHS, SELF, large_belly_dump_load_open_bulk_front, hasbit(cargo_classes, CC_OPEN_BULK)) {
+    1: group_large_belly_dump_coal_load;
+    group_large_belly_dump_standard_load;
+}
+
+switch(FEAT_ROADVEHS, SELF, large_belly_dump_appearance_cargo_front, cargo_type_in_veh) {
+    COAL: group_large_belly_dump_coal_load;
+    IORE: group_large_belly_dump_iore_load;
+    CORE: group_large_belly_dump_core_load;
+    CLAY: group_large_belly_dump_clay_load;
+    AORE: group_large_belly_dump_core_load;
+    SAND: group_large_belly_dump_sand_load;
+    large_belly_dump_load_open_bulk_front;
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y50, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 50, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y170, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 170, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y210, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 210, 0)
+}
+
+spritegroup group_large_belly_dump_coal_load_2 {
+    loaded: [sprites_mining_truck_trailer_large_b_x34_y50, sprites_mining_truck_trailer_large_b_x34_y170, sprites_mining_truck_trailer_large_b_x34_y210];
+    loading: [sprites_mining_truck_trailer_large_b_x34_y50, sprites_mining_truck_trailer_large_b_x34_y170, sprites_mining_truck_trailer_large_b_x34_y210];
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y490, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 490, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y530, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 530, 0)
+}
+
+spritegroup group_large_belly_dump_iore_load_2 {
+    loaded: [sprites_mining_truck_trailer_large_b_x34_y50, sprites_mining_truck_trailer_large_b_x34_y490, sprites_mining_truck_trailer_large_b_x34_y530];
+    loading: [sprites_mining_truck_trailer_large_b_x34_y50, sprites_mining_truck_trailer_large_b_x34_y490, sprites_mining_truck_trailer_large_b_x34_y530];
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y330, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 330, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y370, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 370, 0)
+}
+
+spritegroup group_large_belly_dump_core_load_2 {
+    loaded: [sprites_mining_truck_trailer_large_b_x34_y50, sprites_mining_truck_trailer_large_b_x34_y330, sprites_mining_truck_trailer_large_b_x34_y370];
+    loading: [sprites_mining_truck_trailer_large_b_x34_y50, sprites_mining_truck_trailer_large_b_x34_y330, sprites_mining_truck_trailer_large_b_x34_y370];
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y410, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 410, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y450, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 450, 0)
+}
+
+spritegroup group_large_belly_dump_clay_load_2 {
+    loaded: [sprites_mining_truck_trailer_large_b_x34_y50, sprites_mining_truck_trailer_large_b_x34_y410, sprites_mining_truck_trailer_large_b_x34_y450];
+    loading: [sprites_mining_truck_trailer_large_b_x34_y50, sprites_mining_truck_trailer_large_b_x34_y410, sprites_mining_truck_trailer_large_b_x34_y450];
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y250, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 250, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y290, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 290, 0)
+}
+
+spritegroup group_large_belly_dump_sand_load_2 {
+    loaded: [sprites_mining_truck_trailer_large_b_x34_y50, sprites_mining_truck_trailer_large_b_x34_y250, sprites_mining_truck_trailer_large_b_x34_y290];
+    loading: [sprites_mining_truck_trailer_large_b_x34_y50, sprites_mining_truck_trailer_large_b_x34_y250, sprites_mining_truck_trailer_large_b_x34_y290];
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y90, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 90, 0)
+}
+
+spriteset(sprites_mining_truck_trailer_large_b_x34_y130, "sprites/graphics/mining_truck_trailer_large_B.png") {
+    layout_8_views_36px_16(34, 130, 0)
+}
+
+spritegroup group_large_belly_dump_standard_load_2 {
+    loaded: [sprites_mining_truck_trailer_large_b_x34_y50, sprites_mining_truck_trailer_large_b_x34_y90, sprites_mining_truck_trailer_large_b_x34_y130];
+    loading: [sprites_mining_truck_trailer_large_b_x34_y50, sprites_mining_truck_trailer_large_b_x34_y90, sprites_mining_truck_trailer_large_b_x34_y130];
+}
+
+switch(FEAT_ROADVEHS, SELF, large_belly_dump_load_open_bulk_standard, hasbit(cargo_classes, CC_OPEN_BULK)) {
+    1: group_large_belly_dump_coal_load_2;
+    group_large_belly_dump_standard_load_2;
+}
+
+switch(FEAT_ROADVEHS, SELF, large_belly_dump_appearance_cargo_standard, cargo_type_in_veh) {
+    COAL: group_large_belly_dump_coal_load_2;
+    IORE: group_large_belly_dump_iore_load_2;
+    CORE: group_large_belly_dump_core_load_2;
+    CLAY: group_large_belly_dump_clay_load_2;
+    AORE: group_large_belly_dump_core_load_2;
+    SAND: group_large_belly_dump_sand_load_2;
+    large_belly_dump_load_open_bulk_standard;
+}
+
+switch(FEAT_ROADVEHS, SELF, large_belly_dump_consist_graphics, position_in_consist) {
+    1: return large_belly_dump_appearance_cargo_front;
+    large_belly_dump_appearance_cargo_standard;
+}
+
+item(FEAT_ROADVEHS, large_belly_dump, 97) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 120;
+        refittable_cargo_classes: TIPPER_CLASSES;
+        non_refittable_cargo_classes: TIPPER_EXCLUDED;
+        cargo_allow_refit: [GRAI, MAIZ, WHEA];
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        default: large_belly_dump_consist_graphics;
+    }
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y50, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 50, 0)
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y170, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 170, 0)
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y210, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 210, 0)
+}
+
+spritegroup group_tractor_trailer_coal_load {
+    loaded: [sprites_medium_trailer_tandem_x34_y50, sprites_medium_trailer_tandem_x34_y170, sprites_medium_trailer_tandem_x34_y210];
+    loading: [sprites_medium_trailer_tandem_x34_y50, sprites_medium_trailer_tandem_x34_y170, sprites_medium_trailer_tandem_x34_y210];
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y10, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 10, 0)
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y730, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 730, ANIM)
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y690, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 690, 0)
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y810, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 810, ANIM)
+}
+
+spritegroup group_tractor_trailer_lvst_load {
+    loaded: [sprites_medium_trailer_tandem_x34_y730, sprites_medium_trailer_tandem_x34_y690, sprites_medium_trailer_tandem_x34_y810];
+    loading: [sprites_medium_trailer_tandem_x34_y730, sprites_medium_trailer_tandem_x34_y690, sprites_medium_trailer_tandem_x34_y810];
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y250, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 250, 0)
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y290, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 290, 0)
+}
+
+spritegroup group_tractor_trailer_grai_load {
+    loaded: [sprites_medium_trailer_tandem_x34_y50, sprites_medium_trailer_tandem_x34_y250, sprites_medium_trailer_tandem_x34_y290];
+    loading: [sprites_medium_trailer_tandem_x34_y50, sprites_medium_trailer_tandem_x34_y250, sprites_medium_trailer_tandem_x34_y290];
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y610, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 610, 0)
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y650, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 650, 0)
+}
+
+spritegroup group_tractor_trailer_wood_load {
+    loaded: [sprites_medium_trailer_tandem_x34_y610, sprites_medium_trailer_tandem_x34_y650, sprites_medium_trailer_tandem_x34_y690];
+    loading: [sprites_medium_trailer_tandem_x34_y610, sprites_medium_trailer_tandem_x34_y650, sprites_medium_trailer_tandem_x34_y690];
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y490, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 490, 0)
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y530, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 530, 0)
+}
+
+spritegroup group_tractor_trailer_iore_load {
+    loaded: [sprites_medium_trailer_tandem_x34_y50, sprites_medium_trailer_tandem_x34_y490, sprites_medium_trailer_tandem_x34_y530];
+    loading: [sprites_medium_trailer_tandem_x34_y50, sprites_medium_trailer_tandem_x34_y490, sprites_medium_trailer_tandem_x34_y530];
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y970, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 970, 0)
+}
+
+spritegroup group_tractor_trailer_stel_load {
+    loaded: [sprites_medium_trailer_tandem_x34_y730, sprites_medium_trailer_tandem_x34_y970, sprites_medium_trailer_tandem_x34_y970];
+    loading: [sprites_medium_trailer_tandem_x34_y730, sprites_medium_trailer_tandem_x34_y970, sprites_medium_trailer_tandem_x34_y970];
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y1130, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 1130, 0)
+}
+
+spritegroup group_tractor_trailer_papr_load {
+    loaded: [sprites_medium_trailer_tandem_x34_y730, sprites_medium_trailer_tandem_x34_y1130, sprites_medium_trailer_tandem_x34_y1130];
+    loading: [sprites_medium_trailer_tandem_x34_y730, sprites_medium_trailer_tandem_x34_y1130, sprites_medium_trailer_tandem_x34_y1130];
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y410, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 410, 0)
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y450, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 450, 0)
+}
+
+spritegroup group_tractor_trailer_core_load {
+    loaded: [sprites_medium_trailer_tandem_x34_y50, sprites_medium_trailer_tandem_x34_y410, sprites_medium_trailer_tandem_x34_y450];
+    loading: [sprites_medium_trailer_tandem_x34_y50, sprites_medium_trailer_tandem_x34_y410, sprites_medium_trailer_tandem_x34_y450];
+}
+
+spriteset(sprites_medium_trailer_tandem_x34_y570, "sprites/graphics/medium_trailer_tandem.png") {
+    layout_8_views_36px_17(34, 570, 0)
+}
+
+item(FEAT_ROADVEHS, tractor_trailer, 88) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 19;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: GRAI;
+        refit_cost: 0;
+        length: 4;
+    }
+    graphics {
+        COAL: group_tractor_trailer_coal_load;
+        OIL_: sprites_medium_trailer_tandem_x34_y10;
+        LVST: group_tractor_trailer_lvst_load;
+        GRAI: group_tractor_trailer_grai_load;
+        WOOD: group_tractor_trailer_wood_load;
+        IORE: group_tractor_trailer_iore_load;
+        STEL: group_tractor_trailer_stel_load;
+        PAPR: group_tractor_trailer_papr_load;
+        CORE: group_tractor_trailer_core_load;
+        WATR: sprites_medium_trailer_tandem_x34_y10;
+        RUBR: sprites_medium_trailer_tandem_x34_y10;
+        CERE: group_tractor_trailer_grai_load;
+        SAND: group_tractor_trailer_grai_load;
+        WHEA: group_tractor_trailer_grai_load;
+        MAIZ: group_tractor_trailer_grai_load;
+        TWOD: group_tractor_trailer_wood_load;
+        default: sprites_medium_trailer_tandem_x34_y570;
+    }
+}
+
+spriteset(sprites_foundry_transporters_x34_y250, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 250, 0)
+}
+
+spriteset(sprites_foundry_transporters_x34_y290, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 290, 0)
+}
+
+spriteset(sprites_foundry_transporters_x34_y330, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 330, 0)
+}
+
+spritegroup group_kander_steel_trailer_scrp_load {
+    loaded: [sprites_foundry_transporters_x34_y250, sprites_foundry_transporters_x34_y290, sprites_foundry_transporters_x34_y330];
+    loading: [sprites_foundry_transporters_x34_y250, sprites_foundry_transporters_x34_y290, sprites_foundry_transporters_x34_y330];
+}
+
+spriteset(sprites_foundry_transporters_x34_y50, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_19(34, 50, 0)
+}
+
+spriteset(sprites_foundry_transporters_x34_y90, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 90, 0)
+}
+
+spriteset(sprites_foundry_transporters_x34_y130, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 130, 0)
+}
+
+spriteset(sprites_foundry_transporters_x34_y210, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 210, 0)
+}
+
+spriteset(sprites_foundry_transporters_x34_y170, "sprites/graphics/foundry_transporters.png") {
+    layout_8_views_36px_18(34, 170, 0)
+}
+
+spritegroup group_kander_steel_trailer_body_load {
+    loaded: [sprites_foundry_transporters_x34_y50, sprites_foundry_transporters_x34_y90, sprites_foundry_transporters_x34_y130, sprites_foundry_transporters_x34_y210];
+    loading: [sprites_foundry_transporters_x34_y50, sprites_foundry_transporters_x34_y90, sprites_foundry_transporters_x34_y130, sprites_foundry_transporters_x34_y170];
+}
+
+item(FEAT_ROADVEHS, kander_steel_trailer, 108) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        misc_flags: bitmask(VEHICLE_FLAG_2CC);
+        loading_speed: 48;
+        cargo_capacity: 95;
+        refittable_cargo_classes: STEEL_CLASSES;
+        non_refittable_cargo_classes: STEEL_EXCLUDED;
+        cargo_allow_refit: [STEL, ALUM, SCRP];
+        default_cargo_type: STEL;
+        refit_cost: 0;
+    }
+    graphics {
+        SCRP: group_kander_steel_trailer_scrp_load;
+        default: group_kander_steel_trailer_body_load;
+    }
+}

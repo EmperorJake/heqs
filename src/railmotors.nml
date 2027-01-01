@@ -1,0 +1,119 @@
+spriteset(sprites_industrial_tram_locomotives_x256_y240, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 240, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y240, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_12(0, 240, 0)
+}
+
+item(FEAT_ROADVEHS, yonkers_railmotor_steam, 211) {
+    property {
+        name: string(STR_YONKERS_RAILMOTOR_STEAM);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1875, 3, 1);
+        reliability_decay: 32;
+        vehicle_life: 25;
+        model_life: VEHICLE_NEVER_EXPIRES;
+        cost_factor: 15;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 15;
+        speed: 64 nfo;
+        power: 30 hp;
+        weight: 7.0 ton;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        visual_effect: 0x18;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 4;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        purchase: sprites_industrial_tram_locomotives_x256_y240;
+        default: sprites_industrial_tram_locomotives_x0_y240;
+    }
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y280, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 280, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y280, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_13(0, 280, 0)
+}
+
+item(FEAT_ROADVEHS, winterthur_railmotor_electric, 212) {
+    property {
+        name: string(STR_WINTERTHUR_RAILMOTOR_ELECTRIC);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1912, 3, 1);
+        reliability_decay: 32;
+        vehicle_life: 35;
+        model_life: VEHICLE_NEVER_EXPIRES;
+        cost_factor: 18;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 13;
+        speed: 72 nfo;
+        power: 60 hp;
+        weight: 6.0 ton;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x38;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 4;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        purchase: sprites_industrial_tram_locomotives_x256_y280;
+        default: sprites_industrial_tram_locomotives_x0_y280;
+    }
+}
+
+spriteset(sprites_industrial_tram_locomotives_x256_y320, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_4_views_36px_2(256, 320, 0)
+}
+
+spriteset(sprites_industrial_tram_locomotives_x0_y320, "sprites/graphics/industrial_tram_locomotives.png") {
+    layout_8_views_28px_14(0, 320, 0)
+}
+
+item(FEAT_ROADVEHS, port_jack_railmotor_electric, 213) {
+    property {
+        name: string(STR_PORT_JACK_RAILMOTOR_ELECTRIC);
+        climates_available: trams ? ALL_CLIMATES : NO_CLIMATE;
+        introduction_date: date(1926, 3, 1);
+        reliability_decay: 32;
+        vehicle_life: 45;
+        model_life: VEHICLE_NEVER_EXPIRES;
+        cost_factor: 20;
+        running_cost_base: RUNNING_COST_ROADVEH;
+        running_cost_factor: 14;
+        speed: 96 nfo;
+        power: 100 hp;
+        weight: 6.0 ton;
+        sound_effect: 2;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        visual_effect: 0x38;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC, VEHICLE_FLAG_AUTOREFIT);
+        loading_speed: 5;
+        cargo_capacity: 18;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: DEFAULT_CARGO_FIRST_REFITTABLE;
+        refit_cost: 0;
+    }
+    graphics {
+        purchase: sprites_industrial_tram_locomotives_x256_y320;
+        default: sprites_industrial_tram_locomotives_x0_y320;
+    }
+}

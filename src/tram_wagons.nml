@@ -1,0 +1,957 @@
+// A spacer occupies one eighth of a tile and takes no cargo. Close-coupled
+// parts carry a full load within that same space. The express rear cab uses
+// the original mail-based capacity units, as does its matching motor car.
+spriteset(sprites_industrial_tram_wagons_1_x0_y0, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_1px(0, 0, 0)
+}
+
+item(FEAT_ROADVEHS, industrial_tram_wagon_spacer, 104) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: COAL;
+        refit_cost: 0;
+        length: 1;
+    }
+    graphics {
+        default: sprites_industrial_tram_wagons_1_x0_y0;
+    }
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y120, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 120, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y140, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 140, 0)
+}
+
+spritegroup group_industrial_tram_wagon_close_coupled_coal_load {
+    loaded: [sprites_industrial_tram_wagons_1_x0_y120, sprites_industrial_tram_wagons_1_x0_y140];
+    loading: [sprites_industrial_tram_wagons_1_x0_y120, sprites_industrial_tram_wagons_1_x0_y140];
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y40, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 40, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y20, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 20, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y240, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 240, 0)
+}
+
+spritegroup group_industrial_tram_wagon_close_coupled_grai_load {
+    loaded: [sprites_industrial_tram_wagons_1_x0_y120, sprites_industrial_tram_wagons_1_x0_y240];
+    loading: [sprites_industrial_tram_wagons_1_x0_y120, sprites_industrial_tram_wagons_1_x0_y240];
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y60, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 60, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y80, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 80, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y100, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 100, 0)
+}
+
+spritegroup group_industrial_tram_wagon_close_coupled_wood_load {
+    loaded: [sprites_industrial_tram_wagons_1_x0_y60, sprites_industrial_tram_wagons_1_x0_y80, sprites_industrial_tram_wagons_1_x0_y100];
+    loading: [sprites_industrial_tram_wagons_1_x0_y60, sprites_industrial_tram_wagons_1_x0_y80, sprites_industrial_tram_wagons_1_x0_y100];
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y160, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 160, 0)
+}
+
+spritegroup group_industrial_tram_wagon_close_coupled_iore_load {
+    loaded: [sprites_industrial_tram_wagons_1_x0_y120, sprites_industrial_tram_wagons_1_x0_y160];
+    loading: [sprites_industrial_tram_wagons_1_x0_y120, sprites_industrial_tram_wagons_1_x0_y160];
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y260, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 260, 0)
+}
+
+spritegroup group_industrial_tram_wagon_close_coupled_stel_load {
+    loaded: [sprites_industrial_tram_wagons_1_x0_y60, sprites_industrial_tram_wagons_1_x0_y260];
+    loading: [sprites_industrial_tram_wagons_1_x0_y60, sprites_industrial_tram_wagons_1_x0_y260];
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y280, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 280, 0)
+}
+
+spritegroup group_industrial_tram_wagon_close_coupled_papr_load {
+    loaded: [sprites_industrial_tram_wagons_1_x0_y60, sprites_industrial_tram_wagons_1_x0_y280];
+    loading: [sprites_industrial_tram_wagons_1_x0_y60, sprites_industrial_tram_wagons_1_x0_y280];
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y220, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 220, 0)
+}
+
+spritegroup group_industrial_tram_wagon_close_coupled_core_load {
+    loaded: [sprites_industrial_tram_wagons_1_x0_y120, sprites_industrial_tram_wagons_1_x0_y220];
+    loading: [sprites_industrial_tram_wagons_1_x0_y120, sprites_industrial_tram_wagons_1_x0_y220];
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y180, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 180, 0)
+}
+
+spritegroup group_industrial_tram_wagon_close_coupled_21_to_22_load {
+    loaded: [sprites_industrial_tram_wagons_1_x0_y120, sprites_industrial_tram_wagons_1_x0_y180];
+    loading: [sprites_industrial_tram_wagons_1_x0_y120, sprites_industrial_tram_wagons_1_x0_y180];
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y200, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 200, 0)
+}
+
+spritegroup group_industrial_tram_wagon_close_coupled_grvl_load {
+    loaded: [sprites_industrial_tram_wagons_1_x0_y120, sprites_industrial_tram_wagons_1_x0_y200];
+    loading: [sprites_industrial_tram_wagons_1_x0_y120, sprites_industrial_tram_wagons_1_x0_y200];
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y300, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 300, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y320, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 320, 0)
+}
+
+spritegroup group_industrial_tram_wagon_close_coupled_wdpr_load {
+    loaded: [sprites_industrial_tram_wagons_1_x0_y60, sprites_industrial_tram_wagons_1_x0_y300, sprites_industrial_tram_wagons_1_x0_y320];
+    loading: [sprites_industrial_tram_wagons_1_x0_y60, sprites_industrial_tram_wagons_1_x0_y300, sprites_industrial_tram_wagons_1_x0_y320];
+}
+
+spriteset(sprites_industrial_tram_wagons_1_x0_y0_2, "sprites/graphics/industrial_tram_wagons_1.png") {
+    layout_8_views_28px(0, 0, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, industrial_tram_wagon_close_coupled_load_piece_goods_body, hasbit(cargo_classes, CC_PIECE_GOODS)) {
+    1: group_industrial_tram_wagon_close_coupled_stel_load;
+    sprites_industrial_tram_wagons_1_x0_y0_2;
+}
+
+switch(FEAT_ROADVEHS, SELF, industrial_tram_wagon_close_coupled_load_covered_bulk_body, hasbit(cargo_classes, CC_COVERED_BULK)) {
+    1: group_industrial_tram_wagon_close_coupled_grai_load;
+    industrial_tram_wagon_close_coupled_load_piece_goods_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, industrial_tram_wagon_close_coupled_load_open_bulk_body, hasbit(cargo_classes, CC_OPEN_BULK)) {
+    1: group_industrial_tram_wagon_close_coupled_coal_load;
+    industrial_tram_wagon_close_coupled_load_covered_bulk_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, industrial_tram_wagon_close_coupled_load_flatbed_body, hasbit(cargo_classes, CC_FLATBED)) {
+    1: group_industrial_tram_wagon_close_coupled_wood_load;
+    industrial_tram_wagon_close_coupled_load_open_bulk_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, industrial_tram_wagon_close_coupled_load_liquid_body, hasbit(cargo_classes, CC_LIQUID)) {
+    1: sprites_industrial_tram_wagons_1_x0_y40;
+    industrial_tram_wagon_close_coupled_load_flatbed_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, industrial_tram_wagon_close_coupled_appearance_cargo, cargo_type_in_veh) {
+    COAL: group_industrial_tram_wagon_close_coupled_coal_load;
+    OIL_: sprites_industrial_tram_wagons_1_x0_y40;
+    LVST: sprites_industrial_tram_wagons_1_x0_y20;
+    GRAI: group_industrial_tram_wagon_close_coupled_grai_load;
+    WOOD: group_industrial_tram_wagon_close_coupled_wood_load;
+    IORE: group_industrial_tram_wagon_close_coupled_iore_load;
+    STEL: group_industrial_tram_wagon_close_coupled_stel_load;
+    PAPR: group_industrial_tram_wagon_close_coupled_papr_load;
+    CORE: group_industrial_tram_wagon_close_coupled_core_load;
+    WATR: sprites_industrial_tram_wagons_1_x0_y40;
+    MILK: sprites_industrial_tram_wagons_1_x0_y40;
+    PETR: sprites_industrial_tram_wagons_1_x0_y40;
+    RFPR: sprites_industrial_tram_wagons_1_x0_y40;
+    SCRP: group_industrial_tram_wagon_close_coupled_21_to_22_load;
+    CLAY: group_industrial_tram_wagon_close_coupled_21_to_22_load;
+    CERE: group_industrial_tram_wagon_close_coupled_grai_load;
+    AORE: group_industrial_tram_wagon_close_coupled_core_load;
+    SAND: group_industrial_tram_wagon_close_coupled_grai_load;
+    GRVL: group_industrial_tram_wagon_close_coupled_grvl_load;
+    WHEA: group_industrial_tram_wagon_close_coupled_grai_load;
+    MAIZ: group_industrial_tram_wagon_close_coupled_grai_load;
+    TWOD: group_industrial_tram_wagon_close_coupled_wood_load;
+    LIME: group_industrial_tram_wagon_close_coupled_grvl_load;
+    WDPR: group_industrial_tram_wagon_close_coupled_wdpr_load;
+    industrial_tram_wagon_close_coupled_load_liquid_body;
+}
+
+item(FEAT_ROADVEHS, industrial_tram_wagon_close_coupled, 124) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 5;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: COAL;
+        refit_cost: 0;
+        length: 1;
+    }
+    graphics {
+        default: industrial_tram_wagon_close_coupled_appearance_cargo;
+    }
+}
+
+item(FEAT_ROADVEHS, industrial_tram_wagon_standard, 125) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 5;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: COAL;
+        refit_cost: 0;
+        length: 3;
+    }
+    graphics {
+        default: industrial_tram_wagon_close_coupled_appearance_cargo;
+    }
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y0, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_1px(0, 0, 0)
+}
+
+item(FEAT_ROADVEHS, heavy_tram_wagon_spacer, 105) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: COAL;
+        refit_cost: 0;
+        length: 1;
+    }
+    graphics {
+        default: sprites_industrial_tram_wagons_2_x0_y0;
+    }
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y120, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 120, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y140, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 140, 0)
+}
+
+spritegroup group_heavy_tram_wagon_close_coupled_coal_load {
+    loaded: [sprites_industrial_tram_wagons_2_x0_y120, sprites_industrial_tram_wagons_2_x0_y140];
+    loading: [sprites_industrial_tram_wagons_2_x0_y120, sprites_industrial_tram_wagons_2_x0_y140];
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y40, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 40, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y20, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 20, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y240, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 240, 0)
+}
+
+spritegroup group_heavy_tram_wagon_close_coupled_grai_load {
+    loaded: [sprites_industrial_tram_wagons_2_x0_y120, sprites_industrial_tram_wagons_2_x0_y240];
+    loading: [sprites_industrial_tram_wagons_2_x0_y120, sprites_industrial_tram_wagons_2_x0_y240];
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y60, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 60, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y80, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 80, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y100, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 100, 0)
+}
+
+spritegroup group_heavy_tram_wagon_close_coupled_wood_load {
+    loaded: [sprites_industrial_tram_wagons_2_x0_y60, sprites_industrial_tram_wagons_2_x0_y80, sprites_industrial_tram_wagons_2_x0_y100];
+    loading: [sprites_industrial_tram_wagons_2_x0_y60, sprites_industrial_tram_wagons_2_x0_y80, sprites_industrial_tram_wagons_2_x0_y100];
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y160, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 160, 0)
+}
+
+spritegroup group_heavy_tram_wagon_close_coupled_iore_load {
+    loaded: [sprites_industrial_tram_wagons_2_x0_y120, sprites_industrial_tram_wagons_2_x0_y160];
+    loading: [sprites_industrial_tram_wagons_2_x0_y120, sprites_industrial_tram_wagons_2_x0_y160];
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y260, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 260, 0)
+}
+
+spritegroup group_heavy_tram_wagon_close_coupled_stel_load {
+    loaded: [sprites_industrial_tram_wagons_2_x0_y60, sprites_industrial_tram_wagons_2_x0_y260];
+    loading: [sprites_industrial_tram_wagons_2_x0_y60, sprites_industrial_tram_wagons_2_x0_y260];
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y280, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 280, 0)
+}
+
+spritegroup group_heavy_tram_wagon_close_coupled_papr_load {
+    loaded: [sprites_industrial_tram_wagons_2_x0_y60, sprites_industrial_tram_wagons_2_x0_y280];
+    loading: [sprites_industrial_tram_wagons_2_x0_y60, sprites_industrial_tram_wagons_2_x0_y280];
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y220, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 220, 0)
+}
+
+spritegroup group_heavy_tram_wagon_close_coupled_core_load {
+    loaded: [sprites_industrial_tram_wagons_2_x0_y120, sprites_industrial_tram_wagons_2_x0_y220];
+    loading: [sprites_industrial_tram_wagons_2_x0_y120, sprites_industrial_tram_wagons_2_x0_y220];
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y180, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 180, 0)
+}
+
+spritegroup group_heavy_tram_wagon_close_coupled_21_to_22_load {
+    loaded: [sprites_industrial_tram_wagons_2_x0_y120, sprites_industrial_tram_wagons_2_x0_y180];
+    loading: [sprites_industrial_tram_wagons_2_x0_y120, sprites_industrial_tram_wagons_2_x0_y180];
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y200, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 200, 0)
+}
+
+spritegroup group_heavy_tram_wagon_close_coupled_grvl_load {
+    loaded: [sprites_industrial_tram_wagons_2_x0_y120, sprites_industrial_tram_wagons_2_x0_y200];
+    loading: [sprites_industrial_tram_wagons_2_x0_y120, sprites_industrial_tram_wagons_2_x0_y200];
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y300, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 300, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y320, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 320, 0)
+}
+
+spritegroup group_heavy_tram_wagon_close_coupled_wdpr_load {
+    loaded: [sprites_industrial_tram_wagons_2_x0_y60, sprites_industrial_tram_wagons_2_x0_y300, sprites_industrial_tram_wagons_2_x0_y320];
+    loading: [sprites_industrial_tram_wagons_2_x0_y60, sprites_industrial_tram_wagons_2_x0_y300, sprites_industrial_tram_wagons_2_x0_y320];
+}
+
+spriteset(sprites_industrial_tram_wagons_2_x0_y0_2, "sprites/graphics/industrial_tram_wagons_2.png") {
+    layout_8_views_28px(0, 0, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, heavy_tram_wagon_close_coupled_load_piece_goods_body, hasbit(cargo_classes, CC_PIECE_GOODS)) {
+    1: group_heavy_tram_wagon_close_coupled_stel_load;
+    sprites_industrial_tram_wagons_2_x0_y0_2;
+}
+
+switch(FEAT_ROADVEHS, SELF, heavy_tram_wagon_close_coupled_load_covered_bulk_body, hasbit(cargo_classes, CC_COVERED_BULK)) {
+    1: group_heavy_tram_wagon_close_coupled_grai_load;
+    heavy_tram_wagon_close_coupled_load_piece_goods_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, heavy_tram_wagon_close_coupled_load_open_bulk_body, hasbit(cargo_classes, CC_OPEN_BULK)) {
+    1: group_heavy_tram_wagon_close_coupled_coal_load;
+    heavy_tram_wagon_close_coupled_load_covered_bulk_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, heavy_tram_wagon_close_coupled_load_flatbed_body, hasbit(cargo_classes, CC_FLATBED)) {
+    1: group_heavy_tram_wagon_close_coupled_wood_load;
+    heavy_tram_wagon_close_coupled_load_open_bulk_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, heavy_tram_wagon_close_coupled_load_liquid_body, hasbit(cargo_classes, CC_LIQUID)) {
+    1: sprites_industrial_tram_wagons_2_x0_y40;
+    heavy_tram_wagon_close_coupled_load_flatbed_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, heavy_tram_wagon_close_coupled_appearance_cargo, cargo_type_in_veh) {
+    COAL: group_heavy_tram_wagon_close_coupled_coal_load;
+    OIL_: sprites_industrial_tram_wagons_2_x0_y40;
+    LVST: sprites_industrial_tram_wagons_2_x0_y20;
+    GRAI: group_heavy_tram_wagon_close_coupled_grai_load;
+    WOOD: group_heavy_tram_wagon_close_coupled_wood_load;
+    IORE: group_heavy_tram_wagon_close_coupled_iore_load;
+    STEL: group_heavy_tram_wagon_close_coupled_stel_load;
+    PAPR: group_heavy_tram_wagon_close_coupled_papr_load;
+    CORE: group_heavy_tram_wagon_close_coupled_core_load;
+    WATR: sprites_industrial_tram_wagons_2_x0_y40;
+    MILK: sprites_industrial_tram_wagons_2_x0_y40;
+    PETR: sprites_industrial_tram_wagons_2_x0_y40;
+    RFPR: sprites_industrial_tram_wagons_2_x0_y40;
+    SCRP: group_heavy_tram_wagon_close_coupled_21_to_22_load;
+    CLAY: group_heavy_tram_wagon_close_coupled_21_to_22_load;
+    CERE: group_heavy_tram_wagon_close_coupled_grai_load;
+    AORE: group_heavy_tram_wagon_close_coupled_core_load;
+    SAND: group_heavy_tram_wagon_close_coupled_grai_load;
+    GRVL: group_heavy_tram_wagon_close_coupled_grvl_load;
+    WHEA: group_heavy_tram_wagon_close_coupled_grai_load;
+    MAIZ: group_heavy_tram_wagon_close_coupled_grai_load;
+    TWOD: group_heavy_tram_wagon_close_coupled_wood_load;
+    LIME: group_heavy_tram_wagon_close_coupled_grvl_load;
+    WDPR: group_heavy_tram_wagon_close_coupled_wdpr_load;
+    heavy_tram_wagon_close_coupled_load_liquid_body;
+}
+
+item(FEAT_ROADVEHS, heavy_tram_wagon_close_coupled, 126) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 15;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: COAL;
+        refit_cost: 0;
+        length: 1;
+    }
+    graphics {
+        default: heavy_tram_wagon_close_coupled_appearance_cargo;
+    }
+}
+
+item(FEAT_ROADVEHS, heavy_tram_wagon_standard, 127) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 15;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: COAL;
+        refit_cost: 0;
+        length: 4;
+    }
+    graphics {
+        default: heavy_tram_wagon_close_coupled_appearance_cargo;
+    }
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y0, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_1px(0, 0, 0)
+}
+
+item(FEAT_ROADVEHS, large_tram_wagon_spacer, 106) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 0;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: COAL;
+        refit_cost: 0;
+        length: 1;
+    }
+    graphics {
+        default: sprites_industrial_tram_wagons_3_x0_y0;
+    }
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y120, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 120, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y140, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 140, 0)
+}
+
+spritegroup group_large_tram_wagon_standard_coal_load {
+    loaded: [sprites_industrial_tram_wagons_3_x0_y120, sprites_industrial_tram_wagons_3_x0_y140];
+    loading: [sprites_industrial_tram_wagons_3_x0_y120, sprites_industrial_tram_wagons_3_x0_y140];
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y40, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 40, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y20, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 20, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y240, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 240, 0)
+}
+
+spritegroup group_large_tram_wagon_standard_grai_load {
+    loaded: [sprites_industrial_tram_wagons_3_x0_y120, sprites_industrial_tram_wagons_3_x0_y240];
+    loading: [sprites_industrial_tram_wagons_3_x0_y120, sprites_industrial_tram_wagons_3_x0_y240];
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y60, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 60, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y80, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 80, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y100, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 100, 0)
+}
+
+spritegroup group_large_tram_wagon_standard_wood_load {
+    loaded: [sprites_industrial_tram_wagons_3_x0_y60, sprites_industrial_tram_wagons_3_x0_y80, sprites_industrial_tram_wagons_3_x0_y100];
+    loading: [sprites_industrial_tram_wagons_3_x0_y60, sprites_industrial_tram_wagons_3_x0_y80, sprites_industrial_tram_wagons_3_x0_y100];
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y160, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 160, 0)
+}
+
+spritegroup group_large_tram_wagon_standard_iore_load {
+    loaded: [sprites_industrial_tram_wagons_3_x0_y120, sprites_industrial_tram_wagons_3_x0_y160];
+    loading: [sprites_industrial_tram_wagons_3_x0_y120, sprites_industrial_tram_wagons_3_x0_y160];
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y260, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 260, 0)
+}
+
+spritegroup group_large_tram_wagon_standard_stel_load {
+    loaded: [sprites_industrial_tram_wagons_3_x0_y60, sprites_industrial_tram_wagons_3_x0_y260];
+    loading: [sprites_industrial_tram_wagons_3_x0_y60, sprites_industrial_tram_wagons_3_x0_y260];
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y280, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 280, 0)
+}
+
+spritegroup group_large_tram_wagon_standard_papr_load {
+    loaded: [sprites_industrial_tram_wagons_3_x0_y60, sprites_industrial_tram_wagons_3_x0_y280];
+    loading: [sprites_industrial_tram_wagons_3_x0_y60, sprites_industrial_tram_wagons_3_x0_y280];
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y220, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 220, 0)
+}
+
+spritegroup group_large_tram_wagon_standard_core_load {
+    loaded: [sprites_industrial_tram_wagons_3_x0_y120, sprites_industrial_tram_wagons_3_x0_y220];
+    loading: [sprites_industrial_tram_wagons_3_x0_y120, sprites_industrial_tram_wagons_3_x0_y220];
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y180, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 180, 0)
+}
+
+spritegroup group_large_tram_wagon_standard_21_to_22_load {
+    loaded: [sprites_industrial_tram_wagons_3_x0_y120, sprites_industrial_tram_wagons_3_x0_y180];
+    loading: [sprites_industrial_tram_wagons_3_x0_y120, sprites_industrial_tram_wagons_3_x0_y180];
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y200, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 200, 0)
+}
+
+spritegroup group_large_tram_wagon_standard_grvl_load {
+    loaded: [sprites_industrial_tram_wagons_3_x0_y120, sprites_industrial_tram_wagons_3_x0_y200];
+    loading: [sprites_industrial_tram_wagons_3_x0_y120, sprites_industrial_tram_wagons_3_x0_y200];
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y300, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 300, 0)
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y320, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 320, 0)
+}
+
+spritegroup group_large_tram_wagon_standard_wdpr_load {
+    loaded: [sprites_industrial_tram_wagons_3_x0_y60, sprites_industrial_tram_wagons_3_x0_y300, sprites_industrial_tram_wagons_3_x0_y320];
+    loading: [sprites_industrial_tram_wagons_3_x0_y60, sprites_industrial_tram_wagons_3_x0_y300, sprites_industrial_tram_wagons_3_x0_y320];
+}
+
+spriteset(sprites_industrial_tram_wagons_3_x0_y0_2, "sprites/graphics/industrial_tram_wagons_3.png") {
+    layout_8_views_28px(0, 0, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, large_tram_wagon_standard_load_piece_goods_body, hasbit(cargo_classes, CC_PIECE_GOODS)) {
+    1: group_large_tram_wagon_standard_stel_load;
+    sprites_industrial_tram_wagons_3_x0_y0_2;
+}
+
+switch(FEAT_ROADVEHS, SELF, large_tram_wagon_standard_load_covered_bulk_body, hasbit(cargo_classes, CC_COVERED_BULK)) {
+    1: group_large_tram_wagon_standard_grai_load;
+    large_tram_wagon_standard_load_piece_goods_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, large_tram_wagon_standard_load_open_bulk_body, hasbit(cargo_classes, CC_OPEN_BULK)) {
+    1: group_large_tram_wagon_standard_coal_load;
+    large_tram_wagon_standard_load_covered_bulk_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, large_tram_wagon_standard_load_flatbed_body, hasbit(cargo_classes, CC_FLATBED)) {
+    1: group_large_tram_wagon_standard_wood_load;
+    large_tram_wagon_standard_load_open_bulk_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, large_tram_wagon_standard_load_liquid_body, hasbit(cargo_classes, CC_LIQUID)) {
+    1: sprites_industrial_tram_wagons_3_x0_y40;
+    large_tram_wagon_standard_load_flatbed_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, large_tram_wagon_standard_appearance_cargo, cargo_type_in_veh) {
+    COAL: group_large_tram_wagon_standard_coal_load;
+    OIL_: sprites_industrial_tram_wagons_3_x0_y40;
+    LVST: sprites_industrial_tram_wagons_3_x0_y20;
+    GRAI: group_large_tram_wagon_standard_grai_load;
+    WOOD: group_large_tram_wagon_standard_wood_load;
+    IORE: group_large_tram_wagon_standard_iore_load;
+    STEL: group_large_tram_wagon_standard_stel_load;
+    PAPR: group_large_tram_wagon_standard_papr_load;
+    CORE: group_large_tram_wagon_standard_core_load;
+    WATR: sprites_industrial_tram_wagons_3_x0_y40;
+    MILK: sprites_industrial_tram_wagons_3_x0_y40;
+    PETR: sprites_industrial_tram_wagons_3_x0_y40;
+    RFPR: sprites_industrial_tram_wagons_3_x0_y40;
+    SCRP: group_large_tram_wagon_standard_21_to_22_load;
+    CLAY: group_large_tram_wagon_standard_21_to_22_load;
+    CERE: group_large_tram_wagon_standard_grai_load;
+    AORE: group_large_tram_wagon_standard_core_load;
+    SAND: group_large_tram_wagon_standard_grai_load;
+    GRVL: group_large_tram_wagon_standard_grvl_load;
+    WHEA: group_large_tram_wagon_standard_grai_load;
+    MAIZ: group_large_tram_wagon_standard_grai_load;
+    TWOD: group_large_tram_wagon_standard_wood_load;
+    LIME: group_large_tram_wagon_standard_grvl_load;
+    WDPR: group_large_tram_wagon_standard_wdpr_load;
+    large_tram_wagon_standard_load_liquid_body;
+}
+
+item(FEAT_ROADVEHS, large_tram_wagon_standard, 128) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 20;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: COAL;
+        refit_cost: 0;
+        length: 5;
+    }
+    graphics {
+        default: large_tram_wagon_standard_appearance_cargo;
+    }
+}
+
+item(FEAT_ROADVEHS, large_tram_wagon_close_coupled, 129) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: STEAM;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 5;
+        cargo_capacity: 20;
+        refittable_cargo_classes: FREIGHT_CLASSES;
+        non_refittable_cargo_classes: FREIGHT_EXCLUDED;
+        default_cargo_type: COAL;
+        refit_cost: 0;
+        length: 1;
+    }
+    graphics {
+        default: large_tram_wagon_standard_appearance_cargo;
+    }
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y0, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_1px(0, 0, 0)
+}
+
+item(FEAT_ROADVEHS, express_tram_wagon_spacer, 107) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 16;
+        cargo_capacity: 0;
+        refittable_cargo_classes: EXPRESS_CLASSES;
+        non_refittable_cargo_classes: EXPRESS_EXCLUDED;
+        cargo_disallow_refit: [IORE, COAL, CORE, AORE, SCRP, SAND, GRVL];
+        default_cargo_type: MAIL;
+        refit_cost: 0;
+        length: 1;
+    }
+    graphics {
+        default: sprites_express_tram_wagons_1_x0_y0;
+    }
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y120, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 120, 0)
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y140, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 140, 0)
+}
+
+spritegroup group_express_tram_wagon_standard_coal_load {
+    loaded: [sprites_express_tram_wagons_1_x0_y120, sprites_express_tram_wagons_1_x0_y140];
+    loading: [sprites_express_tram_wagons_1_x0_y120, sprites_express_tram_wagons_1_x0_y140];
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y40, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 40, 0)
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y20, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 20, 0)
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y240, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 240, 0)
+}
+
+spritegroup group_express_tram_wagon_standard_grai_load {
+    loaded: [sprites_express_tram_wagons_1_x0_y120, sprites_express_tram_wagons_1_x0_y240];
+    loading: [sprites_express_tram_wagons_1_x0_y120, sprites_express_tram_wagons_1_x0_y240];
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y60, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 60, 0)
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y80, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 80, 0)
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y100, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 100, 0)
+}
+
+spritegroup group_express_tram_wagon_standard_wood_load {
+    loaded: [sprites_express_tram_wagons_1_x0_y60, sprites_express_tram_wagons_1_x0_y80, sprites_express_tram_wagons_1_x0_y100];
+    loading: [sprites_express_tram_wagons_1_x0_y60, sprites_express_tram_wagons_1_x0_y80, sprites_express_tram_wagons_1_x0_y100];
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y160, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 160, 0)
+}
+
+spritegroup group_express_tram_wagon_standard_iore_load {
+    loaded: [sprites_express_tram_wagons_1_x0_y120, sprites_express_tram_wagons_1_x0_y160];
+    loading: [sprites_express_tram_wagons_1_x0_y120, sprites_express_tram_wagons_1_x0_y160];
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y260, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 260, 0)
+}
+
+spritegroup group_express_tram_wagon_standard_stel_load {
+    loaded: [sprites_express_tram_wagons_1_x0_y60, sprites_express_tram_wagons_1_x0_y260];
+    loading: [sprites_express_tram_wagons_1_x0_y60, sprites_express_tram_wagons_1_x0_y260];
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y280, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 280, 0)
+}
+
+spritegroup group_express_tram_wagon_standard_papr_load {
+    loaded: [sprites_express_tram_wagons_1_x0_y60, sprites_express_tram_wagons_1_x0_y280];
+    loading: [sprites_express_tram_wagons_1_x0_y60, sprites_express_tram_wagons_1_x0_y280];
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y220, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 220, 0)
+}
+
+spritegroup group_express_tram_wagon_standard_core_load {
+    loaded: [sprites_express_tram_wagons_1_x0_y120, sprites_express_tram_wagons_1_x0_y220];
+    loading: [sprites_express_tram_wagons_1_x0_y120, sprites_express_tram_wagons_1_x0_y220];
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y180, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 180, 0)
+}
+
+spritegroup group_express_tram_wagon_standard_21_to_22_load {
+    loaded: [sprites_express_tram_wagons_1_x0_y120, sprites_express_tram_wagons_1_x0_y180];
+    loading: [sprites_express_tram_wagons_1_x0_y120, sprites_express_tram_wagons_1_x0_y180];
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y200, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 200, 0)
+}
+
+spritegroup group_express_tram_wagon_standard_grvl_load {
+    loaded: [sprites_express_tram_wagons_1_x0_y120, sprites_express_tram_wagons_1_x0_y200];
+    loading: [sprites_express_tram_wagons_1_x0_y120, sprites_express_tram_wagons_1_x0_y200];
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y300, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 300, 0)
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y320, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 320, 0)
+}
+
+spritegroup group_express_tram_wagon_standard_wdpr_load {
+    loaded: [sprites_express_tram_wagons_1_x0_y60, sprites_express_tram_wagons_1_x0_y300, sprites_express_tram_wagons_1_x0_y320];
+    loading: [sprites_express_tram_wagons_1_x0_y60, sprites_express_tram_wagons_1_x0_y300, sprites_express_tram_wagons_1_x0_y320];
+}
+
+spriteset(sprites_express_tram_wagons_1_x0_y0_2, "sprites/graphics/express_tram_wagons_1.png") {
+    layout_8_views_28px(0, 0, 0)
+}
+
+switch(FEAT_ROADVEHS, SELF, express_tram_wagon_standard_load_piece_goods_body, hasbit(cargo_classes, CC_PIECE_GOODS)) {
+    1: group_express_tram_wagon_standard_stel_load;
+    sprites_express_tram_wagons_1_x0_y0_2;
+}
+
+switch(FEAT_ROADVEHS, SELF, express_tram_wagon_standard_load_covered_bulk_body, hasbit(cargo_classes, CC_COVERED_BULK)) {
+    1: group_express_tram_wagon_standard_grai_load;
+    express_tram_wagon_standard_load_piece_goods_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, express_tram_wagon_standard_load_open_bulk_body, hasbit(cargo_classes, CC_OPEN_BULK)) {
+    1: group_express_tram_wagon_standard_coal_load;
+    express_tram_wagon_standard_load_covered_bulk_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, express_tram_wagon_standard_load_flatbed_body, hasbit(cargo_classes, CC_FLATBED)) {
+    1: group_express_tram_wagon_standard_wood_load;
+    express_tram_wagon_standard_load_open_bulk_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, express_tram_wagon_standard_load_liquid_body, hasbit(cargo_classes, CC_LIQUID)) {
+    1: sprites_express_tram_wagons_1_x0_y40;
+    express_tram_wagon_standard_load_flatbed_body;
+}
+
+switch(FEAT_ROADVEHS, SELF, express_tram_wagon_standard_appearance_cargo, cargo_type_in_veh) {
+    COAL: group_express_tram_wagon_standard_coal_load;
+    OIL_: sprites_express_tram_wagons_1_x0_y40;
+    LVST: sprites_express_tram_wagons_1_x0_y20;
+    GRAI: group_express_tram_wagon_standard_grai_load;
+    WOOD: group_express_tram_wagon_standard_wood_load;
+    IORE: group_express_tram_wagon_standard_iore_load;
+    STEL: group_express_tram_wagon_standard_stel_load;
+    PAPR: group_express_tram_wagon_standard_papr_load;
+    CORE: group_express_tram_wagon_standard_core_load;
+    WATR: sprites_express_tram_wagons_1_x0_y40;
+    MILK: sprites_express_tram_wagons_1_x0_y40;
+    PETR: sprites_express_tram_wagons_1_x0_y40;
+    RFPR: sprites_express_tram_wagons_1_x0_y40;
+    SCRP: group_express_tram_wagon_standard_21_to_22_load;
+    CLAY: group_express_tram_wagon_standard_21_to_22_load;
+    CERE: group_express_tram_wagon_standard_grai_load;
+    AORE: group_express_tram_wagon_standard_core_load;
+    SAND: group_express_tram_wagon_standard_grai_load;
+    GRVL: group_express_tram_wagon_standard_grvl_load;
+    WHEA: group_express_tram_wagon_standard_grai_load;
+    MAIZ: group_express_tram_wagon_standard_grai_load;
+    TWOD: group_express_tram_wagon_standard_wood_load;
+    LIME: group_express_tram_wagon_standard_grvl_load;
+    WDPR: group_express_tram_wagon_standard_wdpr_load;
+    express_tram_wagon_standard_load_liquid_body;
+}
+
+item(FEAT_ROADVEHS, express_tram_wagon_standard, 130) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 16;
+        cargo_capacity: 30;
+        refittable_cargo_classes: EXPRESS_CLASSES;
+        non_refittable_cargo_classes: EXPRESS_EXCLUDED;
+        cargo_disallow_refit: [IORE, COAL, CORE, AORE, SCRP, SAND, GRVL];
+        default_cargo_type: MAIL;
+        refit_cost: 0;
+        length: 5;
+    }
+    graphics {
+        default: express_tram_wagon_standard_appearance_cargo;
+    }
+}
+
+item(FEAT_ROADVEHS, express_tram_wagon_close_coupled, 131) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 16;
+        cargo_capacity: 30;
+        refittable_cargo_classes: EXPRESS_CLASSES;
+        non_refittable_cargo_classes: EXPRESS_EXCLUDED;
+        cargo_disallow_refit: [IORE, COAL, CORE, AORE, SCRP, SAND, GRVL];
+        default_cargo_type: MAIL;
+        refit_cost: 0;
+        length: 1;
+    }
+    graphics {
+        default: express_tram_wagon_standard_appearance_cargo;
+    }
+}
+
+spriteset(sprites_express_tram_locomotive_1_x0_y20, "sprites/graphics/express_tram_locomotive_1.png") {
+    layout_8_views_28px_2(0, 20, 0)
+}
+
+item(FEAT_ROADVEHS, express_tram_wagon_rear_cab, 132) {
+    property {
+        climates_available: NO_CLIMATE;
+        sprite_id: SPRITE_ID_NEW_ROADVEH;
+        tram_type: ELRL;
+        misc_flags: bitmask(ROADVEH_FLAG_TRAM, VEHICLE_FLAG_2CC);
+        loading_speed: 16;
+        cargo_capacity: 14;
+        refittable_cargo_classes: EXPRESS_CLASSES;
+        non_refittable_cargo_classes: EXPRESS_EXCLUDED;
+        cargo_disallow_refit: [IORE, COAL, CORE, AORE, SCRP, SAND, GRVL];
+        default_cargo_type: MAIL;
+        refit_cost: 0;
+        length: 8;
+    }
+    graphics {
+        default: sprites_express_tram_locomotive_1_x0_y20;
+    }
+}

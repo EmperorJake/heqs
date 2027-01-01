@@ -1,5 +1,24 @@
-HEQS Heavy Equipment Set Changelog
-----------------------------------
+HEQS in NML Changelog
+---------------------
+
+*HEQS in NML 0.1.0*
+
+- Rewrote the original HEQS vehicles in NML with descriptive item and
+  switch names. This edition starts a new version sequence with GRFID
+  4A4B1202. Start a new game to use it.
+- Replaced length and capacity refits on eight industrial trams with
+  Short, Medium and Long purchase variants. Each size has a fixed wagon
+  layout and running cost. The Dynamo Express also has size-specific power.
+- Added FRAX cargo classes for refits and load graphics while retaining
+  cargo label exceptions for older industry sets.
+- Added NRT support for steam trams and the steam railmotor. They prefer
+  unelectrified tram track (RAIL) and fall back to electrified track (ELRL).
+  Electric models continue to require ELRL.
+- Switched the build to GNU Make and nmlc. Run `make` to produce
+  heqs_in_nml.grf and heqs_in_nml-0.1.0.tar, or `make grf` for the GRF alone.
+
+Original HEQS releases
+----------------------
 
 *version 1.5.2*
 Fix mining trucks were not refitting to clay (Eddi)

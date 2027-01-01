@@ -1,0 +1,13 @@
+##grflangid 0x02
+STR_PARAM_RUNNING_COST                                   :Betriebskosten anpassen
+STR_PARAM_RUNNING_COST_DESC                              :Erlaube die Betriebskosten der Fahrzeuge anzupassen (z.B. um sie anderen Fahrzeugsets gegenüber anzupassen)
+STR_PARAM_PURCHASE_COST                                  :Fahrzeugpreise anpassen
+STR_PARAM_PURCHASE_COST_DESC                             :Erlaube die Listenpreise der Fahrzeuge anzupassen (z.B. um sie anderen Fahrzeugsets gegenüber anzupassen)
+STR_PARAM_TRAMS                                          :Straßenbahnen
+STR_PARAM_TRAMS_DESC                                     :Verfügbarkeit von Straßenbahnen einstellen.{}Existierende Fahrzeuge und Fahrzeuge anderer Sets sind hiervon unbeeinflußt.{}Beeinflußt: Industrie-Straßenbahnen.
+STR_PARAM_CORE_VEHICLES                                  :Straßenfahrzeuge
+STR_PARAM_CORE_VEHICLES_DESC                             :Verfügbarkeit von Straßenfahrzeugen einstellen.{}Existierende Fahrzeuge und Fahrzeuge anderer Sets sind hiervon unbeeinflußt.{}Beeinflußt: Fahrzeuge wie Bergbau-Fahrzeuge, Schwerlast- und Langholztransporter.
+STR_PARAM_EXTRA_VEHICLES                                 :Zusätzliche Straßenfahrzeuge
+STR_PARAM_EXTRA_VEHICLES_DESC                            :Verfügbarkeit von zusätzlichen Straßenfahrzeugen einstellen.{}Existierende Fahrzeuge und Fahrzeuge anderer Sets sind hiervon unbeeinflußt.{}Beeinflußt: Fahrzeuge wie Raupenfahrzeuge und Traktoren.
+STR_PARAM_RAIL_VEHICLES                                  :Schienenfahrzeuge
+STR_PARAM_RAIL_VEHICLES_DESC                             :Verfügbarkeit von Schienenfahrzeugen einstellen.{}Existierende Fahrzeuge und Fahrzeuge anderer Sets sind hiervon unbeeinflußt.{}Beeinflußt: Fahrzeuge wie den Gmund Mog Hi-Rail Truck.

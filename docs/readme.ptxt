@@ -1,26 +1,69 @@
-Heavy Equipment Set (HEQS)
---------------------------
-I like big trucks and thought it would be nice to have some for OpenTTD, so I created HEQS.  
-The set includes trucks, tractors, trams, rail vehicles and more.
+{{GRF_TITLE}}
+-----------------
 
-Featuring good-looking vehicles in a wide range of sizes, HEQS is a good add-on to vehicle sets like eGRVTS, OpenGFX+ RVs, or the default vehicles.  HEQS should work well with most cargo / industry newgrfs, including default industries, FIRS and PBI.
+HEQS in NML brings the Heavy Equipment Set to OpenTTD using NewGRF Meta
+Language (NML). The original trucks, tractors, crawlers, trams and rail
+vehicles are available in all climates. The first models appear around 1870.
 
-HEQS vehicles first become available around 1870.
+Installing and playing
+----------------------
+Copy {{TAR_FILENAME}} into your OpenTTD newgrf directory. You can leave
+the archive packed. Select HEQS in NML in NewGRF Settings before starting
+a new game. If you use the standalone {{FILENAME}}, install just that file
+instead of the archive.
 
-----------
-Using HEQS
-----------
+Use OpenTTD 13 or later for the expandable vehicle purchase list. This
+edition has its own GRFID (4A4B1202) and a new version sequence. Keep the
+original HEQS installed for saved games that use it.
 
-HEQS requires OpenTTD v1.0 or above.  It will not work with TTDPatch, or OpenTTD prior to v1.0.
-Required: use *Enable multiple NewGRF engine sets* option in *Advanced Settings*.
+Choosing a tram size
+--------------------
+In a tram depot, expand an industrial tram's entry in the purchase list.
+Each of the eight models offers Short, Medium and Long variants. Compare
+the capacity and running cost for the cargo you plan to carry, and check
+that the tram fits your stops. The Dynamo Express also gains power with
+each increase in size.
 
-HEQS vehicles are available in all the climates.
+For example, the Dorstfeld steam tram carries 20, 45 or 75 tonnes of coal
+in its Short, Medium and Long versions respectively. Refitting changes
+the cargo while keeping the same length and wagon layout. To change the
+number of wagons, buy a different variant. Railmotors have one size each.
 
-Running costs and purchase costs can be adjusted with parameters. 
-- running costs are parameter 1
-- purchase costs are parameter 2
-- Value 9 = normal (default).  Values below 9 reduce costs progressively (min value is 0).  
-- Values above 9 increase costs progressively (max value is 18).
+Tram track and NRT
+------------------
+HEQS uses New Road Types (NRT) tram labels. With a compatible track set,
+steam industrial trams and the steam railmotor use unelectrified tram
+track (RAIL). If the set only provides electrified track (ELRL), steam
+vehicles use that instead. Electric trams and railmotors require ELRL.
+
+HEQS supplies the vehicles. To build track without wires, enable a tram
+track NewGRF that supplies RAIL when you set up the game.
+
+Cargo refits and FRAX
+---------------------
+HEQS uses FRAX cargo classes to decide which loads a vehicle can carry.
+This lets it recognise new cargo labels from industry sets. For example,
+mining trucks accept open bulk and logging trucks accept cargo that
+requires a flatbed. The refit list depends on the active industry set.
+
+Vehicles use cargo-specific artwork when available. For new labels, trams
+and trailers can select load graphics by cargo class. HEQS also keeps
+label-specific refits for older industry sets.
+
+NewGRF parameters
+-----------------
+The first two settings adjust road vehicle costs. Both default to 9.
+Lower values reduce costs and higher values increase them, from 0 to 18.
+
+1. Running costs
+2. Purchase costs
+3. Industrial trams and railmotors
+4. Core road vehicles, including mining trucks and logging trucks
+5. Extra road vehicles, including crawlers and tractors
+6. Rail vehicles
+
+Parameters 3 to 6 control which groups are available for purchase and
+automatic replacement. All four groups are enabled by default.
 
 For latest information / releases, visit TT-Forums.
 Release thread: 
@@ -52,14 +95,24 @@ Not suitable for use in ways that violate good taste.
 Heavy pixels may fall and cause injury. 
 Do not lick pixels!
 
-The source code can be obtained from the #openttdcoop DevZone at 
-	http://dev.openttdcoop.org/projects/heqs 
-or via mercurial checkout
-	hg clone http://dev.openttdcoop.org/projects/heqs
+Building from source
+--------------------
+Install GNU Make, a POSIX shell and NML 0.9.0. Make sure nmlc is on your
+PATH. With Python and pip available, you can install the compiler with
+`python -m pip install nml==0.9.0` in a virtual environment.
 
-For integrity check:
-Name of this GRF:   {{GRF_TITLE}}
-GRF_ID:             {{GRF_ID}}
-MD5 sum:            {{GRF_MD5}}
+Run these commands from the repository root:
 
-Repository version: {{REPO_REVISION}}
+    make            Build {{FILENAME}} and {{TAR_FILENAME}}.
+    make grf        Build only {{FILENAME}}.
+    make nml        Combine the source modules without compiling a GRF.
+    make clean      Remove generated files and the sprite cache.
+
+The tar archive contains the GRF, readme, changelog and license. To use
+a compiler outside PATH, run `make NML=/path/to/nmlc`.
+
+Make combines the source modules in the order listed in Makefile.config
+and compiles them with the translations in lang/ and artwork in
+sprites/graphics/. Edit the modules in src/ and the readme template in
+docs/readme.ptxt. The combined NML file and docs/readme.txt are generated
+by Make.

@@ -1,0 +1,152 @@
+grf {
+    grfid: "JK\12\02";
+    name: string(STR_NAME);
+    desc: string(STR_DESC);
+    // 0.1.0, encoded as major * 10000 + minor * 100 + patch.
+    version: 100;
+    min_compatible_version: 100;
+
+    param 0 {
+        running_cost {
+            name: string(STR_PARAM_RUNNING_COST);
+            desc: string(STR_PARAM_RUNNING_COST_DESC);
+            min_value: 0;
+            max_value: 18;
+            def_value: 9;
+            names: {
+                0: string(STR_COST_0);
+                1: string(STR_COST_1);
+                2: string(STR_COST_2);
+                3: string(STR_COST_3);
+                4: string(STR_COST_4);
+                5: string(STR_COST_5);
+                6: string(STR_COST_6);
+                7: string(STR_COST_7);
+                8: string(STR_COST_8);
+                9: string(STR_COST_9);
+                10: string(STR_COST_10);
+                11: string(STR_COST_11);
+                12: string(STR_COST_12);
+                13: string(STR_COST_13);
+                14: string(STR_COST_14);
+                15: string(STR_COST_15);
+                16: string(STR_COST_16);
+                17: string(STR_COST_17);
+                18: string(STR_COST_18);
+            };
+        }
+    }
+    param 1 {
+        purchase_cost {
+            name: string(STR_PARAM_PURCHASE_COST);
+            desc: string(STR_PARAM_PURCHASE_COST_DESC);
+            min_value: 0;
+            max_value: 18;
+            def_value: 9;
+            names: {
+                0: string(STR_COST_0);
+                1: string(STR_COST_1);
+                2: string(STR_COST_2);
+                3: string(STR_COST_3);
+                4: string(STR_COST_4);
+                5: string(STR_COST_5);
+                6: string(STR_COST_6);
+                7: string(STR_COST_7);
+                8: string(STR_COST_8);
+                9: string(STR_COST_9);
+                10: string(STR_COST_10);
+                11: string(STR_COST_11);
+                12: string(STR_COST_12);
+                13: string(STR_COST_13);
+                14: string(STR_COST_14);
+                15: string(STR_COST_15);
+                16: string(STR_COST_16);
+                17: string(STR_COST_17);
+                18: string(STR_COST_18);
+            };
+        }
+    }
+    param 2 {
+        trams {
+            name: string(STR_PARAM_TRAMS);
+            desc: string(STR_PARAM_TRAMS_DESC);
+            type: bool;
+            def_value: 1;
+        }
+    }
+    param 3 {
+        core_vehicles {
+            name: string(STR_PARAM_CORE_VEHICLES);
+            desc: string(STR_PARAM_CORE_VEHICLES_DESC);
+            type: bool;
+            def_value: 1;
+        }
+    }
+    param 4 {
+        extra_vehicles {
+            name: string(STR_PARAM_EXTRA_VEHICLES);
+            desc: string(STR_PARAM_EXTRA_VEHICLES_DESC);
+            type: bool;
+            def_value: 1;
+        }
+    }
+    param 5 {
+        rail_vehicles {
+            name: string(STR_PARAM_RAIL_VEHICLES);
+            desc: string(STR_PARAM_RAIL_VEHICLES_DESC);
+            type: bool;
+            def_value: 1;
+        }
+    }
+}
+
+basecost {
+    PR_RUNNING_ROADVEH: running_cost - 9;
+    PR_BUILD_VEHICLE_ROAD: purchase_cost - 9;
+}
+
+// Use electric track as a fallback when the track set only offers ELRL.
+tramtypetable {
+    STEAM: [RAIL, ELRL],
+    ELRL
+}
+
+cargotable {
+    PASS, COAL, MAIL, OIL_, LVST, GOOD, GRAI, WOOD,
+    IORE, STEL, VALU, PAPR, FOOD, FRUT, CORE, WATR,
+    RUBR, MILK, PETR, RFPR, ALUM, SCRP, CLAY, CERE,
+    AORE, SAND, GRVL, WHEA, GOLD, MAIZ, TWOD, DIAM,
+    LIME, WDPR
+}
+
+// FRAX handling classes use different names for several existing bits.
+const CC_OPEN_BULK = CC_BULK;
+const CC_COVERED_BULK = CC_COVERED;
+const CC_FLATBED = CC_OVERSIZED;
+const CC_WEIRD = CC_NEO_BULK;
+const CC_POWDER_BULK = CC_POWDERIZED;
+const CC_LIQUID_BULK = CC_LIQUID;
+
+// Cargo classes shared by engines and their articulated parts.
+
+const FREIGHT_CLASSES = bitmask(CC_MAIL, CC_EXPRESS, CC_ARMOURED,
+    CC_OPEN_BULK, CC_COVERED_BULK, CC_PIECE_GOODS, CC_LIQUID_BULK,
+    CC_REFRIGERATED, CC_WEIRD, CC_POWDER_BULK, CC_FLATBED);
+const FREIGHT_EXCLUDED = bitmask(CC_PASSENGERS, CC_SPECIAL);
+
+// Some grains allow both open and covered bulk. The open bit is sufficient.
+const TIPPER_CLASSES = bitmask(CC_OPEN_BULK);
+const TIPPER_EXCLUDED = bitmask(CC_WEIRD, CC_LIQUID_BULK, CC_SPECIAL, CC_PASSENGERS);
+
+const MIXED_BULK_CLASSES = bitmask(CC_OPEN_BULK, CC_WEIRD, CC_FLATBED);
+const MIXED_BULK_EXCLUDED = bitmask(CC_LIQUID_BULK, CC_SPECIAL, CC_PASSENGERS);
+
+const EXPRESS_CLASSES = bitmask(CC_MAIL, CC_EXPRESS, CC_ARMOURED, CC_PIECE_GOODS, CC_REFRIGERATED, CC_LIQUID_BULK);
+const EXPRESS_EXCLUDED = bitmask(CC_OPEN_BULK, CC_PASSENGERS, CC_SPECIAL);
+
+// Keep the label exceptions for older sets that predate flatbed handling.
+const LOGS_CLASSES = bitmask(CC_FLATBED);
+const LOGS_EXCLUDED = bitmask(CC_PASSENGERS, CC_LIQUID_BULK, CC_SPECIAL);
+
+const STEEL_CLASSES = bitmask(CC_FLATBED);
+const STEEL_EXCLUDED = LOGS_EXCLUDED;

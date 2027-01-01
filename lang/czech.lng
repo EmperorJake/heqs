@@ -1,0 +1,13 @@
+##grflangid 0x15
+STR_PARAM_RUNNING_COST                                   :Změnit provozní ceny
+STR_PARAM_RUNNING_COST_DESC                              :Umožňuje změnit provozní ceny vozidel tohoto setu. (například pro vybalancování oproti ostatním setům)
+STR_PARAM_PURCHASE_COST                                  :Změnit pořizovací ceny
+STR_PARAM_PURCHASE_COST_DESC                             :Umožňuje změnit pořizovací ceny vozidel tohoto setu. (například pro vybalancování oproti ostatním setům)
+STR_PARAM_TRAMS                                          :Tramvaje
+STR_PARAM_TRAMS_DESC                                     :Ovlivňuje dostupnost HEQS tramvají v pořizovacím menu (a menu auto-výměny).Již pořízená vozidla nebudou ovlivněna. Jiné sety než HEQS nebudou ovlivněny.
+STR_PARAM_CORE_VEHICLES                                  :Základní silniční vozidla
+STR_PARAM_CORE_VEHICLES_DESC                             :Ovlivňuje dostupnost základních HEQS silničních vozidel v pořizovacím menu (a menu auto-výměny). Již postavená vozidla nebudou ovlivněna. Jiné sety než HEQS nebudou ovlivněny.
+STR_PARAM_EXTRA_VEHICLES                                 :Přídavná silniční vozidla
+STR_PARAM_EXTRA_VEHICLES_DESC                            :Ovlivňuje dostupnost základních HEQS silničních vozidel v pořizovacím menu (a menu auto-výměny). Již postavená vozidla nebudou ovlivněna. Jiné sety než HEQS nebudou ovlivněny.
+STR_PARAM_RAIL_VEHICLES                                  :Železniční vozidla
+STR_PARAM_RAIL_VEHICLES_DESC                             :Ovlivňuje dostupnost železničních HEQS vozidel v pořizovacím menu (a menu auto-výměny). Již pořízená vozidla nebudou ovlivněna. Jiné sety než HEQS nebudou ovlivněny.
